@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/engineering.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:24:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:40:40 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Testautomatisierung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-10Q7q0000160X-S</link>
+      <guid isPermaLink="false">18024-10Q7q0000160X-S</guid>
+      <pubDate>Sun, 29 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>DG Nexolution eG · Wiesbaden · €18.50/h · Engineering &amp; Production</description>
+    </item>
     <item>
       <title>Werkstudent im Bereich Betriebsmittelkonstruktion (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5013472129-S</link>
@@ -79,14 +87,6 @@
       <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>Thüringer Landgesellschaft mbH · Erfurt · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Testautomatisierung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-10Q7q0000160W-S</link>
-      <guid isPermaLink="false">18024-10Q7q0000160W-S</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>DG Nexolution eG · Wiesbaden · €18.50/h · Engineering &amp; Production</description>
     </item>
     <item>
       <title>Ingenieur_innen, Techniker_innen und Werkstudent_innen (m/w/d)</title>
@@ -215,14 +215,6 @@
       <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>enercity Contracting GmbH · Hannover · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Testautomatisierung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-10Q7q0000160V-S</link>
-      <guid isPermaLink="false">18024-10Q7q0000160V-S</guid>
-      <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>DG Nexolution eG · Wiesbaden · €18.50/h · Engineering &amp; Production</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d) im Maschinenbau – Montage, Elektrotechnik &amp; CAD</title>
@@ -457,14 +449,6 @@
       <description>ContiTech Deutschland GmbH · Hannover · Engineering &amp; Production</description>
     </item>
     <item>
-      <title>Werkstudent Elektroplanung (m/w/d) in Gießen</title>
-      <link>https://www.arbeitnow.com/jobs/companies/iterra-energy-gmbh/werkstudent-elektroplanung-in-giessen-196684</link>
-      <guid isPermaLink="false">an:werkstudent-elektroplanung-in-giessen-196684</guid>
-      <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Iterra Energy Gmbh · Gießen · Engineering &amp; Production</description>
-    </item>
-    <item>
       <title>Working Student Electronics Engineering (m/f/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-electronics-engineering-gilching-233995</link>
       <guid isPermaLink="false">an:working-student-electronics-engineering-gilching-233995</guid>
@@ -617,38 +601,6 @@
       <description>AMAZONEN-Werke H. Dreyer GmbH &amp; Co. KG · Hasbergen · Engineering &amp; Production</description>
     </item>
     <item>
-      <title>Werkstudent Qualitätsmanagement (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kita-kinderzimmer/werkstudent-qualitatsmanagement-hamburg-159941</link>
-      <guid isPermaLink="false">an:werkstudent-qualitatsmanagement-hamburg-159941</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Kita Kinderzimmer · Hamburg · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Working student Digital Learning &amp; Technical Documentation (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/dornier-medtech-gmbh/working-student-digital-learning-technical-documentation-dmt-germany-wessling-170820</link>
-      <guid isPermaLink="false">an:working-student-digital-learning-technical-documentation-dmt-germany-wessling-170820</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Dornier MedTech GmbH · DMT-Germany · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Working Student / Intern (all genders) Electrical Test Systems &amp; Instrumentation</title>
-      <link>https://www.arbeitnow.com/jobs/companies/h2fly-gmbh/working-student-intern-all-genders-electrical-test-systems-instrumentation-stuttgart-474677</link>
-      <guid isPermaLink="false">an:working-student-intern-all-genders-electrical-test-systems-instrumentation-stuttgart-474677</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>H2FLY GmbH · Stuttgart · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Working student Technical Documentation (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/dornier-medtech-gmbh/working-student-technical-documentation-dmt-germany-wessling-352993</link>
-      <guid isPermaLink="false">an:working-student-technical-documentation-dmt-germany-wessling-352993</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Dornier MedTech GmbH · DMT-Germany · Engineering &amp; Production</description>
-    </item>
-    <item>
       <title>Werkstudent (m/w/d) Bauwerkserhaltung, Bauwerkserhaltung Mainz</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2383864-S</link>
       <guid isPermaLink="false">12811-2383864-S</guid>
@@ -679,14 +631,6 @@
       <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>SMARTANA GmbH · Falkensee · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudierende/Werkstudierender (w/m/d) im Fachdienst 71 - Bauaufsicht</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14089-01513873-S</link>
-      <guid isPermaLink="false">14089-01513873-S</guid>
-      <pubDate>Sun, 22 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Landkreis Gießen - Der Kreisausschuss · Gießen · Engineering &amp; Production</description>
     </item>
   </channel>
 </rss>

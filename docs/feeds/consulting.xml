@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/consulting.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:24:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:40:40 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent Hilfe Partnernetze Entwicklung und Strategie (HPE) (w/m/d)</title>
@@ -71,14 +71,6 @@
       <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
       <category>Consulting &amp; Strategy</category>
       <description>inno2grid GmbH · Berlin · Consulting &amp; Strategy</description>
-    </item>
-    <item>
-      <title>Strategy &amp; Operations Working Student</title>
-      <link>https://www.arbeitnow.com/jobs/companies/celonis/strategy-operations-working-student-munich-185662</link>
-      <guid isPermaLink="false">an:strategy-operations-working-student-munich-185662</guid>
-      <pubDate>Sun, 22 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>celonis · München · Consulting &amp; Strategy · no German needed</description>
     </item>
   </channel>
 </rss>

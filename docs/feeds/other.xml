@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/other.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:24:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:40:40 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent:in Booking Manager:in (w/m/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/enpal/werkstudentin-booking-managerin-berlin-89290</link>
+      <guid isPermaLink="false">an:werkstudentin-booking-managerin-berlin-89290</guid>
+      <pubDate>Sun, 29 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Enpal · Berlin · Other</description>
+    </item>
     <item>
       <title>Werkstudent Contract Management (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5013477710-S</link>
@@ -15,14 +23,6 @@
       <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>Liebherr Electronics and Drives GmbH · Lindau (Bodensee) · Other</description>
-    </item>
-    <item>
-      <title>Betriebswirt - Werkstudent (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-c784d202d1727442-S</link>
-      <guid isPermaLink="false">14225-c784d202d1727442-S</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Kaufland Dienstleistung GmbH &amp; Co. KG · Barsinghausen · Other</description>
     </item>
     <item>
       <title>Werkstudent Underwriting (m/w/d)</title>
@@ -241,38 +241,6 @@
       <description>DOCURE Berlin · Berlin · Other</description>
     </item>
     <item>
-      <title>Werkstudent (m/w/d) Termin-, Einladungs- und Kampagnenmanagement</title>
-      <link>https://www.arbeitnow.com/jobs/companies/wirtschaftsrat-der-cdu-e-v/werkstudent-termin-einladungs-und-kampagnenmanagement-lgs-hessen-frankfurt-am-main-80389</link>
-      <guid isPermaLink="false">an:werkstudent-termin-einladungs-und-kampagnenmanagement-lgs-hessen-frankfurt-am-main-80389</guid>
-      <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Wirtschaftsrat Der Cdu E V · Frankfurt am Main · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent TikTok Shop Live Management &amp; Operator - all genders</title>
-      <link>https://www.arbeitnow.com/jobs/companies/adbaker-gmbh/werkstudent-tiktok-shop-live-management-operator-all-genders-koln-170678</link>
-      <guid isPermaLink="false">an:werkstudent-tiktok-shop-live-management-operator-all-genders-koln-170678</guid>
-      <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Adbaker Gmbh · Köln · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent*in (m/w/d) im Bereich Workshop- und Ehrenamtsmanagement (Frankfurt/Rhein-Main)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kopfsachen/werkstudentin-im-bereich-workshop-und-ehrenamtsmanagement-frankfurt-rhein-main-frankfurt-am-main-265142</link>
-      <guid isPermaLink="false">an:werkstudentin-im-bereich-workshop-und-ehrenamtsmanagement-frankfurt-rhein-main-frankfurt-am-main-265142</guid>
-      <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Kopfsachen · Frankfurt am Main · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Kaufmännische Organisation (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/aok-connect/werkstudentin-kaufmannische-organisation-berlin-359833</link>
-      <guid isPermaLink="false">an:werkstudentin-kaufmannische-organisation-berlin-359833</guid>
-      <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Aok Connect · Berlin · €18.00/h · Other</description>
-    </item>
-    <item>
       <title>Working Student / Intern - Heating System</title>
       <link>https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/working-student-intern-heating-system-munich-335010</link>
       <guid isPermaLink="false">an:working-student-intern-heating-system-munich-335010</guid>
@@ -343,14 +311,6 @@
       <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>AMALOCK · Berlin · Other</description>
-    </item>
-    <item>
-      <title>Working student Learning Management System &amp; Digital Learning Media (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/dornier-medtech-gmbh/working-student-learning-management-system-digital-learning-media-dmt-germany-wessling-5794</link>
-      <guid isPermaLink="false">an:working-student-learning-management-system-digital-learning-media-dmt-germany-wessling-5794</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Dornier MedTech GmbH · DMT-Germany · Other</description>
     </item>
     <item>
       <title>Werkstudent Auftragsplanung (w/m/d) #775</title>
