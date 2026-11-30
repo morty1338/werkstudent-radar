@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/education.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:40:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:54:46 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Medien- und Nutzerkompetenz</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004085023-S</link>
+      <guid isPermaLink="false">10001-1004085023-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>BLM Bayerische Landeszentrale für neue Medien Anstalt des öffentl.Rechts · München · €19.91/h · Education &amp; Social</description>
+    </item>
+    <item>
+      <title>Werkstudenten (m/w/d) im Sachgebiet Wirtschaftliche Jugendhilf...</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18887-x16fuqkf0a-S</link>
+      <guid isPermaLink="false">18887-x16fuqkf0a-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Rhein Lahn Kreis · Bad Ems · €18.42/h · Education &amp; Social</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Operational Excellence, Zentrale</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2387224-S</link>
@@ -95,38 +111,6 @@
       <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
       <category>Education &amp; Social</category>
       <description>Liebherr-Hydraulikbagger GmbH · Kirchdorf an der Iller · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent*in oder päd. Hilfskraft (m/w/d) für Verselbstständigungswohnen/MOB Nähe Augsburg</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004051840-S</link>
-      <guid isPermaLink="false">10001-1004051840-S</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>child &amp; parents gGmbH · Adelzhausen · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent Soziale Arbeit (m/w/d), Martinshaus Kleintobel</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2383797-S</link>
-      <guid isPermaLink="false">12811-2383797-S</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Die Zieglerschen - Nord - gem. GmbH · Berg · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) für die Nachtbereitschaft – Jugendhilfe</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-78775d10-2e31-4d9d--S</link>
-      <guid isPermaLink="false">12951-78775d10-2e31-4d9d--S</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>CJD NRW Nord · Dortmund · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Soziale Arbeit - Springer Schulbegleitung</title>
-      <link>https://www.arbeitnow.com/jobs/companies/jona-sozialwerk-ggmbh/werkstudent-soziale-arbeit-springer-schulbegleitung-amelinghausen-34785</link>
-      <guid isPermaLink="false">an:werkstudent-soziale-arbeit-springer-schulbegleitung-amelinghausen-34785</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Jona Sozialwerk gGmbH · Amelinghausen · Education &amp; Social</description>
     </item>
   </channel>
 </rss>

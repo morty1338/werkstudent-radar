@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:40:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:54:46 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208836992-S</link>
+      <guid isPermaLink="false">10000-1208836992-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Agaton Immobilien GmbH · Schwäbisch Gmünd · Design &amp; UX</description>
+    </item>
+    <item>
+      <title>Working Student Photography Assistant</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12511-2026X0000053652-S</link>
+      <guid isPermaLink="false">12511-2026X0000053652-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>ifm electronic gmbh · Essen · Design &amp; UX</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Video &amp; Social Media</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004082681-S</link>
@@ -111,38 +127,6 @@
       <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>TWLV GMBH · Berlin · Design &amp; UX · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Grafikdesign &amp; KI-Bildbearbeitung (Fashion / E-Commerce) (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kiefermann-gmbh/werkstudentin-grafikdesign-ki-bildbearbeitung-fashion-e-commerce-krefeld-414809</link>
-      <guid isPermaLink="false">an:werkstudentin-grafikdesign-ki-bildbearbeitung-fashion-e-commerce-krefeld-414809</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>KIEFERMANN GmbH · Krefeld · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Motion &amp; Graphic Design | Paid Social im Fashion-Bereich (Remote, m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/finn-design/werkstudentin-motion-graphic-design-paid-social-im-fashion-bereich-remote-offenbach-70563</link>
-      <guid isPermaLink="false">an:werkstudentin-motion-graphic-design-paid-social-im-fashion-bereich-remote-offenbach-70563</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>FINN Design · Offenbach · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Produktfotografie, Listing &amp; Live-Shopping (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/julery/werkstudentin-produktfotografie-listing-live-shopping-dusseldorf-488938</link>
-      <guid isPermaLink="false">an:werkstudentin-produktfotografie-listing-live-shopping-dusseldorf-488938</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Julery · Düsseldorf · €19.00/h · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Social Media &amp; Video Content</title>
-      <link>https://www.arbeitnow.com/jobs/companies/zattoo/werkstudentin-social-media-video-content-berlin-248565</link>
-      <guid isPermaLink="false">an:werkstudentin-social-media-video-content-berlin-248565</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Zattoo · Berlin · Design &amp; UX</description>
     </item>
   </channel>
 </rss>

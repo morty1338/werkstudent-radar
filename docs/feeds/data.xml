@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:40:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:54:46 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (w/m/d) Master Data Management</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004090069-S</link>
+      <guid isPermaLink="false">10001-1004090069-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>United Internet AG · Montabaur · €17.00/h · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent Frontendentwicklung &amp; Data Analytics für Zellabsicherung (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1659205-1-S</link>
+      <guid isPermaLink="false">12462-1659205-1-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>BMW AG · München · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent Supply Chain Management &amp; Analytics (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15639-499547936-S</link>
+      <guid isPermaLink="false">15639-499547936-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Zeppelin Baumaschinen GmbH · Garching bei München · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>GISA GmbH: Werkstudent:in Business Intelligence, Analytics und AI (m/w/d)*</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2985001795734001-S</link>
@@ -175,30 +199,6 @@
       <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>TYTAN Technologies GmbH · München · Data &amp; Analytics · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent*in (m/w/d) Künstliche Intelligenz und Datenwissenschaft</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004052265-S</link>
-      <guid isPermaLink="false">10001-1004052265-S</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>IAB-Institut für angewandte Bauforschung Weimar gGmbH · Weimar · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (mwd) Software Development, Data &amp; AI,Heidelberg,Berlin,Ulm</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2383886-S</link>
-      <guid isPermaLink="false">12811-2383886-S</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>HMS Analytical Software GmbH · Ulm · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Working Student - Medical AI Data Annotation &amp; Clinical Research</title>
-      <link>https://www.arbeitnow.com/jobs/companies/curevision-gmbh/working-student-medical-ai-data-annotation-clinical-research-munich-294686</link>
-      <guid isPermaLink="false">an:working-student-medical-ai-data-annotation-clinical-research-munich-294686</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>cureVision GmbH · München · Data &amp; Analytics · no German needed</description>
     </item>
   </channel>
 </rss>

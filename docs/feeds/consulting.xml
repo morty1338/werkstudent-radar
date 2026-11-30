@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/consulting.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:40:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:54:46 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Strategy &amp; Corporate Development</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2314090-S</link>
+      <guid isPermaLink="false">19410-2314090-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Consulting &amp; Strategy</category>
+      <description>secunet Security Networks AG · München · €15.00/h · Consulting &amp; Strategy</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Strategy &amp; Reputation</title>
+      <link>https://www.arbeitnow.com/jobs/companies/zcg-ug-haftungsbeschrankt/werkstudent-strategy-reputation-hamburg-78403</link>
+      <guid isPermaLink="false">an:werkstudent-strategy-reputation-hamburg-78403</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Consulting &amp; Strategy</category>
+      <description>ZCG UG (haftungsbeschränkt) · Hamburg · Consulting &amp; Strategy</description>
+    </item>
+    <item>
+      <title>Werkstudent:in Wirtschaftsingenieurwesen im Projektmanagement KI-Beratung</title>
+      <link>https://www.arbeitnow.com/jobs/companies/niologic/werkstudentin-wirtschaftsingenieurwesen-im-projektmanagement-ki-beratung-hurth-228081</link>
+      <guid isPermaLink="false">an:werkstudentin-wirtschaftsingenieurwesen-im-projektmanagement-ki-beratung-hurth-228081</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Consulting &amp; Strategy</category>
+      <description>niologic · Hürth · Consulting &amp; Strategy</description>
+    </item>
     <item>
       <title>Werkstudent Hilfe Partnernetze Entwicklung und Strategie (HPE) (w/m/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18349-47961_17_JB5307883-S</link>
@@ -63,14 +87,6 @@
       <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
       <category>Consulting &amp; Strategy</category>
       <description>Better Earth Advisory GmbH · Berlin · €17.50/h · Consulting &amp; Strategy</description>
-    </item>
-    <item>
-      <title>Werkstudent*in (m/w/d) im Bereich Consulting für Geografische Informationssysteme</title>
-      <link>https://www.arbeitnow.com/jobs/companies/inno2grid-gmbh/werkstudentin-im-bereich-consulting-fur-geografische-informationssysteme-berlin-103752</link>
-      <guid isPermaLink="false">an:werkstudentin-im-bereich-consulting-fur-geografische-informationssysteme-berlin-103752</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>inno2grid GmbH · Berlin · Consulting &amp; Strategy</description>
     </item>
   </channel>
 </rss>

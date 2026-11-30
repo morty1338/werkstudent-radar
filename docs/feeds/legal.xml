@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/legal.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:40:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:54:46 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Datenschutz, Informationssicherheit und Business Continuity Management (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004089191-S</link>
+      <guid isPermaLink="false">10001-1004089191-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Legal</category>
+      <description>MLF Mercator Leasing GmbH &amp; Co. Finanz-KG · Schweinfurt · €15.00/h · Legal</description>
+    </item>
+    <item>
+      <title>Juristische Werkstudenten (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-136894-STA-S</link>
+      <guid isPermaLink="false">11858-SDE-136894-STA-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Legal</category>
+      <description>AUXILIA Rechtsschutz-Versicherungs-AG · München · Legal</description>
+    </item>
+    <item>
+      <title>Werkstudent:in Compliance (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/clarilab-gmbh-cokg/werkstudentin-compliance-frankfurt-am-main-357055</link>
+      <guid isPermaLink="false">an:werkstudentin-compliance-frankfurt-am-main-357055</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Legal</category>
+      <description>ClariLab GmbH &amp; Co.KG · Frankfurt am Main · Legal</description>
+    </item>
     <item>
       <title>Werkstudent*in im Datenschutzmanagement (befristet) (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004070203-S</link>
@@ -39,14 +63,6 @@
       <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
       <category>Legal</category>
       <description>Work In Progress Textilhandels GmbH · Weil am Rhein · Legal</description>
-    </item>
-    <item>
-      <title>Working Student, Export Control/ International Trade Compliance (m/f/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/planetlabs/working-student-export-control-international-trade-compliance-berlin-17696</link>
-      <guid isPermaLink="false">an:working-student-export-control-international-trade-compliance-berlin-17696</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Legal</category>
-      <description>planetlabs · Berlin · Legal</description>
     </item>
   </channel>
 </rss>
