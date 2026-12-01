@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:04:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:58:00 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (m/w/d) Projektmanagement Aviation</title>
@@ -17,12 +17,36 @@
       <description>FERCHAU GmbH GB Aviation München · Garching bei München · Product &amp; Project Mgmt</description>
     </item>
     <item>
+      <title>Werkstudent Entwicklung und Projektmanagement Hintersitze (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1659838-1-S</link>
+      <guid isPermaLink="false">12462-1659838-1-S</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>BMW AG · München · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
       <title>Werkstudent Projektmanagement in der Strukturmechanik (all genders)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-9f8c06b0-9605-4f80--S</link>
       <guid isPermaLink="false">12951-9f8c06b0-9605-4f80--S</guid>
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>MTU Aero Engines AG · München · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent:in/Praktikant:in (m/w/d) Produktmanagement</title>
+      <link>https://www.arbeitnow.com/jobs/companies/greenpocket/werkstudentin-praktikantin-produktmanagement-cologne-403909</link>
+      <guid isPermaLink="false">an:werkstudentin-praktikantin-produktmanagement-cologne-403909</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Greenpocket · Köln · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Working Student (m/f/d) Catena-X Project Management &amp; Implementation</title>
+      <link>https://www.arbeitnow.com/jobs/companies/one-mobility/working-student-catena-x-project-management-implementation-reutlingen-260356</link>
+      <guid isPermaLink="false">an:working-student-catena-x-project-management-implementation-reutlingen-260356</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>One Mobility · Reutlingen · Product &amp; Project Mgmt</description>
     </item>
     <item>
       <title>Working Student - Product &amp; Project Management (all genders)</title>
