@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:54:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:04:48 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Organisationsdesign &amp; interne Kommunikation</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004090245-S</link>
+      <guid isPermaLink="false">10001-1004090245-S</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Heraeus Site Operations GmbH &amp; Co. KG HRdirekt · Hanau · Design &amp; UX</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208836992-S</link>
@@ -103,30 +111,6 @@
       <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>German Design Council - Rat für Formgebung · Frankfurt am Main · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Working student (d/f/m) for Website design and internal communication</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-985679074-S</link>
-      <guid isPermaLink="false">16947-985679074-S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Airbus Operations GmbH Werk Bremen · Hamburg · €18.53/h · Design &amp; UX · no German needed</description>
-    </item>
-    <item>
-      <title>Praktikant*in / Werkstudent*in Grafikdesign (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/salelab-gmbh/praktikantin-werkstudentin-grafikdesign-ravensburg-337134</link>
-      <guid isPermaLink="false">an:praktikantin-werkstudentin-grafikdesign-ravensburg-337134</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>SaleLab GmbH · Ravensburg · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Grafikdesign (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/twlv-gmbh/werkstudentin-grafikdesign-berlin-19344</link>
-      <guid isPermaLink="false">an:werkstudentin-grafikdesign-berlin-19344</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>TWLV GMBH · Berlin · Design &amp; UX · no German needed</description>
     </item>
   </channel>
 </rss>

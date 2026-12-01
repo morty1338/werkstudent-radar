@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:54:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:04:48 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Out-of-Home  Administration &amp; Vertragsmanagement (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-48329a04-954a-499f--S</link>
+      <guid isPermaLink="false">12951-48329a04-954a-499f--S</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>DPD Service Center Nürnberg · Nürnberg · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Founder's Associate / PA/ Assistenz (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/lme-it-ug/founders-associate-pa-assistenz-bochum-93114</link>
+      <guid isPermaLink="false">an:founders-associate-pa-assistenz-bochum-93114</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>LME IT UG · Bochum · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Working Student/Intern Office Support &amp; Feel-Good Management (m/f/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/markt-pilot/working-student-intern-office-support-feel-good-management-stuttgart-471879</link>
+      <guid isPermaLink="false">an:working-student-intern-office-support-feel-good-management-stuttgart-471879</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Markt Pilot · Stuttgart · Office &amp; Admin</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) als Assistenz der Werkleitung</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208850599-S</link>
@@ -105,14 +129,6 @@
       <description>E1NE UKA · Meißen · Office &amp; Admin</description>
     </item>
     <item>
-      <title>Working Student - Reception / Office &amp; Team Assistant (m/f/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/interpath-advisory/working-student-reception-office-team-assistant-frankfurt-am-main-340273</link>
-      <guid isPermaLink="false">an:working-student-reception-office-team-assistant-frankfurt-am-main-340273</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Interpath Advisory · Frankfurt am Main · Office &amp; Admin</description>
-    </item>
-    <item>
       <title>Werkstudent Office Management (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004068442-S</link>
       <guid isPermaLink="false">10001-1004068442-S</guid>
@@ -143,30 +159,6 @@
       <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Initiativ · Eichstetten am Kaiserstuhl · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Assistenz Geschäftsführung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004059816-S</link>
-      <guid isPermaLink="false">10001-1004059816-S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>STADTWERKE SCHORNDORF GMBH · Schorndorf · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Empfang (w/m/d), Stuttgart</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2384391-S</link>
-      <guid isPermaLink="false">12811-2384391-S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Gleiss Lutz Support · Stuttgart · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Mitarbeitende oder Werkstudierende (m/w/d) für die Servicestelle</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14089-01515264-S</link>
-      <guid isPermaLink="false">14089-01515264-S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Regierung von Oberbayern · Rosenheim · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>

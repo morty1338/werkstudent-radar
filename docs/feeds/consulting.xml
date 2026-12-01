@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/consulting.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:54:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:04:48 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Strategy &amp; Revenue Operations Working Student</title>
+      <link>https://www.arbeitnow.com/jobs/companies/celonis/strategy-revenue-operations-working-student-munich-465224</link>
+      <guid isPermaLink="false">an:strategy-revenue-operations-working-student-munich-465224</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Consulting &amp; Strategy</category>
+      <description>celonis · München · Consulting &amp; Strategy · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Strategy &amp; Corporate Development</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2314090-S</link>
@@ -63,30 +71,6 @@
       <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
       <category>Consulting &amp; Strategy</category>
       <description>caronsale · Berlin · Consulting &amp; Strategy</description>
-    </item>
-    <item>
-      <title>Werkstudent Patentportfolio-Management &amp; IP Strategy (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208781653-S</link>
-      <guid isPermaLink="false">10000-1208781653-S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>V4Smart GmbH &amp; Co. KG · Nördlingen · Consulting &amp; Strategy</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) im strategischen Einkauf</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1657157-1-S</link>
-      <guid isPermaLink="false">12465-1657157-1-S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>Siemens AG · Rastatt · Consulting &amp; Strategy</description>
-    </item>
-    <item>
-      <title>Junior Consultant (Werkstudent:in, m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/better-earth-advisory-gmbh/junior-consultant-werkstudentin-berlin-167831</link>
-      <guid isPermaLink="false">an:junior-consultant-werkstudentin-berlin-167831</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>Better Earth Advisory GmbH · Berlin · €17.50/h · Consulting &amp; Strategy</description>
     </item>
   </channel>
 </rss>

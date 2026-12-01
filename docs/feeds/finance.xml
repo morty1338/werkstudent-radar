@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/finance.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:54:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:04:48 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-402441</link>
+      <guid isPermaLink="false">an:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-402441</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>Kevin Kehr · Finance &amp; Controlling</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Vertriebscontrolling</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004089621-S</link>
@@ -167,54 +175,6 @@
       <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
       <category>Finance &amp; Controlling</category>
       <description>Sparkasse Darmstadt und Dieburg · Darmstadt · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent m/w/d im Bereich Controlling</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208779043-S</link>
-      <guid isPermaLink="false">10000-1208779043-S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Diehl Metal Applications GmbH · Berlin · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Buchhaltung internationale Finanzen &amp; Steuern</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004062078-S</link>
-      <guid isPermaLink="false">10001-1004062078-S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>INROS LACKNER SE · Rostock · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Praktikant / Werkstudent im Bereich Fertigungssteuerung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5009694733-S</link>
-      <guid isPermaLink="false">12288-5009694733-S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Liebherr-Werk Ehingen GmbH · Ehingen (Donau) · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent Legal, Risk und Compliance (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-80d097be-8a4c-4289--S</link>
-      <guid isPermaLink="false">12951-80d097be-8a4c-4289--S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>gsm GmbH · Kiel · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent Legal, Risk und Compliance (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14369-2026bzkxcn2u-000-S</link>
-      <guid isPermaLink="false">14369-2026bzkxcn2u-000-S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>gsm GmbH · Kiel · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent im Kundenkontakt (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-10Q4800001B0Z-S</link>
-      <guid isPermaLink="false">18024-10Q4800001B0Z-S</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Sparkasse Hohenlohekreis · Finance &amp; Controlling</description>
     </item>
   </channel>
 </rss>
