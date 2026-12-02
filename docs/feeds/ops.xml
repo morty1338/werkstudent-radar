@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/ops.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:01:25 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) KI &amp; Prozessanalyse in der Logistik</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004097322-S</link>
+      <guid isPermaLink="false">10001-1004097322-S</guid>
+      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Obermann Logistik GmbH Geschäftsbereich Spedition · Osterode am Harz · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Werkstudent (in) im Vertragsmanagement (d/m/w)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-100fe00003T0T-S</link>
+      <guid isPermaLink="false">18024-100fe00003T0T-S</guid>
+      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Berliner Stadtgüter GmbH · Berlin · €15.92/h · Operations &amp; Logistics</description>
+    </item>
     <item>
       <title>Werkstudent (w/m/d) Siemens Real Estate</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1659929-1-S</link>
@@ -23,14 +39,6 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>Bayerische Versorgungskammer · München · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (in) im Vertragsmanagement (d/m/w)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-100fe00003T0S-S</link>
-      <guid isPermaLink="false">18024-100fe00003T0S-S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Berliner Stadtgüter GmbH · Berlin · €15.92/h · Operations &amp; Logistics</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d) im Bereich Operations - REF3204A</title>
@@ -71,14 +79,6 @@
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>DATAGROUP SE · Nürnberg · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent:in (m/w/d) Facility Management / Objektbetreuung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-4182-S</link>
-      <guid isPermaLink="false">20506-4182-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>STRABAG Property &amp; Facility Services GmbH · Frankfurt am Main · Operations &amp; Logistics</description>
     </item>
     <item>
       <title>Werkstudent Operations (m/w/d) – München / Berlin</title>
@@ -215,14 +215,6 @@
       <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>Bauhaus AG · Berlin · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Facility Management (all genders)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-0b48ff80-78b3-44ad--S</link>
-      <guid isPermaLink="false">12951-0b48ff80-78b3-44ad--S</guid>
-      <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>MTU Maintenance Hannover GmbH · Langenhagen · Operations &amp; Logistics</description>
     </item>
   </channel>
 </rss>

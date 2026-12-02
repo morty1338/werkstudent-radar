@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/legal.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:01:25 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent*In Legal (m/w/d/-) - congstar GmbH</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12444-563465374339264-DT-S</link>
+      <guid isPermaLink="false">12444-563465374339264-DT-S</guid>
+      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Legal</category>
+      <description>Deutsche Telekom AG · Köln · €16.00/h · Legal</description>
+    </item>
     <item>
       <title>Werkstudent (d/w/m) | Compliance</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20290-2389520-S</link>
@@ -25,44 +33,12 @@
       <description>MLF Mercator Leasing GmbH &amp; Co. Finanz-KG · Schweinfurt · €15.00/h · Legal</description>
     </item>
     <item>
-      <title>Juristische Werkstudenten (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-136894-STA-S</link>
-      <guid isPermaLink="false">11858-SDE-136894-STA-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Legal</category>
-      <description>AUXILIA Rechtsschutz-Versicherungs-AG · München · Legal</description>
-    </item>
-    <item>
       <title>Werkstudent:in Compliance (m/w/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/clarilab-gmbh-cokg/werkstudentin-compliance-frankfurt-am-main-357055</link>
       <guid isPermaLink="false">an:werkstudentin-compliance-frankfurt-am-main-357055</guid>
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <category>Legal</category>
       <description>ClariLab GmbH &amp; Co.KG · Frankfurt am Main · Legal</description>
-    </item>
-    <item>
-      <title>Werkstudent*in im Datenschutzmanagement (befristet) (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004070203-S</link>
-      <guid isPermaLink="false">10001-1004070203-S</guid>
-      <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Legal</category>
-      <description>Investitionsbank d.L.Brandenbg · Potsdam · Legal</description>
-    </item>
-    <item>
-      <title>Werkstudent in der Rechtsabteilung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1221359-2-S</link>
-      <guid isPermaLink="false">11070-1221359-2-S</guid>
-      <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Legal</category>
-      <description>HypoVereinsbank - UniCredit Bank GmbH · München · €18.06/h · Legal</description>
-    </item>
-    <item>
-      <title>Working Student Legal (AI Infrastructure)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/lyceum/working-student-legal-ai-infrastructure-berlin-176466</link>
-      <guid isPermaLink="false">an:working-student-legal-ai-infrastructure-berlin-176466</guid>
-      <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Legal</category>
-      <description>Lyceum · Berlin · Legal · no German needed</description>
     </item>
   </channel>
 </rss>
