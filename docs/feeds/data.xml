@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:06:10 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Campaign Analytics | Live Entertainment (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15224-44609662-122-S</link>
+      <guid isPermaLink="false">15224-44609662-122-S</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>ProSiebenSat.1 Media SE · München · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent:in in Tech – Product Development, BI &amp; Onboarding (m/w/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/nu-estate-gmbh/werkstudentin-in-tech-product-development-bi-onboarding-hamburg-147758</link>
@@ -215,30 +223,6 @@
       <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>cbs Corporate Business Solutions GmbH · Heidelberg · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent - Datenanalyse &amp; Reporting im Bereich Einkauf  (all genders)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-adb97ce9-e886-4aa1--S</link>
-      <guid isPermaLink="false">12951-adb97ce9-e886-4aa1--S</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>MTU Maintenance Hannover GmbH · Langenhagen · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Data Analytics Prozess, Methode und Tooling für Way of Working</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1657330-1-S</link>
-      <guid isPermaLink="false">13151-1657330-1-S</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Mercedes-Benz Group AG · Sindelfingen · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Working Student (d/f/m) – Data Analytics in Master Data Governance</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-986706452-S</link>
-      <guid isPermaLink="false">16947-986706452-S</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Airbus Operations GmbH Werk Bremen · Hamburg · €18.53/h · Data &amp; Analytics · no German needed</description>
     </item>
   </channel>
 </rss>

@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:06:10 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Videoschnitt und Content Marketing (m/w/d) mit Übernahmeperspektive</title>
+      <link>https://www.arbeitnow.com/jobs/companies/ready-to-rock-marketing-gmbh/werkstudent-videoschnitt-und-content-marketing-mit-ubernahmeperspektive-hamburg-335553</link>
+      <guid isPermaLink="false">an:werkstudent-videoschnitt-und-content-marketing-mit-ubernahmeperspektive-hamburg-335553</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Ready to Rock Marketing GmbH · Hamburg · Design &amp; UX</description>
+    </item>
+    <item>
+      <title>Working Student Content Creation &amp; Design (f/m/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/eleqtron-gmbh/working-student-content-creation-design-hamburg-166842</link>
+      <guid isPermaLink="false">an:working-student-content-creation-design-hamburg-166842</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>eleQtron GmbH · Hamburg · Design &amp; UX · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent:in AI Product Design (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004093734-S</link>
@@ -57,14 +73,6 @@
       <description>Robert Bosch GmbH · Reutlingen · Design &amp; UX</description>
     </item>
     <item>
-      <title>Werkstudent Content Marketing mit Schwerpunkt Foto und Video (m/w/d), bis zu 20 Std./Woche</title>
-      <link>https://www.arbeitnow.com/jobs/companies/bekumoo/werkstudent-content-marketing-mit-schwerpunkt-foto-und-video-bis-zu-20-std-woche-ibbenburen-133005</link>
-      <guid isPermaLink="false">an:werkstudent-content-marketing-mit-schwerpunkt-foto-und-video-bis-zu-20-std-woche-ibbenburen-133005</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>bekumoo · Ibbenbüren · Design &amp; UX</description>
-    </item>
-    <item>
       <title>Working Student Content Creation &amp; Design (f/m/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/eleqtron-gmbh/working-student-content-creation-design-hamburg-324382</link>
       <guid isPermaLink="false">an:working-student-content-creation-design-hamburg-324382</guid>
@@ -95,22 +103,6 @@
       <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>accompio GmbH · Hannover · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Design Working Student / Intern</title>
-      <link>https://www.arbeitnow.com/jobs/companies/se3/design-working-student-intern-munich-47992</link>
-      <guid isPermaLink="false">an:design-working-student-intern-munich-47992</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Se3 · München · Design &amp; UX · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent - Mediengestalter/Grafikdesigner (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/backer-gortz-gmbh/werkstudent-mediengestalter-grafikdesigner-ludwigshafen-338363</link>
-      <guid isPermaLink="false">an:werkstudent-mediengestalter-grafikdesigner-ludwigshafen-338363</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Bäcker Görtz GmbH · Ludwigshafen · Design &amp; UX</description>
     </item>
   </channel>
 </rss>

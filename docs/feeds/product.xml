@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:06:10 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (w/m/d) im Bereich Produktmanagement</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1660381-1-S</link>
+      <guid isPermaLink="false">12465-1660381-1-S</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Siemens AG · Erlangen · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent Projektmanagement (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636263-7878-4518-S</link>
+      <guid isPermaLink="false">15939-BB-636263-7878-4518-S</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Rheinmetall AG · Düsseldorf · Product &amp; Project Mgmt</description>
+    </item>
     <item>
       <title>Werkstudent:in (m/w/d) – Projektmanagement &amp; Customer Care (10–20 Std./Woche, remote/hybrid)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004101597-S</link>
@@ -39,6 +55,14 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>FERCHAU GmbH GB Aviation München · Garching bei München · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent Entwicklung und Projektmanagement Hintersitze (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1659838-1-S</link>
+      <guid isPermaLink="false">12462-1659838-1-S</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>BMW AG · München · Product &amp; Project Mgmt</description>
     </item>
     <item>
       <title>Werkstudent Projektmanagement in der Strukturmechanik (all genders)</title>
@@ -127,38 +151,6 @@
       <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>Strive Nutrition GmbH · Berlin · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) im Product Management</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004074013-S</link>
-      <guid isPermaLink="false">10001-1004074013-S</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Eat the World GmbH · Berlin · €15.00/h · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Produktmanagement</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004075584-S</link>
-      <guid isPermaLink="false">10001-1004075584-S</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Wilhelm Julius Teufel GmbH · Wangen · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Generative KI – Projektkoordination &amp; Kompetenzaufbau (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14922-148825-S</link>
-      <guid isPermaLink="false">14922-148825-S</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>SGP Schneider Geiwitz &amp; Partner · Ulm · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Produktmanagement</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kijimea/werkstudent-produktmanagement-grafelfing-76936</link>
-      <guid isPermaLink="false">an:werkstudent-produktmanagement-grafelfing-76936</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Kijimea · Gräfelfing · Product &amp; Project Mgmt</description>
     </item>
   </channel>
 </rss>

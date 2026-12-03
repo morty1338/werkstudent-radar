@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/health.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:06:10 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent/in (m/w/d) - Standortmanagement und Pflegedirektion</title>
@@ -39,22 +39,6 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>Health &amp; Care</category>
       <description>3raum PersonalManagement KG · Würzburg · €17.09/h · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Pflegeversicherung  ab 16,00 EUR Std.</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13999-k53401.34822-S</link>
-      <guid isPermaLink="false">13999-k53401.34822-S</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>jobtimum GmbH · Bremen · €16.50/h · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent im betrieblichen Gesundheitsmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-977767-008-S</link>
-      <guid isPermaLink="false">16604-977767-008-S</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>TKMS GmbH · Kiel · Health &amp; Care</description>
     </item>
   </channel>
 </rss>

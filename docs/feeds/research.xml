@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/research.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:06:10 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (w/m/d) AI Lab</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1660382-1-S</link>
+      <guid isPermaLink="false">12465-1660382-1-S</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Research &amp; Science</category>
+      <description>Siemens AG · München · Research &amp; Science</description>
+    </item>
+    <item>
+      <title>Aufbereitet: Working Student (f/m/d) / Intern: Siemens AI Lab – Tech Ecosystem Management</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1660386-1-S</link>
+      <guid isPermaLink="false">12465-1660386-1-S</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Research &amp; Science</category>
+      <description>Siemens AG · München · Research &amp; Science</description>
+    </item>
     <item>
       <title>Werkstudent/in gesucht</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004098773-S</link>
@@ -103,14 +119,6 @@
       <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
       <category>Research &amp; Science</category>
       <description>BWI GmbH · Berlin · €16.00/h · Research &amp; Science</description>
-    </item>
-    <item>
-      <title>Werkstudent Research (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20778-2385916-S</link>
-      <guid isPermaLink="false">20778-2385916-S</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Research &amp; Science</category>
-      <description>SozialBank AG · Köln · Research &amp; Science</description>
     </item>
   </channel>
 </rss>
