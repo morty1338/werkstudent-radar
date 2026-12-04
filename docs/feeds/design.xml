@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:06:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:27:07 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Social Media (m/w/d) mit Schwerpunkt Video</title>
+      <link>https://www.arbeitnow.com/jobs/companies/brickup-gmbh/werkstudent-social-media-mit-schwerpunkt-video-hamburg-274063</link>
+      <guid isPermaLink="false">an:werkstudent-social-media-mit-schwerpunkt-video-hamburg-274063</guid>
+      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>BrickUp GmbH · Hamburg · Design &amp; UX</description>
+    </item>
     <item>
       <title>Werkstudent Videoschnitt und Content Marketing (m/w/d) mit Übernahmeperspektive</title>
       <link>https://www.arbeitnow.com/jobs/companies/ready-to-rock-marketing-gmbh/werkstudent-videoschnitt-und-content-marketing-mit-ubernahmeperspektive-hamburg-335553</link>
@@ -73,6 +81,14 @@
       <description>Robert Bosch GmbH · Reutlingen · Design &amp; UX</description>
     </item>
     <item>
+      <title>Werkstudent Content Marketing mit Schwerpunkt Foto und Video (m/w/d), bis zu 20 Std./Woche</title>
+      <link>https://www.arbeitnow.com/jobs/companies/bekumoo/werkstudent-content-marketing-mit-schwerpunkt-foto-und-video-bis-zu-20-std-woche-ibbenburen-133005</link>
+      <guid isPermaLink="false">an:werkstudent-content-marketing-mit-schwerpunkt-foto-und-video-bis-zu-20-std-woche-ibbenburen-133005</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>bekumoo · Ibbenbüren · Design &amp; UX</description>
+    </item>
+    <item>
       <title>Working Student Content Creation &amp; Design (f/m/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/eleqtron-gmbh/working-student-content-creation-design-hamburg-324382</link>
       <guid isPermaLink="false">an:working-student-content-creation-design-hamburg-324382</guid>
@@ -95,14 +111,6 @@
       <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>GS-COMPANY GmbH &amp; Co. KG · Berlin · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>accompio GmbH: Werkstudent (m/w/d) Grafikdesign und Videoschnitt</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3092011795734001-S</link>
-      <guid isPermaLink="false">11956-3092011795734001-S</guid>
-      <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>accompio GmbH · Hannover · Design &amp; UX</description>
     </item>
   </channel>
 </rss>

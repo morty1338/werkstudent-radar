@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:06:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:27:07 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Mitgliederverwaltung (Handwerksrolle)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004108249-S</link>
+      <guid isPermaLink="false">10001-1004108249-S</guid>
+      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Handwerkskammer der Pfalz Kais erslautern · Kaiserslautern · €17.41/h · Office &amp; Admin</description>
+    </item>
     <item>
       <title>Werkstudent Office Service (w/m/d), Hamburg</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2389988-S</link>
@@ -105,14 +113,6 @@
       <description>First B2B Service GmbH · Stuttgart · Office &amp; Admin</description>
     </item>
     <item>
-      <title>Werkstudent:in CEO Office (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/1komma50/werkstudentin-ceo-office-hamburg-281335</link>
-      <guid isPermaLink="false">an:werkstudentin-ceo-office-hamburg-281335</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>1KOMMA5˚ · Hamburg · Office &amp; Admin</description>
-    </item>
-    <item>
       <title>Werkstudent Office &amp; Team Management - Aachen (F/M/*)</title>
       <link>https://www.arbeitnow.com/jobs/companies/amber/werkstudent-office-team-management-aachen-f-m-365783</link>
       <guid isPermaLink="false">an:werkstudent-office-team-management-aachen-f-m-365783</guid>
@@ -135,22 +135,6 @@
       <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Elena Seger Eli Pralinen · Ihringen · €14.00/h · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Verwaltung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004079834-S</link>
-      <guid isPermaLink="false">10001-1004079834-S</guid>
-      <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>PAZ Pflegerische Ambulanzzentren GmbH · Ludwigsburg · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent ESG</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20293-2386757-S</link>
-      <guid isPermaLink="false">20293-2386757-S</guid>
-      <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Kappa optronics GmbH · Gleichen · €17.73/h · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>
