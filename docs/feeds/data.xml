@@ -6,8 +6,40 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:27:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:24:26 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (w/m/d) Obsoleszenzmanagement – Datenqualität und Lebenszyklusdaten</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1661323-1-S</link>
+      <guid isPermaLink="false">12465-1661323-1-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Siemens AG · Erlangen · €15.00/h · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) Datenanalyse &amp; Prozessautomatisierung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1661325-1-S</link>
+      <guid isPermaLink="false">12465-1661325-1-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Siemens AG · Erlangen · €15.00/h · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent*in (m/w/d) Einspeisemanagement</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18624-0069182302-S</link>
+      <guid isPermaLink="false">18624-0069182302-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Stadtwerke Augsburg Holding GmbH · Augsburg · €19.00/h · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Working Student Data Engineering &amp; Analytics - Energy Operations (m/f/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/1komma50/working-student-data-engineering-analytics-energy-operations-berlin-238747</link>
+      <guid isPermaLink="false">an:working-student-data-engineering-analytics-energy-operations-berlin-238747</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>1KOMMA5˚ · Berlin · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d)  Datenkommunikation und Fernwirktechnik</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004108460-S</link>
@@ -47,14 +79,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Logivations · München · Data &amp; Analytics · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent Campaign Analytics | Live Entertainment (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15224-44609662-122-S</link>
-      <guid isPermaLink="false">15224-44609662-122-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>ProSiebenSat.1 Media SE · München · Data &amp; Analytics</description>
     </item>
     <item>
       <title>Werkstudent:in in Tech – Product Development, BI &amp; Onboarding (m/w/d)</title>
@@ -113,7 +137,7 @@
       <description>MVTec Software GmbH · München · Data &amp; Analytics</description>
     </item>
     <item>
-      <title>Werkstudent im Stammdatenteam (m/w/d), Rommelag SE &amp; Co. KG</title>
+      <title>Werkstudent im Stammdatenteam m/w/d, Rommelag SE &amp; Co. KG</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2389613-S</link>
       <guid isPermaLink="false">12811-2389613-S</guid>
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
@@ -175,54 +199,6 @@
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Zeppelin Baumaschinen GmbH · Garching bei München · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>GISA GmbH: Werkstudent:in Business Intelligence, Analytics und AI (m/w/d)*</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2985001795734001-S</link>
-      <guid isPermaLink="false">11956-2985001795734001-S</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>GISA GmbH · Chemnitz · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Operational Excellence</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f524j0458481-S</link>
-      <guid isPermaLink="false">12336-a26f524j0458481-S</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>NORDSEE GmbH · Bremerhaven · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m|w|d) Power BI &amp; Sales Analytics</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f816j0458479-S</link>
-      <guid isPermaLink="false">12336-a26f816j0458479-S</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Voith SE &amp; Co. KG · Heidenheim an der Brenz · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Digitalisierung und Datenanalyse in der Rohbauentwicklung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1658685-1-S</link>
-      <guid isPermaLink="false">13151-1658685-1-S</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Mercedes-Benz Group AG · Sindelfingen · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Data &amp; AI (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/betterdoc-gmbh/werkstudent-data-ai-cologne-308057</link>
-      <guid isPermaLink="false">an:werkstudent-data-ai-cologne-308057</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>BetterDoc GmbH · Köln · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Working Student Data &amp; AI (m/f/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/betterdoc-gmbh/working-student-data-ai-cologne-397080</link>
-      <guid isPermaLink="false">an:working-student-data-ai-cologne-397080</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>BetterDoc GmbH · Köln · Data &amp; Analytics</description>
     </item>
   </channel>
 </rss>

@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/consulting.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:27:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:24:26 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent im Bereich Planung und Energieberatung Richter Baustoffe GmbH Hamburg, Lübeck</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004113803-S</link>
+      <guid isPermaLink="false">10001-1004113803-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Consulting &amp; Strategy</category>
+      <description>Richter Baustoffe GmbH · Lübeck · Consulting &amp; Strategy</description>
+    </item>
     <item>
       <title>Werkstudent (w/m/d) Business Strategy</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1625982-2-S</link>
@@ -71,14 +79,6 @@
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <category>Consulting &amp; Strategy</category>
       <description>niologic · Hürth · Consulting &amp; Strategy</description>
-    </item>
-    <item>
-      <title>Werkstudent Hilfe Partnernetze Entwicklung und Strategie (HPE) (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18349-47961_17_JB5307883-S</link>
-      <guid isPermaLink="false">18349-47961_17_JB5307883-S</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>ADAC e.V. · München · Consulting &amp; Strategy</description>
     </item>
   </channel>
 </rss>

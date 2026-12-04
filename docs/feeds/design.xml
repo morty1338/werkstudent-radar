@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:27:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:24:26 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Videograf (m/w/d), Vlog-Stil für SoMe  – Werkstudent</title>
+      <link>https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/videograf-vlog-stil-fur-some-werkstudent-berlin-156589</link>
+      <guid isPermaLink="false">an:videograf-vlog-stil-fur-some-werkstudent-berlin-156589</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Lovebetter Gesellschaft für männliche Sexualität mbH · Berlin · Design &amp; UX</description>
+    </item>
     <item>
       <title>Werkstudent Social Media (m/w/d) mit Schwerpunkt Video</title>
       <link>https://www.arbeitnow.com/jobs/companies/brickup-gmbh/werkstudent-social-media-mit-schwerpunkt-video-hamburg-274063</link>
@@ -57,14 +65,6 @@
       <description>Ready to Rock Marketing GmbH · Hamburg · Design &amp; UX</description>
     </item>
     <item>
-      <title>Werkstudent (m/w/d) Organisationsdesign &amp; interne Kommunikation</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004090245-S</link>
-      <guid isPermaLink="false">10001-1004090245-S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Heraeus Site Operations GmbH &amp; Co. KG HRdirekt · Hanau · Design &amp; UX</description>
-    </item>
-    <item>
       <title>Werkstudent/in Webdesign</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004096423-S</link>
       <guid isPermaLink="false">10001-1004096423-S</guid>
@@ -103,14 +103,6 @@
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>ifm electronic gmbh · Essen · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Video &amp; Social Media</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004082681-S</link>
-      <guid isPermaLink="false">10001-1004082681-S</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>GS-COMPANY GmbH &amp; Co. KG · Berlin · Design &amp; UX</description>
     </item>
   </channel>
 </rss>
