@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:24:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:35:35 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent Treasury / Finanzmanagement (w/m/d)</title>
@@ -161,6 +161,14 @@
       <description>I. K. Hofmann GmbH Hofmann Gunzenhausen/Ansbach · Ansbach · HR &amp; Recruiting</description>
     </item>
     <item>
+      <title>accompio GmbH: Werkstudent (m/w/d) IT-Services - Wedemark/Hannover</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3066981796425201-S</link>
+      <guid isPermaLink="false">11956-3066981796425201-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>accompio GmbH · Wedemark · IT &amp; Software</description>
+    </item>
+    <item>
       <title>Werkstudent Recruiting (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-524158_JB5314650-S</link>
       <guid isPermaLink="false">12265-524158_JB5314650-S</guid>
@@ -281,6 +289,22 @@
       <description>Siemens AG · München · €15.00/h · Operations &amp; Logistics</description>
     </item>
     <item>
+      <title>Werkstudent IT (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-1YBG68-EGK-S</link>
+      <guid isPermaLink="false">12518-1YBG68-EGK-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Hotel Bayerischer Hof · München · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent myAIDA (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-GQGVGH-I75-S</link>
+      <guid isPermaLink="false">12518-GQGVGH-I75-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>AIDA Cruises · Rostock · Other</description>
+    </item>
+    <item>
       <title>Werkstudent (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1473723-8224-1-S</link>
       <guid isPermaLink="false">12608-1473723-8224-1-S</guid>
@@ -393,6 +417,14 @@
       <description>Eckert &amp; Ziegler Eurotope GmbH · Berlin · Operations &amp; Logistics</description>
     </item>
     <item>
+      <title>Werkstudent der Veterinärmedizin (m/w/d), Pferdeklinik Dallgow Altano GmbH</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2392436-S</link>
+      <guid isPermaLink="false">12811-2392436-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>Pferdeklinik Dallgow Altano GmbH · Dallgow-Döberitz · Health &amp; Care</description>
+    </item>
+    <item>
       <title>Werkstudent für militärische Support Systeme (all genders)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-23c85528-bf91-45a1--S</link>
       <guid isPermaLink="false">12951-23c85528-bf91-45a1--S</guid>
@@ -481,12 +513,36 @@
       <description>YPOG · Berlin · HR &amp; Recruiting</description>
     </item>
     <item>
+      <title>Werkstudent (m/w/d) / Aushilfe er (m/w/d) Backtheke - Oldenburg-Blohfelder Straße</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-1umz30vjn2y-S</link>
+      <guid isPermaLink="false">14927-1umz30vjn2y-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>dennree GmbH · Oldenburg (Oldb) · Retail &amp; Hospitality</description>
+    </item>
+    <item>
       <title>Werkstudent IT Service Management (w/m/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14934-0069202987-S</link>
       <guid isPermaLink="false">14934-0069202987-S</guid>
       <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>TechniData IT AG · Markdorf · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent IT-Automatisierung &amp; Digitalisierung (w/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14934-0069203037-S</link>
+      <guid isPermaLink="false">14934-0069203037-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>TechniData IT AG · Markdorf · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent*in (m/w/d): Forschungsmarketing</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15861-44614262-124-S</link>
+      <guid isPermaLink="false">15861-44614262-124-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>Fraunhofer-Gesellschaft e.V. Zentrale München · Münster · Marketing &amp; Communication</description>
     </item>
     <item>
       <title>Werkstudent zum Studium Energie- und Gebäudetechnik (m/w/d) an der TH Köln</title>
@@ -569,6 +625,14 @@
       <description>Familienbäckerei Kistenpfennig GmbH &amp; Co. KG · Unterschleißheim · €16.00/h · Retail &amp; Hospitality</description>
     </item>
     <item>
+      <title>Werkstudent (w/m/d) im Property Management</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17628-44613128-124-S</link>
+      <guid isPermaLink="false">17628-44613128-124-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Apleona GmbH · Düsseldorf · Operations &amp; Logistics</description>
+    </item>
+    <item>
       <title>Werkstudent (m/w/d) Personal</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17936-k59891.3359-S</link>
       <guid isPermaLink="false">17936-k59891.3359-S</guid>
@@ -609,12 +673,28 @@
       <description>Stadtwerke Augsburg Holding GmbH · Augsburg · €19.00/h · Data &amp; Analytics</description>
     </item>
     <item>
+      <title>Werkstudent*in (m/w/d) Instandhaltung Gasanlagen</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18624-0069183397-S</link>
+      <guid isPermaLink="false">18624-0069183397-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Stadtwerke Augsburg Holding GmbH · Augsburg · €18.00/h · Engineering &amp; Production</description>
+    </item>
+    <item>
       <title>Werkstudent (m/w/d) Anlagenprogrammierung</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18896-8670362-S</link>
       <guid isPermaLink="false">18896-8670362-S</guid>
       <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>SmarAct GmbH · Oldenburg (Oldb) · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent Bauingenieurwesen (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261202-79306949-S</link>
+      <guid isPermaLink="false">19192-261202-79306949-S</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>SEH Engineering GmbH · Duisburg · Engineering &amp; Production</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d) Technisches Produktmanagement &amp; AI Mietwagen</title>
@@ -655,6 +735,14 @@
       <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>K.D. Pharma Bexbach GmbH · Bexbach · €15.50/h · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Customer Support Working Student</title>
+      <link>https://www.arbeitnow.nl/jobs/companies/eye-security/customer-support-working-student-the-hague-306207</link>
+      <guid isPermaLink="false">an:customer-support-working-student-the-hague-306207</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Eye Security · The Hague · Other</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)</title>
@@ -775,6 +863,14 @@
       <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>1KOMMA5˚ · Berlin · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Working Student / Intern GTM AI Growth Development (f/m/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/plancraft/working-student-intern-gtm-ai-growth-development-hamburg-411526</link>
+      <guid isPermaLink="false">an:working-student-intern-gtm-ai-growth-development-hamburg-411526</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>plancraft · Hamburg · IT &amp; Software · no German needed</description>
     </item>
     <item>
       <title>Werkstudent:in Digitalisierung (w/m/d)</title>
@@ -1303,6 +1399,30 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>HR &amp; Recruiting</category>
       <description>emeis Deutschland GmbH · Frankfurt am Main · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Customer Service Management</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-256w8ndu9md-S</link>
+      <guid isPermaLink="false">14927-256w8ndu9md-S</guid>
+      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>Kraftverkehr Nagel SE &amp; Co. KG · Versmold · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Werkstudent Employer Branding und Personalmarketing (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-2agrvczzxs6-S</link>
+      <guid isPermaLink="false">14927-2agrvczzxs6-S</guid>
+      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>Eberspächer Gruppe GmbH &amp; Co. KG · Esslingen am Neckar · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent HR Business Partner</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-2kcu0u1zjxr-S</link>
+      <guid isPermaLink="false">14927-2kcu0u1zjxr-S</guid>
+      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>Eberspächer Gruppe GmbH &amp; Co. KG · Esslingen am Neckar · HR &amp; Recruiting</description>
     </item>
     <item>
       <title>Werkstudent Governance, Risk &amp; Compliance Entertainment (m/w/d)</title>
@@ -2257,6 +2377,14 @@
       <description>ProSiebenSat.1 Media SE · Köln · Finance &amp; Controlling</description>
     </item>
     <item>
+      <title>Werkstudent Campaign Analytics | Live Entertainment (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15224-44609662-122-S</link>
+      <guid isPermaLink="false">15224-44609662-122-S</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>ProSiebenSat.1 Media SE · München · Data &amp; Analytics</description>
+    </item>
+    <item>
       <title>Werkstudent Projektmanagement (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636263-7878-4518-S</link>
       <guid isPermaLink="false">15939-BB-636263-7878-4518-S</guid>
@@ -2279,134 +2407,6 @@
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>Rheinmetall AG · Lemwerder · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent im Betrieblichen Mobilitätsmanagement (w/m/div.)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF302368O-b5cf5c6-S</link>
-      <guid isPermaLink="false">15986-REF302368O-b5cf5c6-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Robert Bosch GmbH · Reutlingen · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent Veranstaltungstechnik (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17518-0069144587-S</link>
-      <guid isPermaLink="false">17518-0069144587-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Schneider Hotel, Gastro &amp; Event GmbH · Marburg · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudentin oder Werkstudent Prüfstatik und Nachrechnung (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17751-44608091-122-S</link>
-      <guid isPermaLink="false">17751-44608091-122-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Die Autobahn GmbH des Bundes Niederlassung Nordwest (Hannover) · Hannover · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudentin oder Werkstudent Konstruktiver Ingenieurbau (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17751-44608093-122-S</link>
-      <guid isPermaLink="false">17751-44608093-122-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Die Autobahn GmbH des Bundes Niederlassung Nordwest (Hannover) · Bad Gandersheim · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) im Bereich Sales &amp; Operations Planning</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18121-0069144137-S</link>
-      <guid isPermaLink="false">18121-0069144137-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>RENK GmbH · Augsburg · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudierende/-n (m/w/d) bei der Regierung von Unterfranken für das Biosphärenreservat Rhön</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19660-01517993-S</link>
-      <guid isPermaLink="false">19660-01517993-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Regierung von Unterfranken · Oberelsbach · Other</description>
-    </item>
-    <item>
-      <title>Hostess / Host (m/w/d) Werkstudent / Minijob</title>
-      <link>https://www.arbeitnow.com/jobs/companies/60-seconds-to-napoli-holding-gmbh/hostess-host-werkstudent-minijob-freiburg-452340</link>
-      <guid isPermaLink="false">an:hostess-host-werkstudent-minijob-freiburg-452340</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>60 seconds to napoli Holding GmbH · Freiburg · Other</description>
-    </item>
-    <item>
-      <title>Jura-Werkstudent Legal AI Support &amp; Legal Engineering (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/silvernova-gmbh/jura-werkstudent-legal-ai-support-legal-engineering-munich-90257</link>
-      <guid isPermaLink="false">an:jura-werkstudent-legal-ai-support-legal-engineering-munich-90257</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Silvernova GmbH · München · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-215214</link>
-      <guid isPermaLink="false">an:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-215214</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Kevin Kehr · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Servicekraft / Kellner*in (m/w/d) Minijob / Werkstudent</title>
-      <link>https://www.arbeitnow.com/jobs/companies/60-seconds-to-napoli-holding-gmbh/servicekraft-kellnerin-minijob-werkstudent-koln-276026</link>
-      <guid isPermaLink="false">an:servicekraft-kellnerin-minijob-werkstudent-koln-276026</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>60 seconds to napoli Holding GmbH · Köln · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent AI Product Support &amp; Operations (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/silvernova-gmbh/werkstudent-ai-product-support-operations-munich-18166</link>
-      <guid isPermaLink="false">an:werkstudent-ai-product-support-operations-munich-18166</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Silvernova GmbH · München · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent/in Marketing (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/oikana-gmbh/werkstudent-in-marketing-kiel-244284</link>
-      <guid isPermaLink="false">an:werkstudent-in-marketing-kiel-244284</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Oikana GmbH · Kiel · €19.00/h · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Influencer Marketing &amp; Brand Ambassador Management</title>
-      <link>https://www.arbeitnow.com/jobs/companies/naughty-nuts/werkstudent-influencer-marketing-brand-ambassador-management-cologne-338423</link>
-      <guid isPermaLink="false">an:werkstudent-influencer-marketing-brand-ambassador-management-cologne-338423</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Naughty Nuts · Köln · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent IT-Administration (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/loopario/werkstudent-it-administration-dortmund-304651</link>
-      <guid isPermaLink="false">an:werkstudent-it-administration-dortmund-304651</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Loopario · Dortmund · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) KI-Entwicklung &amp; Cloud - ERP Software</title>
-      <link>https://www.arbeitnow.com/jobs/companies/selectline-group/werkstudent-ki-entwicklung-cloud-erp-software-magdeburg-14648</link>
-      <guid isPermaLink="false">an:werkstudent-ki-entwicklung-cloud-erp-software-magdeburg-14648</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>SelectLine Group · Magdeburg · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent Social Media Manager (m/w/d) Maleki Group &amp; IBF</title>
-      <link>https://www.arbeitnow.com/jobs/companies/maleki-corporate-group/werkstudent-social-media-manager-maleki-group-ibf-frankfurt-am-main-154593</link>
-      <guid isPermaLink="false">an:werkstudent-social-media-manager-maleki-group-ibf-frankfurt-am-main-154593</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Maleki Corporate Group · Frankfurt am Main · Marketing &amp; Communication</description>
     </item>
   </channel>
 </rss>
