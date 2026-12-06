@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/marketing.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:35:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:49:12 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Content Creation</title>
+      <link>https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/werkstudent-content-creation-offenburg-154161</link>
+      <guid isPermaLink="false">an:werkstudent-content-creation-offenburg-154161</guid>
+      <pubDate>Sun, 06 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>Claudius Wurth Agrarberatung · Offenburg · Marketing &amp; Communication</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Performance Marketing - Street One und CECIL</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004110660-S</link>
@@ -143,14 +151,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Marketing &amp; Communication</category>
       <description>Tretmann · Berlin · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent / Praktikant (m/w/d) für Social Media</title>
-      <link>https://www.arbeitnow.com/jobs/companies/ritter-von-gral-gmbh/werkstudent-praktikant-fur-social-media-cottbus-279994</link>
-      <guid isPermaLink="false">an:werkstudent-praktikant-fur-social-media-cottbus-279994</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Ritter von Gral GmbH · Cottbus · Marketing &amp; Communication</description>
     </item>
     <item>
       <title>Working Student Global Content (all genders)</title>
@@ -431,14 +431,6 @@
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <category>Marketing &amp; Communication</category>
       <description>Adwise Media GmbH · Bonn · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Content Creator:in (Werkstudent:in / Praktikum) – Hochzeit &amp; Social Media, Hybrid/Remote</title>
-      <link>https://www.arbeitnow.com/jobs/companies/weddybird/content-creatorin-werkstudentin-praktikum-hochzeit-social-media-hybrid-remote-hamburg-44810</link>
-      <guid isPermaLink="false">an:content-creatorin-werkstudentin-praktikum-hochzeit-social-media-hybrid-remote-hamburg-44810</guid>
-      <pubDate>Sun, 29 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Weddybird · Hamburg · €16.00/h · Marketing &amp; Communication</description>
     </item>
   </channel>
 </rss>

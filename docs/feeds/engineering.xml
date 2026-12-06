@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/engineering.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:35:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:49:12 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (m/w/d) Lean Management</title>
@@ -657,22 +657,6 @@
       <description>Robert Bosch GmbH · Gunzenhausen am Altmühlsee · Engineering &amp; Production</description>
     </item>
     <item>
-      <title>Werkstudent Elektrotechnik / Energietechnik (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/werraenergie-gmbh/werkstudent-elektrotechnik-energietechnik-bad-salzungen-282141</link>
-      <guid isPermaLink="false">an:werkstudent-elektrotechnik-energietechnik-bad-salzungen-282141</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>WerraEnergie GmbH · Bad Salzungen · Engineering &amp; Production · no German needed</description>
-    </item>
-    <item>
-      <title>Working Student - Electrical Engineering (All Genders)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/skdse/working-student-electrical-engineering-all-genders-436985</link>
-      <guid isPermaLink="false">an:working-student-electrical-engineering-all-genders-436985</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Skdse · Engineering &amp; Production · no German needed</description>
-    </item>
-    <item>
       <title>Working Student Packaging Engineering (all genders)</title>
       <link>https://www.arbeitnow.com/jobs/companies/hellofresh/working-student-packaging-engineering-all-genders-barleben-saxony-anhalt-183333</link>
       <guid isPermaLink="false">an:working-student-packaging-engineering-all-genders-barleben-saxony-anhalt-183333</guid>
@@ -807,6 +791,22 @@
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>ED. ZÜBLIN AG · Hamburg · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent:in (m/w/d) im Bereich Kalkulation - Verkehrswegebau</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-4669-S</link>
+      <guid isPermaLink="false">20506-4669-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>STRABAG AG · Hennef (Sieg) · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent:in (m/w/d) Bauleitung Straßen- und Verkehrswegebau</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-4697-S</link>
+      <guid isPermaLink="false">20506-4697-S</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>STRABAG AG · Köln · Engineering &amp; Production</description>
     </item>
   </channel>
 </rss>

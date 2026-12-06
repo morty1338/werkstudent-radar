@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/retail.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:35:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:49:12 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (m/w/d)</title>
@@ -303,22 +303,6 @@
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <category>Retail &amp; Hospitality</category>
       <description>Gusti Leder GmbH · Rostock · €18.00/h · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) für den Service im Shenanigans</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004083621-S</link>
-      <guid isPermaLink="false">10001-1004083621-S</guid>
-      <pubDate>Sun, 29 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>Marlon Oldoni , Shenanigans · Köln · €14.60/h · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent Service (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13884-351597-S</link>
-      <guid isPermaLink="false">13884-351597-S</guid>
-      <pubDate>Sun, 29 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>Vabali Spa Berlin GmbH &amp; Co. KG · Berlin · Retail &amp; Hospitality</description>
     </item>
   </channel>
 </rss>
