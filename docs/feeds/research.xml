@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/research.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:49:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Die Caldic Deutschland GmbH sucht eine/n Werkstudent BWL / Wirtschaftswissenschaften</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004122220-S</link>
+      <guid isPermaLink="false">10001-1004122220-S</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Research &amp; Science</category>
+      <description>Caldic Deutschland GmbH · Düsseldorf · €16.00/h · Research &amp; Science</description>
+    </item>
+    <item>
+      <title>Werkstudent im Bereich Mikrobiologie (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16308-0069210932-S</link>
+      <guid isPermaLink="false">16308-0069210932-S</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Research &amp; Science</category>
+      <description>ifp Privates Institut für Produktqualität GmbH · Berlin · €14.00/h · Research &amp; Science</description>
+    </item>
     <item>
       <title>Werkstudent (w/m/d) im Bereich Research &amp; Predevelopment</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1660856-1-S</link>
@@ -71,22 +87,6 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>Research &amp; Science</category>
       <description>WUTOW Professional GmbH · Frankfurt am Main · €22.00/h · Research &amp; Science</description>
-    </item>
-    <item>
-      <title>Werkstudent Partner- und Vertragsmanagement (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18349-47974_17_JB5308596-S</link>
-      <guid isPermaLink="false">18349-47974_17_JB5308596-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Research &amp; Science</category>
-      <description>ADAC e.V. · München · Research &amp; Science</description>
-    </item>
-    <item>
-      <title>Werkstudent Protection Management - Schwerpunkt Notfallmanagement und Bevölkerungsschutz (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18349-47984_17_JB5308595-S</link>
-      <guid isPermaLink="false">18349-47984_17_JB5308595-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Research &amp; Science</category>
-      <description>ADAC Luftrettung gGmbH · Weßling · Research &amp; Science</description>
     </item>
   </channel>
 </rss>

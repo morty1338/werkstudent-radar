@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:49:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Videograf (m/w/d), Vlog-Stil für SoMe  – Werkstudent</title>
@@ -103,14 +103,6 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>eleQtron GmbH · Hamburg · Design &amp; UX · no German needed</description>
-    </item>
-    <item>
-      <title>Working Student Photography Assistant</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12511-2026X0000053652-S</link>
-      <guid isPermaLink="false">12511-2026X0000053652-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>ifm electronic gmbh · Essen · Design &amp; UX</description>
     </item>
   </channel>
 </rss>

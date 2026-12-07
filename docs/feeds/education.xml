@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/education.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:49:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) für den Bereich Betreuungsbehörde bzw. Ein...</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18887-14ah8qrtd7-S</link>
+      <guid isPermaLink="false">18887-14ah8qrtd7-S</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Rhein Lahn Kreis · Bad Ems · €18.42/h · Education &amp; Social</description>
+    </item>
     <item>
       <title>Werkstudent*in (m/w/d) für unser Verselbstständigungswohnen (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004111798-S</link>
@@ -41,6 +49,22 @@
       <description>Christliches Jugenddorfwerk Deutschlands gemeinnütziger e.V. · Linz am Rhein · Education &amp; Social</description>
     </item>
     <item>
+      <title>Werkstudent (m/w/d) Soziale Arbeit mit Schwerpunkt Jugendarbeit in Teilzeit</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12688-REG-48060-RJA-S</link>
+      <guid isPermaLink="false">12688-REG-48060-RJA-S</guid>
+      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Landkreis Dillingen a.d.Donau · Dillingen an der Donau · Education &amp; Social</description>
+    </item>
+    <item>
+      <title>Werkstudent Centre for Further Education w/m/d</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12790-j109S16964-46784-S</link>
+      <guid isPermaLink="false">12790-j109S16964-46784-S</guid>
+      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>SRH University · Heidelberg · Education &amp; Social</description>
+    </item>
+    <item>
       <title>Werkstudent*in im wachen Nachtdienst (Pädagogische*r Mitarbeiter*in)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16304-0069132887-S</link>
       <guid isPermaLink="false">16304-0069132887-S</guid>
@@ -71,22 +95,6 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>Education &amp; Social</category>
       <description>Actief Würzburg GmbH · Würzburg · €15.00/h · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Medien- und Nutzerkompetenz</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004085023-S</link>
-      <guid isPermaLink="false">10001-1004085023-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>BLM Bayerische Landeszentrale für neue Medien Anstalt des öffentl.Rechts · München · €19.91/h · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudenten (m/w/d) im Sachgebiet Wirtschaftliche Jugendhilf...</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18887-x16fuqkf0a-S</link>
-      <guid isPermaLink="false">18887-x16fuqkf0a-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Rhein Lahn Kreis · Bad Ems · €18.42/h · Education &amp; Social</description>
     </item>
   </channel>
 </rss>

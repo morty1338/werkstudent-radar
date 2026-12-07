@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:49:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Datenerfassung und Data Engineering in der Fahrzeugentwicklung (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1661549-1-S</link>
+      <guid isPermaLink="false">12462-1661549-1-S</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>BMW AG · München · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent (w/m/d) Obsoleszenzmanagement – Datenqualität und Lebenszyklusdaten</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1661323-1-S</link>
@@ -41,6 +49,14 @@
       <description>1KOMMA5˚ · Berlin · Data &amp; Analytics</description>
     </item>
     <item>
+      <title>Werkstudent (m/w/d)  Datenkommunikation und Fernwirktechnik</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004108460-S</link>
+      <guid isPermaLink="false">10001-1004108460-S</guid>
+      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>caplog-x GmbH · Leipzig · €16.00/h · Data &amp; Analytics</description>
+    </item>
+    <item>
       <title>Praxissemester/Werkstudent Data-Driven Business Processes (m/w/d), corpuls Kaufering (H...</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2391207-S</link>
       <guid isPermaLink="false">12811-2391207-S</guid>
@@ -63,14 +79,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>LDB Gruppe · Berlin · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Working Student Applied Artificial Intelligence (m/f/x)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/logivations/working-student-applied-artificial-intelligence-munich-476566</link>
-      <guid isPermaLink="false">an:working-student-applied-artificial-intelligence-munich-476566</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Logivations · München · Data &amp; Analytics · no German needed</description>
     </item>
     <item>
       <title>Werkstudent Campaign Analytics | Live Entertainment (m/w/d)</title>
@@ -175,30 +183,6 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>ProSiebenSat.1 Media SE · München · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Master Data Management</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004090069-S</link>
-      <guid isPermaLink="false">10001-1004090069-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>United Internet AG · Montabaur · €17.00/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Frontendentwicklung &amp; Data Analytics für Zellabsicherung (w/m/x)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1659205-1-S</link>
-      <guid isPermaLink="false">12462-1659205-1-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>BMW AG · München · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Supply Chain Management &amp; Analytics (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15639-499547936-S</link>
-      <guid isPermaLink="false">15639-499547936-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Zeppelin Baumaschinen GmbH · Garching bei München · Data &amp; Analytics</description>
     </item>
   </channel>
 </rss>

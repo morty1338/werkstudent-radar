@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:49:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent Grundsatzmanagement (m|w|d)</title>
@@ -87,46 +87,6 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Markt Pilot · Stuttgart · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) als Assistenz der Werkleitung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208850599-S</link>
-      <guid isPermaLink="false">10000-1208850599-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Rittal GmbH &amp; Co. KG · Haiger · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Portfolioanalyse Renewables und Flexibilität (m/w/d),Cottbus,Berlin</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2388042-S</link>
-      <guid isPermaLink="false">12811-2388042-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Lausitz Energie Kraftwerke AG · €16.00/h · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Out-of-Home Administration &amp; Vertragsmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16088-3156585_4109109-S</link>
-      <guid isPermaLink="false">16088-3156585_4109109-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>DPD Deutschland GmbH · Nürnberg · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Founder's Office Ops (Working Student)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/mello/founders-office-ops-working-student-berlin-356533</link>
-      <guid isPermaLink="false">an:founders-office-ops-working-student-berlin-356533</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Mello · Berlin · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Telefonsupport und Assistenz der Geschäftsführung</title>
-      <link>https://www.arbeitnow.com/jobs/companies/first-b2b-service-gmbh/werkstudent-telefonsupport-und-assistenz-der-geschaftsfuhrung-stuttgart-180660</link>
-      <guid isPermaLink="false">an:werkstudent-telefonsupport-und-assistenz-der-geschaftsfuhrung-stuttgart-180660</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>First B2B Service GmbH · Stuttgart · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/consulting.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:49:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (m/w/d) - Consulting Einkauf</title>
@@ -49,44 +49,12 @@
       <description>Siemens AG · Erlangen · Consulting &amp; Strategy · no German needed</description>
     </item>
     <item>
-      <title>Praktikant / Werkstudent / Abschlussarbeit Entwicklung oder Beratung (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/flexus-ag/praktikant-werkstudent-abschlussarbeit-entwicklung-oder-beratung-wurzburg-191353</link>
-      <guid isPermaLink="false">an:praktikant-werkstudent-abschlussarbeit-entwicklung-oder-beratung-wurzburg-191353</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>Flexus AG · Würzburg · Consulting &amp; Strategy</description>
-    </item>
-    <item>
       <title>Strategy &amp; Revenue Operations Working Student</title>
       <link>https://www.arbeitnow.com/jobs/companies/celonis/strategy-revenue-operations-working-student-munich-465224</link>
       <guid isPermaLink="false">an:strategy-revenue-operations-working-student-munich-465224</guid>
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>Consulting &amp; Strategy</category>
       <description>celonis · München · Consulting &amp; Strategy · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Strategy &amp; Corporate Development</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2314090-S</link>
-      <guid isPermaLink="false">19410-2314090-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>secunet Security Networks AG · München · €15.00/h · Consulting &amp; Strategy</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Strategy &amp; Reputation</title>
-      <link>https://www.arbeitnow.com/jobs/companies/zcg-ug-haftungsbeschrankt/werkstudent-strategy-reputation-hamburg-78403</link>
-      <guid isPermaLink="false">an:werkstudent-strategy-reputation-hamburg-78403</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>ZCG UG (haftungsbeschränkt) · Hamburg · Consulting &amp; Strategy</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Wirtschaftsingenieurwesen im Projektmanagement KI-Beratung</title>
-      <link>https://www.arbeitnow.com/jobs/companies/niologic/werkstudentin-wirtschaftsingenieurwesen-im-projektmanagement-ki-beratung-hurth-228081</link>
-      <guid isPermaLink="false">an:werkstudentin-wirtschaftsingenieurwesen-im-projektmanagement-ki-beratung-hurth-228081</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>niologic · Hürth · Consulting &amp; Strategy</description>
     </item>
   </channel>
 </rss>

@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/retail.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:49:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Servicekraft / Spielhallenaufsicht (m/w/d) in VZ, TZ oder als Werkstudent</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004118259-S</link>
+      <guid isPermaLink="false">10001-1004118259-S</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>Spielkönig Antz GmbH · Schmelz · €14.00/h · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Werkstudent im Verkauf (m/w/d) Dallgow-Döberitz, 2125 Dallgow-Döberitz</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2393516-S</link>
+      <guid isPermaLink="false">12811-2393516-S</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>Getränke Hoffmann Ost 1 GmbH · Dallgow-Döberitz · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) im Verkauf</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14543-26062-1806804-0-S</link>
+      <guid isPermaLink="false">14543-26062-1806804-0-S</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>NKD Deutschland GmbH · Monheim · Retail &amp; Hospitality</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1473723-8224-1-S</link>
@@ -116,14 +140,6 @@
       <title>Werkstudent (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12942-1654641-2-S</link>
       <guid isPermaLink="false">12942-1654641-2-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>Dirk Rossmann GmbH · Berlin · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12942-1660271-1-S</link>
-      <guid isPermaLink="false">12942-1660271-1-S</guid>
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Retail &amp; Hospitality</category>
       <description>Dirk Rossmann GmbH · Berlin · Retail &amp; Hospitality</description>
@@ -279,30 +295,6 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>Retail &amp; Hospitality</category>
       <description>Isabella Glutenfreie Pâtisserie GmbH &amp; Co. KG · Köln · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent I Markenbotschafter (m/w/d) im Sportfachhandel in München</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004086166-S</link>
-      <guid isPermaLink="false">10001-1004086166-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>P.A.C. GmbH · München · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) im Einzelhandel gesucht!</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004086976-S</link>
-      <guid isPermaLink="false">10001-1004086976-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>O &amp; E Lassner KG · Viernheim · €15.50/h · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Filialmanagement / Store Operations</title>
-      <link>https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudent-filialmanagement-store-operations-rostock-73697</link>
-      <guid isPermaLink="false">an:werkstudent-filialmanagement-store-operations-rostock-73697</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>Gusti Leder GmbH · Rostock · €18.00/h · Retail &amp; Hospitality</description>
     </item>
   </channel>
 </rss>

@@ -6,8 +6,64 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/it.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:49:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent IT (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004122498-S</link>
+      <guid isPermaLink="false">10001-1004122498-S</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Imparat Farbwerk Iversen &amp; Mähl GmbH &amp; Co. KG · Glinde · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent Digitalisierung und KI in der Exterieurentwicklung (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1661554-1-S</link>
+      <guid isPermaLink="false">12462-1661554-1-S</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>BMW AG · München · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent*in (all gender) IT Security / Informationssicherheit</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-1fa2e971_JB5302381-S</link>
+      <guid isPermaLink="false">13635-1fa2e971_JB5302381-S</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>usd AG · Köln · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent in Digitalization Field Service (w/m/div.)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF302679S-58276a1-S</link>
+      <guid isPermaLink="false">15986-REF302679S-58276a1-S</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Robert Bosch GmbH · München · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) - Software Development &amp; AI</title>
+      <link>https://www.arbeitnow.com/jobs/companies/promos-consult-gmbh/werkstudent-software-development-ai-berlin-313078</link>
+      <guid isPermaLink="false">an:werkstudent-software-development-ai-berlin-313078</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Promos Consult Gmbh · Berlin · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent:in AI Workflow Architect (m/w/d) I Hybrid</title>
+      <link>https://www.arbeitnow.com/jobs/companies/palmer-hargreaves-gmbh/werkstudentin-ai-workflow-architect-i-hybrid-cologne-485516</link>
+      <guid isPermaLink="false">an:werkstudentin-ai-workflow-architect-i-hybrid-cologne-485516</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Palmer Hargreaves GmbH · Köln · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Working Student Software Engineering - Learning Experience (all genders)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/revel8/working-student-software-engineering-learning-experience-all-genders-munich-51170</link>
+      <guid isPermaLink="false">an:working-student-software-engineering-learning-experience-all-genders-munich-51170</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Revel8 · München · IT &amp; Software · no German needed</description>
+    </item>
     <item>
       <title>DPS Business Solutions GmbH: Werkstudent IT-Projektmanagement &amp; Technical Solutions (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3084561796511601-S</link>
@@ -321,14 +377,6 @@
       <description>Loopario · Dortmund · IT &amp; Software</description>
     </item>
     <item>
-      <title>Werkstudent (m/w/d) KI-Entwicklung &amp; Cloud - ERP Software</title>
-      <link>https://www.arbeitnow.com/jobs/companies/selectline-group/werkstudent-ki-entwicklung-cloud-erp-software-magdeburg-14648</link>
-      <guid isPermaLink="false">an:werkstudent-ki-entwicklung-cloud-erp-software-magdeburg-14648</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>SelectLine Group · Magdeburg · IT &amp; Software</description>
-    </item>
-    <item>
       <title>Werkstudent (m/w/d) im Bereich Cloud Governance</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5016938539-S</link>
       <guid isPermaLink="false">12288-5016938539-S</guid>
@@ -361,12 +409,12 @@
       <description>Rohde &amp; Schwarz Messgerätebau GmbH · Memmingen · IT &amp; Software</description>
     </item>
     <item>
-      <title>Werkstudent Prozessoptimierung / Automatisierung (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15086-44606751-121-S</link>
-      <guid isPermaLink="false">15086-44606751-121-S</guid>
+      <title>Werkstudent/ Praktikant Application Engineering - Konstruktion (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636249-7878-8215-S</link>
+      <guid isPermaLink="false">15939-BB-636249-7878-8215-S</guid>
       <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
-      <description>Bechtle AG · Mannheim · IT &amp; Software</description>
+      <description>Rheinmetall AG · Düsseldorf · IT &amp; Software</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d) EHS</title>
@@ -391,6 +439,14 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>TAdmin GmbH · Hamm · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) KI &amp; Automatisierung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092586-S</link>
+      <guid isPermaLink="false">10001-1004092586-S</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Kai Laumann Zimmerei und Bedachungs- GmbH · Wettenberg · IT &amp; Software</description>
     </item>
     <item>
       <title>Werkstudent IT &amp; Digitalisierung (m/w/d)</title>
@@ -495,70 +551,6 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>Riventic GmbH · Bielefeld · €16.00/h · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) – IT / Künstliche Intelligenz (KI)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004084148-S</link>
-      <guid isPermaLink="false">10001-1004084148-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Hertener Stadtwerke GmbH · Herten · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent Produktnachhaltigkeit und Life Cycle Assessment (w/m/x)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1659212-1-S</link>
-      <guid isPermaLink="false">12462-1659212-1-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>BMW AG · München · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Lizenzmanagement</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2377368-S</link>
-      <guid isPermaLink="false">19410-2377368-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>secunet Security Networks AG · München · €15.00/h · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Innovation &amp; Automatisierung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-2930-S</link>
-      <guid isPermaLink="false">20506-2930-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>STRABAG AG · Hannover · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent:in (m/w/d) Digital Construction – BIM &amp; KI-Innovation</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-3056-S</link>
-      <guid isPermaLink="false">20506-3056-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>ED. ZÜBLIN AG · Frankfurt am Main · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent:in (m/w/d) Einkauf, Logistik &amp; Digitalisierung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-4272-S</link>
-      <guid isPermaLink="false">20506-4272-S</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Züblin Umwelttechnik GmbH · Markgröningen · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Business Transformation &amp; KI-Adoption (BWL/VWL)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/chapters-group-ag/werkstudent-business-transformation-ki-adoption-bwl-vwl-cologne-245788</link>
-      <guid isPermaLink="false">an:werkstudent-business-transformation-ki-adoption-bwl-vwl-cologne-245788</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>CHAPTERS Group AG · Köln · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement &amp; kaufmännischer Bereich (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-19791</link>
-      <guid isPermaLink="false">an:werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-19791</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Digitalagentur1 GmbH · Aichach · IT &amp; Software</description>
     </item>
   </channel>
 </rss>
