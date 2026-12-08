@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:13:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:47:09 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d)  im Bereich Datenanalyse und Metadatenpflege</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004129194-S</link>
+      <guid isPermaLink="false">10001-1004129194-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>C.C. Buchner Verlag GmbH &amp; Co. KG · Bamberg · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent:in (m/w/d) für Kanaldatenmanagement &amp; GIS</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004129387-S</link>
+      <guid isPermaLink="false">10001-1004129387-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Stadtverwaltung Ostfildern · Ostfildern · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Datenanalyse und Reporting im Bereich Home Connected</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-77ed2bb3_JB5305604-S</link>
@@ -15,6 +31,14 @@
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Glasfaser Plus GmbH · Köln · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Intern / Working Student Data Engineer – Microsoft Fabric und AI (all genders welcome)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978914-008-S</link>
+      <guid isPermaLink="false">16604-978914-008-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>thyssenkrupp AG Entgeltabrechnung · Dortmund · Data &amp; Analytics · no German needed</description>
     </item>
     <item>
       <title>Werkstudent – Auftragsabwicklung, Export &amp; Stammdatenmanagement (m/w/d)</title>

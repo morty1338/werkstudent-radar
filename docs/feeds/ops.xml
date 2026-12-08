@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/ops.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:13:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:47:09 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent:in Business Operations (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004129330-S</link>
+      <guid isPermaLink="false">10001-1004129330-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>MBU GmbH · Bielefeld · €17.00/h · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Werkstudent im Bereich Zoll des Eigengeschäfts (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1474577-28033-1-S</link>
+      <guid isPermaLink="false">12608-1474577-28033-1-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>REWE Group · Köln · Operations &amp; Logistics</description>
+    </item>
     <item>
       <title>Werkstudent (all genders) Operations, H World International</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2393695-S</link>
@@ -17,12 +33,84 @@
       <description>H World International - Team Center · Frankfurt am Main · Operations &amp; Logistics</description>
     </item>
     <item>
+      <title>Werkstudent (m/w/d) Bestandsmanagement &amp; Logistikprozesse, Langenhagen</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2393887-S</link>
+      <guid isPermaLink="false">12811-2393887-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Bahlsen GmbH &amp; Co. KG, Langenhagen · Langenhagen · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Werkstudent (all genders) Operations</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-2433dc27-c0d0-4e3b--S</link>
+      <guid isPermaLink="false">12951-2433dc27-c0d0-4e3b--S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>H World International Germany · Frankfurt am Main · Operations &amp; Logistics</description>
+    </item>
+    <item>
       <title>Werkstudent*in Logistik-Dienstleister-Management</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1661673-1-S</link>
       <guid isPermaLink="false">13151-1661673-1-S</guid>
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>Mercedes-Benz Group AG · Sindelfingen · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Werkstudent Einkauf (m | w | d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-1001ed50_JB5307201-S</link>
+      <guid isPermaLink="false">13635-1001ed50_JB5307201-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Active Fiber Systems GmbH · Jena · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Werkstudent Warenmanagement (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-144f075e_JB5313150-S</link>
+      <guid isPermaLink="false">13635-144f075e_JB5313150-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Marketplace Amplifier GmbH · Ober-Ramstadt · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) – Akquise im Bereich Immobilien / Senior Living</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-b142bb86_JB5309506-S</link>
+      <guid isPermaLink="false">13635-b142bb86_JB5309506-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Tertianum Premium Group · Berlin · €15.50/h · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Werkstudent Logistik (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-f3015ef2_JB5313457-S</link>
+      <guid isPermaLink="false">13635-f3015ef2_JB5313457-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>MAFI Transport-Systeme GmbH · Tauberbischofsheim · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Werkstudent  Versand (m/w/d) Lufthansa</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15625-5ESP653M1I9PF3AN-S</link>
+      <guid isPermaLink="false">15625-5ESP653M1I9PF3AN-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>HITO High Professionals GmbH Norderstedt · Hamburg · €16.30/h · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Werkstudent Werkslogistik (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636313-7878-9707-S</link>
+      <guid isPermaLink="false">15939-BB-636313-7878-9707-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Rheinmetall AG · Unterlüß · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Operations Koordination - Werkstudent (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/enter-by-baupal-gmbh/operations-koordination-werkstudent-berlin-195277</link>
+      <guid isPermaLink="false">an:operations-koordination-werkstudent-berlin-195277</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Enter by baupal GmbH · Berlin · Operations &amp; Logistics</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d) Bereich Operations Defence</title>
