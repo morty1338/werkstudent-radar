@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/education.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:13:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-1222c46f_JB5303641-S</link>
+      <guid isPermaLink="false">13635-1222c46f_JB5303641-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>medermis clinics GmbH · Augsburg · Education &amp; Social</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) für den Bereich Betreuungsbehörde bzw. Ein...</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18887-14ah8qrtd7-S</link>
@@ -71,30 +79,6 @@
       <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
       <category>Education &amp; Social</category>
       <description>Berufsbildungswerk Südhessen gGmbH · Karben · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Soziale Arbeit - Schwerpunkt Jugendarbeit</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004093328-S</link>
-      <guid isPermaLink="false">10001-1004093328-S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>LANDRATSAMT DILLINGEN A.D.DONAU · Dillingen an der Donau · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent Sozialwesen (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727167-S</link>
-      <guid isPermaLink="false">12384-987727167-S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Actief Würzburg GmbH · Würzburg · €15.00/h · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent Sozialpädagogik (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727237-S</link>
-      <guid isPermaLink="false">12384-987727237-S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Actief Würzburg GmbH · Würzburg · €15.00/h · Education &amp; Social</description>
     </item>
   </channel>
 </rss>

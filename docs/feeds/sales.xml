@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/sales.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:13:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (w/m/d) im technischen Vertrieb für Motion Control und Robotik</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1661825-1-S</link>
+      <guid isPermaLink="false">12465-1661825-1-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>Siemens AG · Fürth · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Sales - Schwerpunkt Akquise</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-42d2b1b9_JB5305922-S</link>
+      <guid isPermaLink="false">13635-42d2b1b9_JB5305922-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>M-A-U-S Seminare gGmbH · Karlsruhe · Sales &amp; Business Development</description>
+    </item>
     <item>
       <title>Werkstudent Vertrieb (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-517858_JB5315874-S</link>
@@ -791,22 +807,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Sales &amp; Business Development</category>
       <description>AUTO1 Group AG · Hattingen · €13.90/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17838-GH25051296101-S</link>
-      <guid isPermaLink="false">17838-GH25051296101-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>AUTO1 Group AG · Heidelberg · €13.90/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17838-GH25051300101-S</link>
-      <guid isPermaLink="false">17838-GH25051300101-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>AUTO1 Group AG · Kiel · €13.90/h · Sales &amp; Business Development</description>
     </item>
   </channel>
 </rss>

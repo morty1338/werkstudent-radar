@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/research.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:13:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (w/m/d) – Collaboration, Processes &amp; Change</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1661820-1-S</link>
+      <guid isPermaLink="false">12465-1661820-1-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Research &amp; Science</category>
+      <description>Siemens AG · Leipzig · Research &amp; Science</description>
+    </item>
+    <item>
+      <title>Werkstudent Learning Management System &amp; Digital Learning Media (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-ceccdb3c_JB5303574-S</link>
+      <guid isPermaLink="false">13635-ceccdb3c_JB5303574-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Research &amp; Science</category>
+      <description>Dornier MedTech Systems GmbH · Weßling · Research &amp; Science</description>
+    </item>
     <item>
       <title>Die Caldic Deutschland GmbH sucht eine/n Werkstudent BWL / Wirtschaftswissenschaften</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004122220-S</link>
@@ -63,30 +79,6 @@
       <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
       <category>Research &amp; Science</category>
       <description>Capricorn Scientific GmbH · Ebsdorfergrund · Research &amp; Science</description>
-    </item>
-    <item>
-      <title>Werkstudent Bioprocessing (x|w|m)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004093793-S</link>
-      <guid isPermaLink="false">10001-1004093793-S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Research &amp; Science</category>
-      <description>Sartorius Corporate Administration GmbH · Göttingen · Research &amp; Science</description>
-    </item>
-    <item>
-      <title>Werkstudent Rechtswissenschaften m/w/d 15,29 EUR/Std.</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-414A271-S</link>
-      <guid isPermaLink="false">14751-414A271-S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Research &amp; Science</category>
-      <description>3raum PersonalManagement KG · Würzburg · €15.67/h · Research &amp; Science</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Sozialpädagogik / Erziehungswissenschaften</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-445A245-S</link>
-      <guid isPermaLink="false">14751-445A245-S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Research &amp; Science</category>
-      <description>WUTOW Professional GmbH · Frankfurt am Main · €22.00/h · Research &amp; Science</description>
     </item>
   </channel>
 </rss>

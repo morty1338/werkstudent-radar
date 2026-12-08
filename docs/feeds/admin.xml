@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:13:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudentin (m/w/d) im Sekretariat / Office Management</title>
+      <link>https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudentin-im-sekretariat-office-management-rostock-278907</link>
+      <guid isPermaLink="false">an:werkstudentin-im-sekretariat-office-management-rostock-278907</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Gusti Leder GmbH · Rostock · Office &amp; Admin</description>
+    </item>
     <item>
       <title>Werkstudent Grundsatzmanagement (m|w|d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-10811-1-S</link>
@@ -39,54 +47,6 @@
       <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Gleiss Lutz Support · Hamburg · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Out-of-Home  Administration &amp; Vertragsmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-48329a04-954a-499f--S</link>
-      <guid isPermaLink="false">12951-48329a04-954a-499f--S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>DPD Service Center Nürnberg · Nürnberg · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent*in KI &amp; Smart Office Management</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1659879-1-S</link>
-      <guid isPermaLink="false">13151-1659879-1-S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Mercedes-Benz Group AG · Sindelfingen · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Tresorverwaltung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19301-987773373-S</link>
-      <guid isPermaLink="false">19301-987773373-S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>R+V Allgemeine Versicherung AG · Wiesbaden · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Officemanagement</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2389530-S</link>
-      <guid isPermaLink="false">20456-2389530-S</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Asklepios Westklinikum Hamburg GmbH · Hamburg · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Founder's Associate / PA/ Assistenz (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/lme-it-ug/founders-associate-pa-assistenz-bochum-93114</link>
-      <guid isPermaLink="false">an:founders-associate-pa-assistenz-bochum-93114</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>LME IT UG · Bochum · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Working Student/Intern Office Support &amp; Feel-Good Management (m/f/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/markt-pilot/working-student-intern-office-support-feel-good-management-stuttgart-471879</link>
-      <guid isPermaLink="false">an:working-student-intern-office-support-feel-good-management-stuttgart-471879</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Markt Pilot · Stuttgart · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>

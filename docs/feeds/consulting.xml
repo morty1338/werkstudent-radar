@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/consulting.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:54:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:13:28 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (m/w/d) - Consulting Einkauf</title>
@@ -39,22 +39,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Consulting &amp; Strategy</category>
       <description>KORIAN Holding GmbH · München · Consulting &amp; Strategy</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Market &amp; Strategic Intelligence</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1653672-2-S</link>
-      <guid isPermaLink="false">12465-1653672-2-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>Siemens AG · Erlangen · Consulting &amp; Strategy · no German needed</description>
-    </item>
-    <item>
-      <title>Strategy &amp; Revenue Operations Working Student</title>
-      <link>https://www.arbeitnow.com/jobs/companies/celonis/strategy-revenue-operations-working-student-munich-465224</link>
-      <guid isPermaLink="false">an:strategy-revenue-operations-working-student-munich-465224</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>celonis · München · Consulting &amp; Strategy · no German needed</description>
     </item>
   </channel>
 </rss>
