@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:47:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:59:37 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent AI &amp; Data Engineering (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17402-44621391-128-S</link>
+      <guid isPermaLink="false">17402-44621391-128-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>ENERCON GmbH · Bremen · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d)  im Bereich Datenanalyse und Metadatenpflege</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004129194-S</link>
@@ -135,14 +143,6 @@
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>ProSiebenSat.1 Media SE · München · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent:in in Tech – Product Development, BI &amp; Onboarding (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/nu-estate-gmbh/werkstudentin-in-tech-product-development-bi-onboarding-hamburg-147758</link>
-      <guid isPermaLink="false">an:werkstudentin-in-tech-product-development-bi-onboarding-hamburg-147758</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>nu estate GmbH · Hamburg · €17.50/h · Data &amp; Analytics</description>
     </item>
   </channel>
 </rss>

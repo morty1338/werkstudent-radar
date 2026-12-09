@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:47:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:59:37 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) im Bereich Krankenversicherung und Lebensversicherung, Hauptverwaltung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2394426-S</link>
+      <guid isPermaLink="false">12811-2394426-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>HanseMerkur Krankenversicherung AG · Hamburg · €20.42/h · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent Geschäftsmodellentwicklung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16470-44619111-128-S</link>
+      <guid isPermaLink="false">16470-44619111-128-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Telefónica Germany GmbH &amp; Co. OHG · München · Office &amp; Admin</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) kaufmännischer Bereich</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208951036-S</link>
@@ -65,14 +81,6 @@
       <description>Gusti Leder GmbH · Rostock · Office &amp; Admin</description>
     </item>
     <item>
-      <title>Werkstudent Grundsatzmanagement (m|w|d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-10811-1-S</link>
-      <guid isPermaLink="false">12728-10811-1-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>envia Mitteldeutsche Energie AG · Kabelsketal · Office &amp; Admin</description>
-    </item>
-    <item>
       <title>Werkstudent Reception / Empfangskraft (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-89ef1eb9-b635-4dbf--S</link>
       <guid isPermaLink="false">12951-89ef1eb9-b635-4dbf--S</guid>
@@ -87,14 +95,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Handwerkskammer der Pfalz Kais erslautern · Kaiserslautern · €17.41/h · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Office Service (w/m/d), Hamburg</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2389988-S</link>
-      <guid isPermaLink="false">12811-2389988-S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Gleiss Lutz Support · Hamburg · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>

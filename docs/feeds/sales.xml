@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/sales.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:47:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:59:37 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (w/m/d) im Bereich Sales / Business Development</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1662299-1-S</link>
+      <guid isPermaLink="false">12465-1662299-1-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>Siemens AG · Düsseldorf · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Werkstudent*in Business Development (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/earthbound-gmbh/werkstudentin-business-development-berlin-423127</link>
+      <guid isPermaLink="false">an:werkstudentin-business-development-berlin-423127</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>Earthbound GmbH · Berlin · Sales &amp; Business Development</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) für angewandte KI im Brodos Business Development</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004128867-S</link>
@@ -666,14 +682,6 @@
     </item>
     <item>
       <title>Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17838-GH25051244101-S</link>
-      <guid isPermaLink="false">17838-GH25051244101-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>AUTO1 Group AG · Bremen · €13.90/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17838-GH25051246101-S</link>
       <guid isPermaLink="false">17838-GH25051246101-S</guid>
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
@@ -799,14 +807,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Sales &amp; Business Development</category>
       <description>AUTO1 Group AG · Gunzenhausen am Altmühlsee · €13.90/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17838-GH25051288101-S</link>
-      <guid isPermaLink="false">17838-GH25051288101-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>AUTO1 Group AG · Hamburg · €13.90/h · Sales &amp; Business Development</description>
     </item>
   </channel>
 </rss>

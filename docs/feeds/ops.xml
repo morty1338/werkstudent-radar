@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/ops.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:47:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:59:37 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Online Einkauf / Digital Buying &amp; Merchandise Planning (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14774-BB-566482-12683-672-S</link>
+      <guid isPermaLink="false">14774-BB-566482-12683-672-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Deichmann SE · Essen · Operations &amp; Logistics</description>
+    </item>
     <item>
       <title>Werkstudent:in Business Operations (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004129330-S</link>
@@ -287,14 +295,6 @@
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>Silvernova GmbH · München · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) KI &amp; Prozessanalyse in der Logistik</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004097322-S</link>
-      <guid isPermaLink="false">10001-1004097322-S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Obermann Logistik GmbH Geschäftsbereich Spedition · Osterode am Harz · Operations &amp; Logistics</description>
     </item>
   </channel>
 </rss>

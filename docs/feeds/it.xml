@@ -6,8 +6,40 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/it.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:47:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:59:37 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent IT / ERP-Systeme (m/w/d/o.G.)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004130243-S</link>
+      <guid isPermaLink="false">10001-1004130243-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>PAVOY GmbH Paul van Oyen Betriebseinrichtungen in Stahl · Hillesheim · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent IT Governance (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5020008326-S</link>
+      <guid isPermaLink="false">12288-5020008326-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Müller Service GmbH · Fischach · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) Cloud Service Platform / Digital Transformation</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1662296-1-S</link>
+      <guid isPermaLink="false">12465-1662296-1-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Siemens AG · Frankfurt am Main · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent IT-Service-Desk (m/w/d), Freiburg</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2394443-S</link>
+      <guid isPermaLink="false">12811-2394443-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Taifun-Tofu GmbH · Freiburg · IT &amp; Software</description>
+    </item>
     <item>
       <title>Werkstudent*in (m/w/) KI &amp; Prozessautomatisierung</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004128715-S</link>
@@ -559,38 +591,6 @@
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>SelectLine Group · Magdeburg · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent Softwareentwicklung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12444-563465375017141-DT-S</link>
-      <guid isPermaLink="false">12444-563465375017141-DT-S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Deutsche Telekom AG · Oberhausen · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent*in IT-Enterprise Operations (m/w/d/-) - congstar GmbH</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12444-563465375069160-DT-S</link>
-      <guid isPermaLink="false">12444-563465375069160-DT-S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Deutsche Telekom AG · Köln · €16.00/h · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent im Bereich Digitalisierung im Fertigungsumfeld (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-3312b3db-eef9-41f7--S</link>
-      <guid isPermaLink="false">12951-3312b3db-eef9-41f7--S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Rohde &amp; Schwarz Messgerätebau GmbH · Memmingen · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent/ Praktikant Application Engineering - Konstruktion (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636249-7878-8215-S</link>
-      <guid isPermaLink="false">15939-BB-636249-7878-8215-S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Rheinmetall AG · Düsseldorf · IT &amp; Software</description>
     </item>
   </channel>
 </rss>

@@ -6,8 +6,80 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/engineering.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:47:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:59:37 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (w/m/d) für Automatisierungstechnik im Technical and Specialist Support</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1662286-1-S</link>
+      <guid isPermaLink="false">12465-1662286-1-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Siemens AG · Fürth · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Working Student (m/f/d) – 6G Proactive Scheduling &amp; Simulation</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1662287-1-S</link>
+      <guid isPermaLink="false">12465-1662287-1-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Siemens AG · Garching an der Alz · Engineering &amp; Production · no German needed</description>
+    </item>
+    <item>
+      <title>Werkstudent Life-Cycle-Management Stationen (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12706-44621964-128-S</link>
+      <guid isPermaLink="false">12706-44621964-128-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Amprion GmbH · Dortmund · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent*in Koordination von Dauerlauf &amp; ADAS Field Testing</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1661952-1-S</link>
+      <guid isPermaLink="false">13151-1661952-1-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Mercedes-Benz Group AG · Sindelfingen · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Working Student Automotive Test Bench &amp; Vehicle Testing Support</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1661972-1-S</link>
+      <guid isPermaLink="false">13151-1661972-1-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Mercedes-Benz Group AG · Sindelfingen · Engineering &amp; Production · no German needed</description>
+    </item>
+    <item>
+      <title>Werkstudent*in Ladesystemintegration</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1662194-1-S</link>
+      <guid isPermaLink="false">13151-1662194-1-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Mercedes-Benz Group AG · Sindelfingen · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent PV-Betrieb (m/w/d) | Bochum</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14763-44619299-128-S</link>
+      <guid isPermaLink="false">14763-44619299-128-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Vonovia SE · Bochum · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent:in im Bereich Branchenmanagement (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18340-20241a22c985e6f4cc6-S</link>
+      <guid isPermaLink="false">18340-20241a22c985e6f4cc6-S</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>JUMO GmbH &amp; Co. KG · Fulda · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Working Student, Launch Vehicle Structures (m/f/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-launch-vehicle-structures-parsdorf-bavaria-292725</link>
+      <guid isPermaLink="false">an:working-student-launch-vehicle-structures-parsdorf-bavaria-292725</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>isaraerospace · Parsdorf · Engineering &amp; Production · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Qualitätskontrolllabor im Bereich BtM</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208952842-S</link>
@@ -95,14 +167,6 @@
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>LESER GmbH &amp; Co. KG · Hamburg · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent Unfallforschung (w/m/d), ADAC Technikzentrum Landsberg am Lech</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2393587-S</link>
-      <guid isPermaLink="false">12811-2393587-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>ADAC e.V. · Landsberg am Lech · Engineering &amp; Production</description>
     </item>
     <item>
       <title>Werkstudent*in im Supplier Performance Engineering</title>
@@ -649,22 +713,6 @@
       <description>AMAND Bau NRW  GmbH &amp; Co. KG · Duisburg · €18.50/h · Engineering &amp; Production</description>
     </item>
     <item>
-      <title>Werkstudent Bauingenieurwesen (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261202-43129293-S</link>
-      <guid isPermaLink="false">19192-261202-43129293-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>SEH Engineering GmbH · Duisburg · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent BWL / Logistik / Wirtschaftsingenieurwesen - Bereich Supply Chain Management (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-3963f81854057d92-S</link>
-      <guid isPermaLink="false">19220-3963f81854057d92-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Bonback Übach-Palenberg GmbH &amp; Co. KG · Übach-Palenberg · Engineering &amp; Production</description>
-    </item>
-    <item>
       <title>Werkstudent/-in (m/w/d) im Bereich Hardware / Konstruktion</title>
       <link>https://www.arbeitnow.com/jobs/companies/pixel-robotics/werkstudent-in-im-bereich-hardware-konstruktion-munich-375</link>
       <guid isPermaLink="false">an:werkstudent-in-im-bereich-hardware-konstruktion-munich-375</guid>
@@ -759,54 +807,6 @@
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>Die Autobahn GmbH des Bundes Niederlassung Nordwest (Hannover) · Bad Gandersheim · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Jura-Werkstudent Legal AI Support &amp; Legal Engineering (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/silvernova-gmbh/jura-werkstudent-legal-ai-support-legal-engineering-munich-90257</link>
-      <guid isPermaLink="false">an:jura-werkstudent-legal-ai-support-legal-engineering-munich-90257</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Silvernova GmbH · München · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Working Student – Wire Harness Engineering (m/f/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-wire-harness-engineering-gilching-342865</link>
-      <guid isPermaLink="false">an:working-student-wire-harness-engineering-gilching-342865</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Quantum-Systems GmbH · Gilching · Engineering &amp; Production · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Produktions- und Logistikprozesse</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004097359-S</link>
-      <guid isPermaLink="false">10001-1004097359-S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Schirmer Maschinen GmbH · Verl · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent HSE, Umwelt- &amp; Energiemanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004097669-S</link>
-      <guid isPermaLink="false">10001-1004097669-S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>DreBo Werkzeugfabrik GmbH · Altshausen · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Tiefbau</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004098117-S</link>
-      <guid isPermaLink="false">10001-1004098117-S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Peter Gross Infrastruktur GmbH &amp; Co. KG · St. Ingbert · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Technische Dokumentation F&amp;E</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004100243-S</link>
-      <guid isPermaLink="false">10001-1004100243-S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>EBRO ARMATUREN Gebr. Bröer GmbH · Hagen · €17.00/h · Engineering &amp; Production</description>
     </item>
   </channel>
 </rss>

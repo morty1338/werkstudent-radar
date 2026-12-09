@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:47:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:59:37 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Projektentwicklung Photovoltaik</title>
+      <link>https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-127651</link>
+      <guid isPermaLink="false">an:werkstudent-projektentwicklung-photovoltaik-berlijn-127651</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Novar Nederland BV · Berlijn · Design &amp; UX</description>
+    </item>
     <item>
       <title>Werkstudent (w/m/d) Grafikdesign</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-7cff0db8_JB5315252-S</link>
@@ -55,30 +63,6 @@
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>eleQtron GmbH · Hamburg · Design &amp; UX · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent:in AI Product Design (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004093734-S</link>
-      <guid isPermaLink="false">10001-1004093734-S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Railslove GmbH · Köln · €18.00/h · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Praktikum / Werkstudent (m/w/d) Photovoltaik / Elektrotechnik</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004101120-S</link>
-      <guid isPermaLink="false">10001-1004101120-S</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>powernovo GmbH · Reinbek · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent Videoschnitt und Content Marketing (m/w/d) mit Übernahmeperspektive</title>
-      <link>https://www.arbeitnow.com/jobs/companies/ready-to-rock-marketing-gmbh/werkstudent-videoschnitt-und-content-marketing-mit-ubernahmeperspektive-hamburg-276774</link>
-      <guid isPermaLink="false">an:werkstudent-videoschnitt-und-content-marketing-mit-ubernahmeperspektive-hamburg-276774</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Ready to Rock Marketing GmbH · Hamburg · Design &amp; UX</description>
     </item>
   </channel>
 </rss>
