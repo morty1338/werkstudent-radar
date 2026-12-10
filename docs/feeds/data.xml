@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:22:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:59:08 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Data Analytics &amp; Data Engineering (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662998-1-S</link>
+      <guid isPermaLink="false">12462-1662998-1-S</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>BMW AG · München · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent Integrale Fahrzeugsicherheit und Datenanalyse (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1663005-1-S</link>
+      <guid isPermaLink="false">12462-1663005-1-S</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>BMW AG · München · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent Projektassistenz Data Governance (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-d9db3ac9-aa6d-4711--S</link>
@@ -15,6 +31,14 @@
       <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>DPD Deutschland GmbH · Karlstein am Main · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent:in / Praktikant:in: Analytics Engineering &amp; BI – Supply Chain (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/1komma50/werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-332961</link>
+      <guid isPermaLink="false">an:werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-332961</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>1KOMMA5˚ · Berlin · Data &amp; Analytics</description>
     </item>
     <item>
       <title>Werkstudent Datenmanagement und Reporting (w|m|d)</title>
