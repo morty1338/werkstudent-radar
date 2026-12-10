@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/marketing.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:09:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:22:32 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent Marketing, Content Creation &amp; Employer Branding (m/w/d)</title>
@@ -127,6 +127,14 @@
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <category>Marketing &amp; Communication</category>
       <description>ASML Berlin AG · Berlin · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent Social Media &amp; Content Creation (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004126792-S</link>
+      <guid isPermaLink="false">10001-1004126792-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>Deutsche Steinzeug Solar Ceramics GmbH · Alfter · Marketing &amp; Communication</description>
     </item>
     <item>
       <title>Praktikum / Trainee / Werkstudent (m/w/d) – Büro, E-Commerce, Lager und Logistik</title>
@@ -521,14 +529,6 @@
       <description>Kooku · Mitte · Marketing &amp; Communication</description>
     </item>
     <item>
-      <title>Werkstudent (all genders) Marketing</title>
-      <link>https://www.arbeitnow.com/jobs/companies/bsi-software/werkstudent-all-genders-marketing-hamburg-217001</link>
-      <guid isPermaLink="false">an:werkstudent-all-genders-marketing-hamburg-217001</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>BSI Software · Hamburg · Marketing &amp; Communication</description>
-    </item>
-    <item>
       <title>Werkstudent Influencer Marketing (m/w/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/tretmann/werkstudent-influencer-marketing-berlin-61978</link>
       <guid isPermaLink="false">an:werkstudent-influencer-marketing-berlin-61978</guid>
@@ -543,62 +543,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Marketing &amp; Communication</category>
       <description>Ritter von Gral GmbH · Cottbus · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent Performance Marketing (all genders)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-55221-YF-S</link>
-      <guid isPermaLink="false">12117-YF-55221-YF-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Union Tank Eckstein GmbH &amp; Co. KG · Kleinostheim · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent Social, Editorial und Digital Media (w/m/x)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1660281-1-S</link>
-      <guid isPermaLink="false">12462-1660281-1-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>BMW AG · München · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Unternehmenskommunikation</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15023-000753019c3001-S</link>
-      <guid isPermaLink="false">15023-000753019c3001-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Hamburger Hafen und Logistik AG · Hamburg · €22.40/h · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent/in Marketing (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/oikana-gmbh/werkstudent-in-marketing-kiel-244284</link>
-      <guid isPermaLink="false">an:werkstudent-in-marketing-kiel-244284</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Oikana GmbH · Kiel · €19.00/h · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Influencer Marketing &amp; Brand Ambassador Management</title>
-      <link>https://www.arbeitnow.com/jobs/companies/naughty-nuts/werkstudent-influencer-marketing-brand-ambassador-management-cologne-338423</link>
-      <guid isPermaLink="false">an:werkstudent-influencer-marketing-brand-ambassador-management-cologne-338423</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Naughty Nuts · Köln · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent Social Media Manager (m/w/d) Maleki Group &amp; IBF</title>
-      <link>https://www.arbeitnow.com/jobs/companies/maleki-corporate-group/werkstudent-social-media-manager-maleki-group-ibf-frankfurt-am-main-154593</link>
-      <guid isPermaLink="false">an:werkstudent-social-media-manager-maleki-group-ibf-frankfurt-am-main-154593</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Maleki Corporate Group · Frankfurt am Main · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Working Student Marketing &amp; Event Support (f/m/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/eleqtron-gmbh/working-student-marketing-event-support-hamburg-225292</link>
-      <guid isPermaLink="false">an:working-student-marketing-event-support-hamburg-225292</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>eleQtron GmbH · Hamburg · Marketing &amp; Communication · no German needed</description>
     </item>
   </channel>
 </rss>

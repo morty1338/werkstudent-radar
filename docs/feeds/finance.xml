@@ -6,15 +6,15 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/finance.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:09:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:22:32 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
-      <title>Werkstudent Controlling / Sales Controlling (m/w/d), Köln</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2394347-S</link>
-      <guid isPermaLink="false">12811-2394347-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <title>Werkstudent Steuern/Tax (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-MEEHEJ-810-S</link>
+      <guid isPermaLink="false">12518-MEEHEJ-810-S</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
       <category>Finance &amp; Controlling</category>
-      <description>plusserver GmbH · Köln · Finance &amp; Controlling</description>
+      <description>SIXT SE · München · Finance &amp; Controlling</description>
     </item>
     <item>
       <title>Werkstudent Controlling / Sales Controlling (m/w/d), Köln</title>
@@ -249,14 +249,6 @@
       <description>Kevin Kehr · Hamburg · Finance &amp; Controlling</description>
     </item>
     <item>
-      <title>Werkstudent Treasury / Finanzmanagement (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208758377-S</link>
-      <guid isPermaLink="false">10000-1208758377-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>SWE Service GmbH · Erfurt · Finance &amp; Controlling</description>
-    </item>
-    <item>
       <title>Werkstudent Finanzwesen (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004110872-S</link>
       <guid isPermaLink="false">10001-1004110872-S</guid>
@@ -271,14 +263,6 @@
       <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
       <category>Finance &amp; Controlling</category>
       <description>Papierfabrik Adolf Jass GmbH &amp; Co. KG · Fulda · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Vertrieb und Service Finanzprodukte</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5018725928-S</link>
-      <guid isPermaLink="false">12288-5018725928-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>SIGNAL IDUNA Asset Management GmbH · Hamburg · Finance &amp; Controlling</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d) Treasury &amp; AI</title>
@@ -399,30 +383,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Finance &amp; Controlling</category>
       <description>Buena · Berlin · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Risk Management EPT</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1659927-1-S</link>
-      <guid isPermaLink="false">12465-1659927-1-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Siemens AG · München · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent/in (m/w/d) im Team Kreditbanken und Spezialinstitute II</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14089-01517622-S</link>
-      <guid isPermaLink="false">14089-01517622-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Deutsche Bundesbank · Hamburg · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent Finance &amp; Controlling (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15224-44609138-122-S</link>
-      <guid isPermaLink="false">15224-44609138-122-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>ProSiebenSat.1 Media SE · Köln · Finance &amp; Controlling</description>
     </item>
   </channel>
 </rss>

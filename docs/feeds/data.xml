@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:09:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:22:32 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Projektassistenz Data Governance (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-d9db3ac9-aa6d-4711--S</link>
+      <guid isPermaLink="false">12951-d9db3ac9-aa6d-4711--S</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>DPD Deutschland GmbH · Karlstein am Main · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent Datenmanagement und Reporting (w|m|d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12457-1662535-1-S</link>
@@ -191,14 +199,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Logivations · München · Data &amp; Analytics · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent Campaign Analytics | Live Entertainment (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15224-44609662-122-S</link>
-      <guid isPermaLink="false">15224-44609662-122-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>ProSiebenSat.1 Media SE · München · Data &amp; Analytics</description>
     </item>
   </channel>
 </rss>

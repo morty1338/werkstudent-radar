@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:09:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:22:32 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Project Management Office Next Gen ERP (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315824-S</link>
+      <guid isPermaLink="false">13644-315824-S</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>PERI Group · Weißenhorn · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent Produktmanagement (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100919365-S</link>
+      <guid isPermaLink="false">16818-100919365-S</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Westenergie · Dortmund · €17.38/h · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent Produktmanagement (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100919366-S</link>
+      <guid isPermaLink="false">16818-100919366-S</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Westenergie · Essen · €17.38/h · Product &amp; Project Mgmt</description>
+    </item>
     <item>
       <title>Werkstudent (w/m/d) kaufmännisches Projektmanagement</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1662577-1-S</link>
@@ -207,14 +231,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>Airbus Defence and Space GmbH · München · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Projektmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636263-7878-4518-S</link>
-      <guid isPermaLink="false">15939-BB-636263-7878-4518-S</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Rheinmetall AG · Düsseldorf · Product &amp; Project Mgmt</description>
     </item>
   </channel>
 </rss>
