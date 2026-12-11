@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/health.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:59:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:10:10 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Digital Health &amp; Innovation</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-7485d868-45ec-4b0f--S</link>
+      <guid isPermaLink="false">12951-7485d868-45ec-4b0f--S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>VALUNY GmbH · Hannover · Health &amp; Care</description>
+    </item>
     <item>
       <title>Werkstudent/-in Global Learning Campus (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-407c1aa1_JB5318812-S</link>
@@ -57,44 +65,12 @@
       <description>VALUNY GmbH · Hannover · Health &amp; Care</description>
     </item>
     <item>
-      <title>Werkstudent / Aushilfe (m/w/d) im medizinischen Bereich für unser Ärztezentrum Einsteinstraße, MHA</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2393271-S</link>
-      <guid isPermaLink="false">12811-2393271-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>Schön Klinik München Harlaching SE &amp; Co. KG · München · Health &amp; Care</description>
-    </item>
-    <item>
       <title>Werkstudent der Veterinärmedizin (m/w/d), Pferdeklinik Dallgow Altano GmbH</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2392436-S</link>
       <guid isPermaLink="false">12811-2392436-S</guid>
       <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
       <category>Health &amp; Care</category>
       <description>Pferdeklinik Dallgow Altano GmbH · Dallgow-Döberitz · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent Pflegefachkraft mit Bereitschafts- und Nachtdiensten (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004109337-S</link>
-      <guid isPermaLink="false">10001-1004109337-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>Christoph-Dornier-Klinik GmbH · Münster · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent People &amp; Organisation Development (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1473522-28033-1-S</link>
-      <guid isPermaLink="false">12608-1473522-28033-1-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>REWE Group · Köln · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent HSE</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13892-3157748_4111778-S</link>
-      <guid isPermaLink="false">13892-3157748_4111778-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>Heytex Neugersdorf GmbH · Ebersbach-Neugersdorf · Health &amp; Care</description>
     </item>
   </channel>
 </rss>

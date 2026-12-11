@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:59:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:10:10 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent:in Data Analytics &amp; Prozessoptimierung im Grubenbetrieb (m|w|d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f697j0459175-S</link>
+      <guid isPermaLink="false">12336-a26f697j0459175-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>K+S Aktiengesellschaft · Philippsthal (Werra) · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent Data Analytics &amp; Data Engineering (w/m/x)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662998-1-S</link>
@@ -183,46 +191,6 @@
       <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>1KOMMA5˚ · Berlin · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d)  Datenkommunikation und Fernwirktechnik</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004108460-S</link>
-      <guid isPermaLink="false">10001-1004108460-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>caplog-x GmbH · Leipzig · €16.00/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Praxissemester/Werkstudent Data-Driven Business Processes (m/w/d), corpuls Kaufering (H...</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2391207-S</link>
-      <guid isPermaLink="false">12811-2391207-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Corpuls · Kaufering · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Power BI &amp; Multinational Analytics</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19376-44611199-123-S</link>
-      <guid isPermaLink="false">19376-44611199-123-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>HDI AG · Hannover · €17.00/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Data Warehouse (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/ldb-gruppe/werkstudent-data-warehouse-berlin-333045</link>
-      <guid isPermaLink="false">an:werkstudent-data-warehouse-berlin-333045</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>LDB Gruppe · Berlin · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Working Student Applied Artificial Intelligence (m/f/x)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/logivations/working-student-applied-artificial-intelligence-munich-476566</link>
-      <guid isPermaLink="false">an:working-student-applied-artificial-intelligence-munich-476566</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Logivations · München · Data &amp; Analytics · no German needed</description>
     </item>
   </channel>
 </rss>

@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:59:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:10:10 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>GlobalFoundries Management Services GmbH &amp; Co. KG: Werkstudent*in im Bereich Digital Design &amp; Microe</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3105871796943600-S</link>
+      <guid isPermaLink="false">11956-3105871796943600-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>GlobalFoundries Management Services GmbH &amp; Co. KG · Dresden · Design &amp; UX</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Produktdesign &amp; 3D-Visualisierung</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004135578-S</link>
@@ -71,22 +79,6 @@
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>1Komma5° GmbH · Berlin · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Videograf (m/w/d), Vlog-Stil für SoMe  – Werkstudent</title>
-      <link>https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/videograf-vlog-stil-fur-some-werkstudent-berlin-156589</link>
-      <guid isPermaLink="false">an:videograf-vlog-stil-fur-some-werkstudent-berlin-156589</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Lovebetter Gesellschaft für männliche Sexualität mbH · Berlin · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent Social Media (m/w/d) mit Schwerpunkt Video</title>
-      <link>https://www.arbeitnow.com/jobs/companies/brickup-gmbh/werkstudent-social-media-mit-schwerpunkt-video-hamburg-274063</link>
-      <guid isPermaLink="false">an:werkstudent-social-media-mit-schwerpunkt-video-hamburg-274063</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>BrickUp GmbH · Hamburg · Design &amp; UX</description>
     </item>
   </channel>
 </rss>

@@ -3450,6 +3450,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 10001-1004082049-S,dc8be6fc738b3b84,2026-11-27,ok,3,0,,0,content|social_media,de,implicit,0,,,,,
 10001-1004082292-S,aa3c97a18803c22a,2026-11-27,ok,3,0,,0,excel|ms_office|recruiting|word,de,required,1,,,40800,40800,ba
 10001-1004082327-S,eec77daceec42553,2026-11-27,ok,3,0,,0,ms_office|other_erp|sales_skills,de,implicit,1,,math,,,
+10001-1004082497-S,b8c9ee56aa67fe9c,2026-12-11,ok,3,0,,0,excel|ms_office|other_erp|powerbi|production,de,implicit,0,,,,,
 10001-1004083117-S,edfbdd919c88e944,2026-11-28,ok,3,0,,1,crm|ms_office|sales_skills,de,implicit,0,,,,,
 10001-1004083129-S,d121b9b75e8ddbf8,2026-11-28,ok,3,0,,0,graphic_design|social_media,de,implicit,0,,,,,
 10001-1004083322-S,497e1d69cb64c8ad,2026-11-28,ok,3,0,,0,content|social_media,de,implicit,0,,,,,
@@ -3635,6 +3636,8 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 10001-1004117837-S,354723ac3944db05,2026-12-07,ok,3,0,,0,controlling|crm|sales_skills,de,required,0,,,80000,100000,ba
 10001-1004118071-S,e20b880087e4193e,2026-12-07,ok,3,0,,1,procurement|sap|sap_s4,de,required,1,25,,,,
 10001-1004118169-S,4a2778ef8953d313,2026-12-07,ok,3,0,,0,project_mgmt|sap|wordpress,de,implicit,0,,,50000,50000,ba
+10001-1004118680-S,c1fbe33ea26f4123,2026-12-11,ok,3,0,,0,ms_office,de,implicit,0,,,,,
+10001-1004118689-S,4800d8c9a6835bdf,2026-12-11,ok,3,0,,0,ms_office,de,implicit,0,,,,,
 10001-1004119393-S,dc0144c6994564b6,2026-12-07,ok,3,0,,0,sales_skills,de,implicit,0,40,mb,,,
 10001-1004119875-S,70f16feccc71ba11,2026-12-08,ok,3,0,,0,sap,de,required,1,,,42000,50400,ba
 10001-1004120011-S,ce68a4db83f38938,2026-12-07,ok,3,0,,0,customer_service|excel|ms_office|outlook|word,de,required,0,,,,,
@@ -3726,6 +3729,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 10001-1004135622-S,deaebc361fdda8e7,2026-12-10,ok,3,0,,0,labour_law|sap|sap_hcm,de,required,1,,,45000,55000,ba
 10001-1004135785-S,6a097505df0fc4fb,2026-12-09,ok,3,0,,0,crm|paid_social|process_mgmt|sales_skills|sea|seo,de,implicit,0,,,,,
 10001-1004135795-S,cda4246fa33e876c,2026-12-09,ok,3,0,,0,excel|ms_office|outlook|procurement|r|sales_skills|sap|supply_chain|word,de,implicit,1,35,,,,
+10001-1004135842-S,96f4dc7fee2424a6,2026-12-11,ok,3,0,,0,dynamics|ms_office|other_erp|procurement,de,required,1,,,,,
 10001-1004135880-S,18f48a300999e6f4,2026-12-09,ok,3,0,,0,crm|email_marketing|google_analytics|hubspot|online_marketing|paid_social|sea|seo|shopify,de,required,1,,mb,,,
 10001-1004136033-S,7e6f430216dc96be,2026-12-09,ok,3,0,,1,recruiting,de,required,1,,,,,
 10001-1004136229-S,e5a4d0d4d5c8c8a1,2026-12-09,ok,3,0,,1,accounting|datev|excel|ms_office|outlook,de,required,0,,,,,
@@ -3738,6 +3742,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 10001-1004136719-S,bd5e21dc2aea87b6,2026-12-09,ok,3,0,,0,ms_office|tax,de,implicit,0,,,,,
 10001-1004136721-S,bd5e21dc2aea87b6,2026-12-09,ok,3,0,,0,ms_office|tax,de,implicit,0,,,,,
 10001-1004136827-S,1405d3107511dd4e,2026-12-10,ok,3,0,,1,content|illustrator|photoshop|seo|social_media|video|wordpress,de,required,1,,,,,
+10001-1004137197-S,bf2bbb6f4e4e289b,2026-12-11,ok,3,0,,0,driving_licence|paid_social|pr|sea|seo|social_media,de,implicit,0,35,,,,
 10001-1004137425-S,d58df61287db016b,2026-12-10,ok,3,0,,0,ms_office,de,implicit,0,,,,,
 10001-1004137437-S,c1e56df95662bc47,2026-12-10,ok,3,0,,0,ms_office,de,required,1,,,40000,55000,ba
 10001-1004137448-S,2ba5316ec5cb1d77,2026-12-10,ok,3,0,,0,ms_office|sales_skills,de,required,1,,,,,
@@ -3774,6 +3779,13 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 10001-1004142870-S,b76de8b81ed7e0be,2026-12-10,ok,3,0,,0,crm|salesforce,de,required,0,,bwl,,,
 10001-1004143232-S,348b262431dd2127,2026-12-10,ok,3,0,,0,photography|social_media,de,required,0,,,,,
 10001-1004143234-S,54054b3bbb0be95c,2026-12-10,ok,3,0,,0,photography|social_media,de,required,0,,,,,
+10001-1004143332-S,f87b8dd9b6d6fc6b,2026-12-11,ok,3,0,,0,ms_office,de,implicit,0,,,,,
+10001-1004143465-S,e3e71fd31c2cba4f,2026-12-11,ok,3,0,,0,sap|supply_chain,de,implicit,0,,,,,
+10001-1004143611-S,54460fe1b47bf6cb,2026-12-11,ok,3,0,,0,excel|payroll,de,implicit,0,35,,,,
+10001-1004143689-S,080efa1d1bfa9299,2026-12-11,ok,3,1,quereinstieg,0,,de,implicit,0,,,,,
+10001-1004143786-S,8307f16b916d632c,2026-12-11,ok,3,0,,1,it_security|ms_office,de,implicit,0,,,,,
+10001-1004143949-S,a8668d1ba640e7b9,2026-12-11,ok,3,0,,1,genai|rest_api|sales_skills,de,implicit,1,,,,,
+10001-1004144149-S,e2dcacfd0e257980,2026-12-11,ok,3,0,,1,ms_office|sap,de,required,1,39,,,,
 11070-1532773-1-S,ce6ed2087f3a59a2,2026-10-14,ok,3,0,,0,,de,implicit,1,,bwl,,,
 11070-1605348-1-S,6a53ffa138134576,2026-10-14,ok,3,0,,1,consulting|customer_service|excel|google_analytics|other_erp|procurement|sales_skills|sap,en,none,1,,,,,
 11070-1630147-1-S,70a237ed12800406,2026-10-14,ok,3,0,,1,other_erp|sap,en,none,1,,,,,
@@ -3785,6 +3797,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 11081-25OSMR4FO82N7WLW-S,4daf34eb3573d547,2026-11-06,ok,3,0,,0,ms_office|sap|supply_chain,de,implicit,0,35,mb,,,
 11081-28FDO8NGTFC21STX-S,db7b943b2b630f1f,2026-10-28,ok,3,0,,0,driving_licence|labour_law|ms_office|recruiting,de,required,0,,,,,
 11081-2B9R7UMYODG4VNS5-S,3c0e337811d5927c,2026-12-01,ok,3,0,,0,recruiting,de,implicit,0,,,,,
+11081-2KT24QZN4E66Q0E8-S,43f8863db30437d4,2026-12-11,ok,3,0,,0,ms_office,de,required,0,,,,,
 11081-2WZESG4Q9AUT47PG-S,5c5355f8710f2f17,2026-10-14,ok,3,0,,0,customer_service,de,implicit,0,,,,,
 11081-2Z45LW3ZTYC23XXZ-S,02bea09e3bf87095,2026-11-07,ok,3,0,,1,excel|ms_office|outlook|powerpoint|sap,de,required,1,35,wiing,,,
 11081-43ZC67RXAYEJM3VY-S,b3e5a2a694dc200e,2026-10-30,ok,3,0,,0,payroll,de,implicit,0,,,,,
@@ -3854,14 +3867,18 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 11081-WM4U2J0HIFB5MQOA-S,b3e5a2a694dc200e,2026-10-14,ok,3,0,,0,payroll,de,implicit,0,,,,,
 11081-XQMYQD7BZ6UO4HHN-S,7ab0e6b3b5d3ab10,2026-10-14,ok,3,0,,0,ms_office|sap|supply_chain,de,implicit,0,35,mb,,,
 11081-YTYTHXA28X92ZY7C-S,4daf34eb3573d547,2026-12-06,ok,3,0,,0,ms_office|sap|supply_chain,de,implicit,0,35,mb,,,
+11081-YXW8OC8HGX1ORPZS-S,87bc64a32d4857c1,2026-12-11,ok,3,0,,0,ms_office,de,required,0,,,,,
 11081-ZPXI1HZW396DY17Q-S,898c7d6e937b958d,2026-11-04,ok,3,0,,0,supply_chain,de,implicit,0,38,,,,
 11081-ZUMN0OUE2Y02IC5I-S,b06b2eab177fa719,2026-10-14,ok,3,0,,0,recruiting,de,implicit,0,,bwl,45000,58000,ba
 11083-4591549-S,99337c1ee9131997,2026-10-14,ok,3,0,,0,ms_office,de,required,1,,inf,,,
 11112-10016-1798483-0-S,ee1962e1842919bf,2026-10-14,ok,3,0,,0,,de,implicit,0,,,,,
 11112-10649-1804415-0-S,ecc0c9308b77db9e,2026-11-19,ok,3,0,,0,ms_office|process_mgmt|sap,de,required,1,,mb,,,
 11112-13267-1778547-0-S,e71601a88e1e79dc,2026-11-13,ok,3,0,,0,driving_licence|procurement|recruiting,de,implicit,0,,bwl|mb,,,
+11112-13274-1779261-0-S,7297b0a4a73889d6,2026-12-11,ok,3,0,,0,,de,implicit,1,,bwl,,,
 11112-13283-1780505-0-S,f958f5249422565c,2026-11-13,ok,3,0,,0,sales_skills,de,implicit,0,,,,,
 11112-13317-1787641-0-S,24a25d848f0d8aff,2026-12-10,ok,3,0,,0,,de,implicit,0,,bwl,,,
+11112-13318-1787644-0-S,0bcdaa900b930b35,2026-12-11,ok,3,0,,0,,de,implicit,0,,bwl,,,
+11112-13319-1787650-0-S,1bc1896c5dd5356b,2026-12-11,ok,3,0,,0,,de,implicit,0,,bwl,,,
 11112-1411-1663290-1-S,d29323b3af65554a,2026-11-17,ok,3,1,quereinstieg,0,ms_office,de,implicit,0,,,,,
 11112-1572-1799620-0-S,17d436ac3f8dbb01,2026-10-14,ok,3,0,,0,sap|sap_hcm,de,required,1,,,,,
 11112-1753-1803592-0-S,e3a921315cdcf6a9,2026-11-11,ok,3,0,,0,excel|other_erp|word,de,required,0,,,,,
@@ -5332,6 +5349,8 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12122-989410594-S,744d7868bcf89845,2026-12-10,ok,3,0,,0,labour_law|payroll,de,required,0,,,,,
 12122-989429112-S,5e584519ae0c9014,2026-12-10,ok,3,0,,0,ms_office,de,implicit,0,,,,,
 12122-989430242-S,b70eb8d90c3f1d69,2026-12-10,ok,3,0,,0,accounting|ifrs_hgb,de,implicit,0,,,,,
+12122-989473866-S,2a1379d84cc24f3c,2026-12-11,ok,3,0,,0,,de,implicit,0,,,,,
+12122-989533067-S,ad779f2bf85074b8,2026-12-11,ok,3,0,,0,excel|ms_office,de,required,0,,,,,
 12124-DQ5X6IKG9W9KC669-S,bfbd6132eb67767d,2026-10-14,ok,3,0,,0,ms_office|tax,de,implicit,0,40,,45500,52000,ba
 12147-20260930225932-S,3dfe015f66135970,2026-10-14,ok,3,0,,0,excel|ms_office,de,required,1,,,,,
 12147-20261007226297-S,66023c640fb8d499,2026-10-14,ok,3,0,,0,excel|ms_office|other_erp|payroll|sap,de,implicit,0,,,,,
@@ -5472,6 +5491,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12265-422890_JB5256235-S,a5216966aad6442d,2026-10-14,ok,3,0,,0,labour_law|ms_office|payroll,de,required,0,,bwl,34000,45000,ba
 12265-422890_JB5277072-S,a5216966aad6442d,2026-10-20,ok,3,0,,0,labour_law|ms_office|payroll,de,required,0,,bwl,34000,45000,ba
 12265-422890_JB5299703-S,a5216966aad6442d,2026-11-17,ok,3,0,,0,labour_law|ms_office|payroll,de,required,0,,bwl,34000,45000,ba
+12265-422890_JB5320698-S,a5216966aad6442d,2026-12-11,ok,3,0,,0,labour_law|ms_office|payroll,de,required,0,,bwl,34000,45000,ba
 12265-424786_JB5268279-S,ea9054a561a046ce,2026-10-14,ok,3,0,,0,sales_skills,de,implicit,1,,,34000,40000,ba
 12265-424786_JB5289265-S,ea9054a561a046ce,2026-11-03,ok,3,0,,0,sales_skills,de,implicit,1,,,34000,40000,ba
 12265-429832_JB5268277-S,bfa5428b56b59fbc,2026-10-14,ok,3,0,,0,customer_service|ms_office|other_erp|sales_skills,de,required,1,,et,36000,48000,ba
@@ -5647,6 +5667,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12265-527305_JB5294559-S,dc559e605f6da965,2026-11-10,ok,3,0,,0,labour_law|ms_office|recruiting|sap|sap_hcm,de,required,1,40,bwl,42000,52000,ba
 12265-527305_JB5314675-S,dc559e605f6da965,2026-12-05,ok,3,0,,0,labour_law|ms_office|recruiting|sap|sap_hcm,de,required,1,40,bwl,42000,52000,ba
 12265-527815_JB5297087-S,3b62510ec66d8f4b,2026-11-13,ok,3,0,,0,content|quality|social_media,de,required,0,,bwl|comm,48000,70000,ba
+12265-528004_JB5320525-S,c0f98358b02b38dd,2026-12-11,ok,3,0,,0,crm|other_erp|sales_skills,de,required,1,,et,48000,53000,ba
 12265-528571_JB5302271-S,15615161fa5aa721,2026-11-20,ok,3,0,,0,excel|ms_office|outlook|recruiting|word,de,required,1,,bwl|et,45000,55000,ba
 12265-528907_JB5304604-S,9000323b4a5ca3b4,2026-11-24,ok,3,0,,0,crm|quality|sales_skills|salesforce|sap|sap_s4,de,implicit,0,,et|inf|math|wiinf,80000,100000,ba
 12265-529138_JB5305979-S,69fa5238bccaee82,2026-11-25,ok,3,0,,0,google_workspace|ms_office|sap,de,required,1,30,et,36000,42000,ba
@@ -7947,6 +7968,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12444-563465374092035-DT-S,00c8489637359319,2026-10-14,ok,3,0,,0,,de,required,1,,,,,
 12444-563465374759685-DT-S,d4b08adfe35f541a,2026-12-02,ok,3,0,,1,consulting,de,required,1,,,,,
 12444-563465375018507-DT-S,0a65a3abdb3de127,2026-12-02,ok,3,0,,0,crm|dotnet,de,implicit,0,,,,,
+12444-563465375084368-DT-S,a9f202b1aae1a24a,2026-12-11,ok,3,0,,1,android,de,implicit,0,,,,,
 12456-1498620-4-S,f106217dcf0b9daa,2026-10-20,ok,3,0,,0,ms_office,de,implicit,0,,,,,
 12456-1608367-1-S,94dbc7c387194ca0,2026-10-14,ok,3,0,,0,ms_office|payroll,de,implicit,0,,,,,
 12456-1634958-1-S,e815cfb3c8e6659e,2026-10-14,ok,3,0,,0,ms_office|payroll,de,implicit,0,,,,,
@@ -8081,7 +8103,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12514-202611r031kvs01-S,2e6beaac054667d9,2026-11-13,ok,3,0,,0,,de,implicit,0,,,,,
 12514-202611t000sps01-S,9a066305b758cc6c,2026-11-03,ok,3,1,quereinstieg,0,excel|ms_office|other_erp|production|supply_chain,de,required,1,,,,,
 12514-202612n045pes01-S,3ee77c06e173b450,2026-12-09,ok,3,0,,0,ms_office,de,required,0,,,,,
-12518-07GIBU-XNN-S,dc70ae0d7efba315,2026-12-09,ok,3,0,,0,social_media|video,de,required,0,,,,,
+12518-07GIBU-XNN-S,1459c82e07512f08,2026-12-11,ok,3,0,,0,video,de,required,0,,,,,
 12518-0WV5NW-73N-S,f4b5c86a87fa6235,2026-10-22,ok,3,0,,1,crm|online_marketing,de,implicit,0,,,,,
 12518-0WV5NW-PIP-S,f4b5c86a87fa6235,2026-11-20,ok,3,0,,1,crm|online_marketing,de,implicit,0,,,,,
 12518-1VTYPO-M6G-S,ba8fad55d96328f9,2026-12-09,ok,3,0,,0,content|paid_social|social_media|video,de,required,1,,comm,38146,38146,text
@@ -9025,8 +9047,10 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12811-2394840-S,b465f1cb6cad5133,2026-12-09,ok,3,0,,1,labour_law|ms_office,de,implicit,0,,bwl,,,
 12811-2395236-S,6c7d9fc4f5c39bf7,2026-12-09,ok,3,0,,0,crm|it_support|sql,de,implicit,0,,,,,
 12811-2395241-S,4a32c589eb979c58,2026-12-10,ok,3,0,,0,excel|ms_office|outlook|powerpoint|word,de,required,0,,,,,
+12811-2395539-S,1be383c4ecaf2266,2026-12-11,ok,3,0,,0,labour_law|ms_office|payroll|sap,de,implicit,0,,bwl|math,,,
 12811-2395548-S,ac0315546b5a7517,2026-12-10,ok,3,0,,0,ms_office,de,implicit,0,20,,,,
 12811-2395550-S,658a3c7c705db6bd,2026-12-10,ok,3,0,,0,ms_office,de,implicit,0,20,,,,
+12811-2396159-S,f3d769e475e57b2d,2026-12-11,ok,3,0,,0,ms_office|sap,de,implicit,0,,,,,
 12814-13327364-S,5b638e68b3521930,2026-11-06,ok,3,1,english,1,,en,none,1,,,,,
 12814-13332387-S,6df207a0f54acc8f,2026-10-14,ok,3,0,,1,,en,none,1,,,,,
 12814-13340759-S,78e23ac4871d5f57,2026-10-14,ok,3,1,quereinstieg,0,,de,required,0,,,,,
@@ -9155,6 +9179,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12908-065445251-S,86f7fac37a0402f7,2026-12-05,ok,3,0,,0,ms_office|recruiting,de,required,1,,,,,
 12908-065500588-S,8121dadd890e89c8,2026-12-08,ok,3,0,,1,git,de,required,1,,,,,
 12908-065513539-S,e60a51d3e74b27a0,2026-12-09,ok,3,0,,0,canva|recruiting|social_media,de,implicit,0,,,,,
+12908-065538974-S,ecc411439f91801c,2026-12-11,ok,3,0,,0,crm|ms_office,de,implicit,0,40,,,,
 12913-0aba2ebfa545fa33-S,753bfeb3566f7466,2026-11-17,ok,3,0,,0,ms_office,de,required,0,30,,,,
 12913-4a9d743948ed4383-S,5762b0fe89cadefb,2026-10-14,ok,3,0,,0,,de,required,1,,,,,
 12913-d0858bb3cc9bf91b-S,f4bdb8ed2117f6d7,2026-12-05,ok,3,0,,0,recruiting,de,implicit,0,,,,,
@@ -9202,6 +9227,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12916-0036X0333049959-S,004f19c4be920974,2026-12-01,ok,3,1,quereinstieg,0,excel|ms_office,de,required,0,,,,,
 12916-0037X0333049961-S,49bf76f457abfc61,2026-12-01,ok,3,1,quereinstieg,0,excel|ms_office,de,required,0,,,,,
 12916-0037X0333049984-S,913b3d30d950efcb,2026-12-01,ok,3,0,,0,customer_service|sales_skills,de,implicit,1,,,,,
+12916-0038X0333050284-S,f7bc2b33fb178e89,2026-12-11,ok,3,0,,0,excel|ms_office,de,required,0,,et,,,
 12916-0046X0333048859-S,dde80132b544ad75,2026-10-15,ok,3,0,,0,excel|ms_office,de,required,1,,,,,
 12931-10649-1804416-0-S,ecc0c9308b77db9e,2026-11-19,ok,3,0,,0,ms_office|process_mgmt|sap,de,required,1,,mb,,,
 12942-1617393-1-S,5438c3527ad96560,2026-10-14,ok,3,0,,0,driving_licence|recruiting|supply_chain,de,implicit,0,,,,,
@@ -9233,7 +9259,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12942-1657644-1-S,9eefdbd403bcadca,2026-11-25,ok,3,0,,0,,de,implicit,0,,,,,
 12942-1661867-1-S,6cf8c5199212b76c,2026-12-08,ok,3,0,,0,excel|ms_office|supply_chain,de,implicit,0,,,,,
 12946-3132-1802562-0-S,06c13a4fd9a55e6a,2026-11-04,ok,3,0,,1,excel|ms_office|outlook|powerpoint|word,de,required,1,,,60000,85000,ba
-12946-3154-1806818-0-S,4d4a924b7fa72ba5,2026-12-09,ok,3,0,,0,ms_office|recruiting,de,required,1,,bwl,,,
+12946-3154-1806818-0-S,25ee7cc489a5c455,2026-12-11,ok,3,0,,0,ms_office|recruiting,de,required,1,,bwl,,,
 12951-00e12d35-9639-4b0d--S,3c5fbebe65fcc08b,2026-11-19,ok,3,0,,0,driving_licence|ms_office|sap,de,implicit,0,,,,,
 12951-01469c62-80e1-49ca--S,25d95f6a88890dd7,2026-11-20,ok,3,0,,0,ms_office,de,implicit,0,20,,,,
 12951-0152bc2a-9aa6-47d3--S,7fb4869450c478fa,2026-12-05,ok,3,0,,0,ms_office|recruiting,de,required,1,,,,,
@@ -9245,8 +9271,10 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12951-138a167c-d62d-4948--S,22f0b3caff75ac37,2026-10-14,ok,3,0,,0,recruiting,de,implicit,0,,bwl,,,
 12951-13ee2dc7-e383-49a5--S,ca16d59f980b81dd,2026-11-30,ok,3,0,,0,content|google_analytics|online_marketing|seo|shopify|wordpress,de,implicit,0,,,37824,49225,ba
 12951-1626fca5-d8ea-43c8--S,433c7086aff117b4,2026-11-12,ok,3,0,,0,driving_licence|recruiting,de,implicit,0,,,,,
+12951-168ddde5-eea0-4be3--S,5e7b17911c3b49b3,2026-12-11,ok,3,0,,0,controlling|excel|ms_office,de,implicit,0,,bwl|math,,,
 12951-2031eb3f-96db-435b--S,9f415be9022863f0,2026-10-14,ok,3,0,,0,,de,implicit,0,,et,,,
 12951-210381af-bb53-42a3--S,c474435447d7eb24,2026-11-18,ok,3,1,quereinstieg,1,content|online_marketing|procurement|seo,de,required,1,,,,,
+12951-26e71c7c-8f45-4878--S,996e9a0cce81d182,2026-12-11,ok,3,0,,0,sap,de,implicit,0,30,,,,
 12951-2f9a05f7-4148-4dd4--S,f213f16523f2ca7a,2026-10-15,ok,3,0,,0,social_media,de,required,0,,,,,
 12951-319c7907-e2ab-4034--S,2880182d39589f77,2026-11-23,ok,3,0,,0,recruiting,de,implicit,1,,,,,
 12951-31b6a6af-f7fe-4dd9--S,922b9c1c576e4954,2026-10-15,ok,3,0,,0,ms_office|online_marketing|sea|seo|social_media|wordpress,de,required,1,37,bwl,,,
@@ -9312,6 +9340,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12951-94613e58-6b18-4cfe--S,bc1d77739a5c2916,2026-11-25,ok,3,0,,0,agile|recruiting|sales_skills,en,none,1,,,,,
 12951-9535721e-bfb0-43bb--S,4ddfc82f21c70ca2,2026-12-01,ok,3,0,,0,social_media|video,de,implicit,0,,comm,,,
 12951-95adcdd2-e39b-42b0--S,0b1a769d0a801c06,2026-10-14,ok,3,0,,0,labour_law|ms_office,de,implicit,0,39,,,,
+12951-95f8daf6-e56f-43d5--S,8d93075d8f2ff0c1,2026-12-11,ok,3,0,,0,ms_office|sap,de,required,0,25,,,,
 12951-977a56e6-e234-4261--S,f0479c60519460b6,2026-10-14,ok,3,0,,0,ms_office|word,de,implicit,0,,,,,
 12951-99d38f6f-6004-4ea5--S,56eeb1e500fc4d7b,2026-11-19,ok,3,0,,0,ms_office,de,required,0,,,,,
 12951-9a513b94-6e4b-4b06--S,5aae1510bf413e75,2026-10-14,ok,3,0,,0,recruiting,de,implicit,0,,,,,
@@ -9334,6 +9363,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12951-c7fa787d-3ab0-45e7--S,324f7c70f87dd03a,2026-12-05,ok,3,0,,0,ms_office|recruiting,de,required,1,,,,,
 12951-cf718448-d22a-4a0c--S,3516eeb619f26892,2026-10-14,ok,3,0,,0,illustrator|indesign|ms_office|photoshop|seo|social_media|wordpress,de,implicit,0,,,,,
 12951-d05d89c0-efe2-42ae--S,a236b8a23046fad6,2026-11-16,ok,3,0,,0,,de,required,0,,math,,,
+12951-d4e115e8-0f69-4b8f--S,61441f3267f0e892,2026-12-11,ok,3,0,,0,ms_office|quality|sap,de,implicit,0,,,38000,41500,text
 12951-d6ade5da-e1ed-487b--S,c017702d85eebbd6,2026-11-30,ok,3,0,,0,online_marketing|photography|social_media|video,de,implicit,0,,comm,,,
 12951-d77a26a9-dd08-4e13--S,10a61f0a9f377e74,2026-12-08,ok,3,0,,0,recruiting,de,implicit,0,,,58000,65000,ba
 12951-d787afb5-7c00-451d--S,6e944178ef144d54,2026-10-14,ok,3,1,quereinstieg,0,ms_office,de,required,0,,,,,
@@ -9350,9 +9380,11 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 12951-e8241ce2-1406-4932--S,8f8e74a5ff458f78,2026-10-14,ok,3,0,,1,energy|google_analytics|online_marketing|paid_social|sea|shopify,de,implicit,0,,,,,
 12951-ec3944f5-2be2-4ba3--S,7fb4869450c478fa,2026-10-27,ok,3,0,,0,ms_office|recruiting,de,required,1,,,,,
 12951-ec46afac-2469-47dc--S,c121ac210975b7a9,2026-10-14,ok,3,0,,0,crm|customer_service|hubspot|sales_skills,de,implicit,0,,,,,
+12951-ecaa3ae5-0863-4f35--S,5549ff4cf4229471,2026-12-11,ok,3,0,,0,online_marketing|photoshop|shopify|wordpress,de,implicit,0,,,,,
 12951-ee32c588-2ca1-481d--S,3ad861dba5ff02b9,2026-10-14,ok,3,0,,0,supply_chain,de,implicit,0,,,,,
 12951-ee9def7b-f128-4403--S,af33ae707c048016,2026-12-05,ok,3,0,,1,customer_service|sales_skills,de,required,1,,bwl|wiinf,,,
 12951-f04eb48b-6252-43ef--S,51a4756510271caa,2026-10-14,ok,3,0,,0,recruiting,de,implicit,0,,,,,
+12951-f2c5bc48-38f5-4a33--S,6c325007eb7ef336,2026-12-11,ok,3,0,,0,ms_office,de,required,0,,,,,
 12951-f8662ba7-f918-44f2--S,e1115db5f6dc291c,2026-11-26,ok,3,0,,0,ms_office|payroll,de,implicit,0,39,,,,
 12951-f8b65349-db5f-4d63--S,a68040830daebc67,2026-10-23,ok,3,0,,0,canva,de,implicit,0,,,27400,30300,text
 12951-f8bf44fd-7e32-482a--S,ff3daecb53262147,2026-10-14,ok,3,0,,0,labour_law|ms_office|recruiting,de,required,1,,,,,
@@ -9809,6 +9841,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 13465-00021a694e8001-S,68fbc6a2ae709480,2026-10-22,ok,3,0,,0,excel|ms_office,de,implicit,0,,,,,
 13465-00021a69a54001-S,3878db83c23131ea,2026-11-04,ok,3,0,,0,excel|ms_office|powerpoint|word,de,required,0,40,math,,,
 13465-00021a6a1f7001-S,a7151efe14e7f978,2026-11-20,ok,3,0,,0,excel|ms_office,de,implicit,0,,,,,
+13465-00021a6aa5f001-S,90556d0ec2c67440,2026-12-11,ok,3,0,,0,ms_office|payroll,de,implicit,0,,math,,,
 13466-00022c226ee001-S,56856bb45743389d,2026-10-14,ok,3,0,,0,controlling|excel|ms_office,de,required,0,40,bwl,,,
 13468-AU40004564493-S,8aeb56a868e2d3cd,2026-10-14,ok,3,0,,0,,de,required,0,,,,,
 13509-0000210db3e001-S,4f2bc569e44466f3,2026-10-14,ok,3,0,,0,ms_office|networking|sap,de,required,0,,,,,
@@ -9982,6 +10015,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 13635-3fc664f5_JB5294910-S,7b5135adf499fa06,2026-11-11,ok,3,0,,1,rest_api,de,implicit,0,,inf|wiinf,,,
 13635-41642007_JB5313463-S,4a8689546df8af28,2026-12-08,ok,3,0,,1,azure|crm|email_marketing|paid_social|rest_api|sales_skills|sap|sea|seo|social_media,de,implicit,0,,,,,
 13635-42d87a67_JB5277489-S,b7ae3b8f147c86ba,2026-10-21,ok,3,0,,0,crm|customer_service|hubspot|ms_office|sales_skills,de,required,0,,,,,
+13635-442aeae9_JB5320448-S,a90f1463e163a7f5,2026-12-11,ok,3,0,,0,ms_office|payroll|project_mgmt|recruiting,de,implicit,0,35,,,,
 13635-45e801a4_JB5295765-S,17a9e1c5d2980a78,2026-11-11,ok,3,0,,1,content|crm|online_marketing|sales_skills|seo|ux|wordpress,de,required,1,40,,,,
 13635-45ea622e_JB5317465-S,19ecff4163fc3170,2026-12-09,ok,3,1,quereinstieg,0,sales_skills,de,implicit,0,30,,,,
 13635-45eaf55d_JB5280438-S,4c826ee87f104d35,2026-10-24,ok,3,0,,1,content|dataviz|email_marketing|google_analytics|hubspot|online_marketing|paid_social|seo|wordpress,de,implicit,0,,,,,
@@ -10095,6 +10129,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 13635-89082026_JB5287528-S,d5d59729998e8af2,2026-11-02,ok,3,0,,1,consulting|genai|sales_skills|ux,de,required,0,,,,,
 13635-89082026_JB5296003-S,d5d59729998e8af2,2026-11-11,ok,3,0,,1,consulting|genai|sales_skills|ux,de,required,0,,,,,
 13635-89082026_JB5310293-S,d5d59729998e8af2,2026-12-07,ok,3,0,,1,consulting|genai|sales_skills|ux,de,required,0,,,,,
+13635-89082026_JB5320465-S,d5d59729998e8af2,2026-12-11,ok,3,0,,1,consulting|genai|sales_skills|ux,de,required,0,,,,,
 13635-8911c17e_JB5302413-S,f259c67ca1f8ec5c,2026-11-20,ok,3,0,,0,payroll|sap,de,implicit,0,,,,,
 13635-89bb3df5_JB5264854-S,ed170396682012ba,2026-10-14,ok,3,0,,0,excel|ms_office|procurement|sap|supply_chain|word,de,implicit,0,,,,,
 13635-89ea50bb_JB5311444-S,b5e1f9402dab1925,2026-12-09,ok,3,0,,1,controlling|crm|it_security|sales_skills,de,required,0,,,,,
@@ -10485,6 +10520,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 13884-351508-S,4fa1c2aa49225b5c,2026-11-26,ok,3,0,,0,excel|ms_office|recruiting|supply_chain,de,required,1,,,,,
 13884-352305-S,2622487fd59a1755,2026-12-10,ok,3,0,,0,,de,implicit,0,,,,,
 13884-352406-S,1280328203904dfb,2026-12-09,ok,3,0,,0,,de,required,0,,,,,
+13884-352539-S,5a5e1c837313e1c8,2026-12-11,ok,3,0,,0,ms_office,de,required,1,,inf,51000,55000,ba
 13892-3145845_4086844-S,dc759c98e8615b14,2026-10-15,ok,3,0,,1,content|seo,de,required,0,,comm,,,
 13892-3149924_4095513-S,dc759c98e8615b14,2026-11-02,ok,3,0,,1,content|seo,de,required,0,,comm,,,
 13928-75JZQPLYSN9NI34O-S,8684c5d118824e6a,2026-10-14,ok,3,1,quereinstieg,0,crm|customer_service|excel|outlook|process_mgmt,de,implicit,0,,,,,
@@ -10841,6 +10877,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 14410-0066707358-S,18f418411d5a736f,2026-10-14,ok,3,0,,0,,de,required,1,,math,,,
 14410-0068110146-S,9ffb2c523b53762e,2026-10-15,ok,3,0,,0,recruiting,de,implicit,0,,,,,
 14410-0068120851-S,3e353c3319daa300,2026-10-15,ok,3,0,,0,recruiting,de,implicit,0,,,,,
+14412-44619825-1210-S,eb01898ba099abaa,2026-12-11,ok,3,0,,0,energy,de,implicit,0,,,,,
 14418-48197-1797923-0-S,2cd58d95c26b9e91,2026-10-14,ok,3,0,,0,content|electrical|seo|wordpress,de,required,1,,comm|et,,,
 14418-48224-1798426-0-S,71f5dc153c801aea,2026-10-14,ok,3,0,,1,genai|python,de,required,1,,,,,
 14418-48251-1798566-0-S,ec1d83dff0fdde9a,2026-10-14,ok,3,0,,0,excel|ms_office|payroll,de,required,0,,,45000,55000,ba
@@ -11535,6 +11572,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 14866-17587-S,5dba5bd0bb3a9cb2,2026-10-16,ok,3,0,,0,,de,implicit,0,,,,,
 14866-17669-S,c6812496fa02dd82,2026-11-19,ok,3,0,,0,driving_licence|gis|ms_office,de,implicit,0,,math,,,
 14866-17769-S,d3e8eb1e28c04f13,2026-11-04,ok,3,0,,0,ms_office,de,required,0,,,,,
+14866-18129-S,61c0a13ce0c4adaf,2026-12-11,ok,3,0,,0,content|driving_licence|ms_office|social_media,de,implicit,0,,,,,
 14880-0069002846-S,93438f3953766811,2026-11-26,ok,3,0,,0,crm|recruiting|social_media,de,required,1,,,,,
 14888-2JNXTEMLXULV5M3M-S,afeeac3c8acc658d,2026-11-11,ok,3,0,,0,social_media,de,implicit,0,,,,,
 14888-36XTORF9W1HEOEKU-S,780b5ec6e0808057,2026-11-03,ok,3,0,,0,ms_office|sap,de,implicit,0,,,45000,55000,ba
@@ -12384,7 +12422,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 17891-k59862.4409-S,353b51317670f6a5,2026-10-14,ok,3,0,,1,cicd|etl|python|rest_api,de,required,1,,inf,64000,72000,ba
 17903-22DF02DB9A6D299DE61-S,066394baa5c6afa0,2026-10-29,ok,3,0,,0,driving_licence,de,implicit,0,16,,,,
 17911-0068958926-S,cd4be2e6fba8484c,2026-11-25,ok,3,1,quereinstieg,0,excel|ms_office|outlook|powerpoint|word,de,required,1,20,,18000,21840,ba
-17925-k59855.1455-S,c3b69a42740fbac9,2026-12-10,ok,3,0,,0,agile|labour_law,de,implicit,0,39,,43903,59760,ba
+17925-k59855.1455-S,0fb5db55f2e7ded4,2026-12-11,ok,3,0,,0,agile|labour_law,de,implicit,0,39,,43903,59760,ba
 17952-Z1HZSCO81FTZCG7L-S,ea30029f3a027555,2026-11-05,ok,3,0,,0,customer_service|ms_office|sales_skills,de,required,0,40,,,,
 17960-0061283707-S,6655aa3bb852a09c,2026-10-14,ok,3,0,,0,ms_office|sap,de,implicit,0,,,,,
 17960-0063986463-S,8bacc80a5c04b3eb,2026-10-14,ok,3,0,,0,adobe_cc|content|graphic_design|illustrator|indesign|ms_office|photoshop,de,required,1,,,,,
@@ -12626,6 +12664,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 18088-k60163.1105-S,503377962216fe2d,2026-10-14,ok,3,0,,0,,de,implicit,0,,,48000,72000,ba
 18088-k60163.1142-S,b8239c7f910b1290,2026-10-14,ok,3,0,,1,excel|genai|google_analytics|html_css|javascript|market_research|ms_office|online_marketing|seo,de,implicit,1,,comm|wiinf,48000,72000,ba
 18121-0069091927-S,8e8e7818fdc97e53,2026-12-01,ok,3,0,,0,recruiting,de,implicit,0,,mb|wiing,,,
+18132-0069324917-S,6aa020f822de5bcc,2026-12-11,ok,3,0,,0,ms_office|other_erp|supply_chain,de,required,0,,,,,
 18133-oRSydkSj-S,cd6794196442d486,2026-10-14,ok,3,0,,1,sales_skills,de,implicit,0,,bwl,57000,79000,ba
 18133-ugxqzj4b-S,c0a3dda005d46835,2026-11-16,ok,3,0,,1,html_css|social_media|video,de,implicit,0,,,55500,72000,text
 18142-3JD2NMBUHolspk-S,d73bfe9f8b84a297,2026-11-18,ok,3,0,,0,accounting|excel|ms_office|sap,de,implicit,0,35,,,,
@@ -12671,6 +12710,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 18325-44548445-113-S,55cb4dcd4893912b,2026-11-04,ok,3,0,,0,adobe_cc|photoshop|project_mgmt|social_media|video,de,implicit,0,,,,,
 18325-44564277-119-S,9a67084496a1cba9,2026-11-10,ok,3,0,,1,agile|devops|powerbi|project_mgmt|python|sql,de,implicit,0,,bwl|math|wiinf,,,
 18325-44611365-123-S,5ff8474f77de1e03,2026-12-04,ok,3,0,,0,excel|ms_office|powerpoint,de,implicit,1,,bwl,,,
+18325-44625479-1210-S,d43f136b655f7e1f,2026-12-11,ok,3,1,ohne_erfahrung,0,,de,implicit,0,,,,,
 18329-5Md7ac4v-S,0e5b471e6e0f08a2,2026-10-14,ok,3,0,,1,ms_office|other_erp|sap,de,implicit,0,39,bwl,,,
 18332-CO9WW7CR3DR5DMOA-S,3076dac359245199,2026-10-14,ok,3,0,,0,ms_office|procurement|recruiting,de,implicit,0,,,,,
 18340-20241a1b0ba11a43d15-S,1228d4abc0c95f69,2026-12-04,ok,3,0,,1,crm|online_marketing,de,required,1,,comm|wiinf,,,
@@ -12754,6 +12794,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 18384-H30HF7INXPCLQD17-S,704d72c5d271f0aa,2026-10-14,ok,3,0,,0,ms_office|sap,de,implicit,1,,,45000,53000,ba
 18384-H842OJCNZC3QR0MK-S,d06f9568313cc467,2026-12-07,ok,3,0,,0,ms_office|sap,de,implicit,1,,,50000,55000,ba
 18384-H8USN9G8N3BIHRWI-S,c0da5842927e1303,2026-10-14,ok,3,0,,0,,de,implicit,0,,,40000,45000,ba
+18384-HASB3TWBL922V58M-S,d4b30aac2689173a,2026-12-11,ok,3,0,,0,recruiting,de,required,1,,,65000,75000,ba
 18384-HKVNRZW6P7WW7623-S,fa7a65b4245951d2,2026-11-05,ok,3,0,,0,ms_office,de,implicit,0,,,38000,44000,ba
 18384-I6K2QKJCTZWIU5DV-S,e6bdb3a5ef0078bf,2026-11-07,ok,3,0,,0,online_marketing|social_media,de,required,1,,,45000,50000,ba
 18384-IDYFWL7RCS4A7442-S,ff993055e4e61c0c,2026-11-07,ok,3,0,,0,seo,de,required,1,,,50000,55000,ba
@@ -13078,6 +13119,7 @@ refnr,text_hash,checked,status,version,qe_text,qe_kind,ai_text,rules_skills,lang
 19220-e20fd80667bcdd37-S,ef1f5a5590bff9ae,2026-10-14,ok,3,0,,0,crm|email_marketing|html_css|project_mgmt,de,implicit,0,,comm,,,
 19220-e30f771fece417d3-S,6dc9bf1e8b971030,2026-12-04,ok,3,0,,0,google_workspace|labour_law|payroll|sap|sap_hcm,de,implicit,0,38,,,,
 19220-eae4e1e30073880f-S,4275785431ecba71,2026-11-10,ok,3,0,,0,google_workspace|ms_office|supply_chain,de,implicit,0,,,,,
+19220-f18999079834f9b0-S,3173afe2d36a0eed,2026-12-11,ok,3,0,,0,google_workspace,de,implicit,0,,math,,,
 19228-0000920365c001-S,8e4021b19e2f4e81,2026-10-14,ok,3,0,,1,canva|controlling|photoshop|social_media|video,de,implicit,0,,et,,,
 19236-k58963.1487-S,0ffeb490ff868fda,2026-10-14,ok,3,0,,0,consulting|content|itil|ms_office|powerpoint|salesforce|sap|wordpress,de,required,1,,bwl,,,
 19236-k58963.1495-S,c3b1c2c698137bb6,2026-10-19,ok,3,0,,0,consulting|content|itil|ms_office|powerpoint|salesforce|sap|wordpress,de,required,1,,bwl,,,

@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/ops.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:59:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:10:10 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent / Praktikant im Einkauf (m/w/d/o)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14005-44625950-1210-S</link>
+      <guid isPermaLink="false">14005-44625950-1210-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>LIEBHERR-PURCHASING SERVICES G MBH · Biberach an der Riß · Operations &amp; Logistics</description>
+    </item>
     <item>
       <title>Werkstudent Immobilienbewertung am Standort Berlin, Hamburg, München oder Nürnberg (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1662905-1-S</link>
@@ -39,14 +47,6 @@
       <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>Deichmann SE · Essen · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Immobilienbwertung am Standort Berlin, Hamburg, München oder Nürnberg (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1662464-1-S</link>
-      <guid isPermaLink="false">11070-1662464-1-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>HypoVereinsbank - UniCredit Bank GmbH · Hamburg · €18.06/h · Operations &amp; Logistics</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d) Support | Facility-Management</title>
@@ -303,46 +303,6 @@
       <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>Berliner Stadtgüter GmbH · Berlin · €15.92/h · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Instandhaltung / Materialwirtschaft (w/m/d) [Job-ID: 2026-1290]</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004108967-S</link>
-      <guid isPermaLink="false">10001-1004108967-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Infraserv GmbH &amp; Co. Höchst KG · Frankfurt am Main · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) operativer Einkauf</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1660853-1-S</link>
-      <guid isPermaLink="false">12465-1660853-1-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Siemens AG · Nürnberg · €17.27/h · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Logistik &amp; SCM (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1473519-28033-1-S</link>
-      <guid isPermaLink="false">12608-1473519-28033-1-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>REWE Markt GmbH · Köln · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Einkauf (d/w/m)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-ef5b5c11-f1f0-4186--S</link>
-      <guid isPermaLink="false">12951-ef5b5c11-f1f0-4186--S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Berliner Bäder-Betriebe · Berlin · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) im Team Immobilienbewertung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-10Q2D00005e00-S</link>
-      <guid isPermaLink="false">18024-10Q2D00005e00-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Sparkasse Hildesheim Goslar Peine · Hildesheim · Operations &amp; Logistics</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:59:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:10:10 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent:in Büroadministration (m/w/d), Plan International Deutschland e.V.</title>
@@ -135,14 +135,6 @@
       <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Tom Tailor GmbH · Hamburg · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Mitgliederverwaltung (Handwerksrolle)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004108249-S</link>
-      <guid isPermaLink="false">10001-1004108249-S</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Handwerkskammer der Pfalz Kais erslautern · Kaiserslautern · €17.41/h · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>
