@@ -6,8 +6,40 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/it.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:10:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:11:01 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Praktikant/Werkstudent IT-Systeme (Administration, IT-Infrastruktur) (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004146694-S</link>
+      <guid isPermaLink="false">10001-1004146694-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>SmartTECS Engineers GmbH · Chemnitz · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent oder Praktikant KI-Lösung und Prozessinnovation (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004147666-S</link>
+      <guid isPermaLink="false">10001-1004147666-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>KSE GmbH · Kösching · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent Softwareentwicklung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004147716-S</link>
+      <guid isPermaLink="false">10001-1004147716-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>KSE GmbH · Kösching · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent  IT Services (all genders)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004149092-S</link>
+      <guid isPermaLink="false">10001-1004149092-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>msg life central europe gmbh · Hamburg · €16.00/h · IT &amp; Software</description>
+    </item>
     <item>
       <title>Werkstudent IT Consulting Land &amp; Special Operations (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f539j0459064-S</link>
@@ -15,6 +47,62 @@
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>BWI GmbH · Nürnberg · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent Generative KI &amp; digitale Transformation (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1663490-1-S</link>
+      <guid isPermaLink="false">12462-1663490-1-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>BMW AG · München · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) im Bereich Monitoring &amp; Service Desk</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1663647-1-S</link>
+      <guid isPermaLink="false">12465-1663647-1-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Siemens AG · Essen · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent IT-Anwendungsmanagement und Digitalisierung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1564-1-S</link>
+      <guid isPermaLink="false">12728-1564-1-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Schleswig-Holstein Netz GmbH · Quickborn · €16.92/h · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent Prozessdigitalisierung und Automatisierung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1567-1-S</link>
+      <guid isPermaLink="false">12728-1567-1-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Schleswig-Holstein Netz GmbH · Rendsburg · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent IT - Supply Chain Management (w/m/divers)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1631096-2-S</link>
+      <guid isPermaLink="false">13348-1631096-2-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Lufthansa Technik AG · Hamburg · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent SAP / Variantenkonfiguration (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-100100003JK00-S</link>
+      <guid isPermaLink="false">18024-100100003JK00-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>AMAZONEN-Werke H. Dreyer SE &amp; Co. KG, Werk Gaste · Hasbergen · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent SAP / Variantenkonfiguration (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/21376-00003e02f98001-S</link>
+      <guid isPermaLink="false">21376-00003e02f98001-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>AMAZONEN-Werke H. Dreyer GmbH &amp; Co. KG · Hasbergen · IT &amp; Software</description>
     </item>
     <item>
       <title>Werkstudent/in Wirtschaftsinformatik – Remote (m/w/d)</title>
@@ -25,6 +113,14 @@
       <description>Roman Mayer GmbH Frankfurt · €20.00/h · IT &amp; Software</description>
     </item>
     <item>
+      <title>Werkstudent IT – IT-Support &amp; Systemadministration (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/ckm-group/werkstudent-it-it-support-systemadministration-wiesbaden-492029</link>
+      <guid isPermaLink="false">an:werkstudent-it-it-support-systemadministration-wiesbaden-492029</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>CKM Group · Wiesbaden · IT &amp; Software</description>
+    </item>
+    <item>
       <title>Werkstudent IT-System-Management / IT &amp; Business (m/w/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/octogate-it-security-systems-gmbh/werkstudent-it-system-management-it-business-33100-486289</link>
       <guid isPermaLink="false">an:werkstudent-it-system-management-it-business-33100-486289</guid>
@@ -33,12 +129,28 @@
       <description>OctoGate IT Security Systems GmbH · 33100 · IT &amp; Software</description>
     </item>
     <item>
+      <title>Werkstudent KI &amp; Automation (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/lehmann-hueber-immobilien/werkstudent-ki-automation-munich-340279</link>
+      <guid isPermaLink="false">an:werkstudent-ki-automation-munich-340279</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>LEHMANN HUEBER Immobilien · München · IT &amp; Software</description>
+    </item>
+    <item>
       <title>Werkstudent:in Frontend-Entwicklung (w/m/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/taxfix/werkstudentin-frontend-entwicklung-fellbach-499923</link>
       <guid isPermaLink="false">an:werkstudentin-frontend-entwicklung-fellbach-499923</guid>
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>Taxfix · Stuttgart · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent:in Software Engineering (m/w/d) - Python / KI / Web-Services | Healthcare Startup</title>
+      <link>https://www.arbeitnow.com/jobs/companies/docmaite/werkstudentin-software-engineering-python-ki-web-services-healthcare-startup-oldenburg-222250</link>
+      <guid isPermaLink="false">an:werkstudentin-software-engineering-python-ki-web-services-healthcare-startup-oldenburg-222250</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>DOCMAiTE · Oldenburg · €18.00/h · IT &amp; Software</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d) Recruiting – Engineering, IT, KI &amp; SAP</title>

@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/engineering.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:10:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:11:01 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudierende*n (w/m/d) (51/0518)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209006021-S</link>
+      <guid isPermaLink="false">10000-1209006021-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Stadtverwaltung Herne FB12 · Herne · Engineering &amp; Production</description>
+    </item>
     <item>
       <title>Werkstudentin / Werkstudent (m/w/d) Maschinenbau, Elektrotechnik, Informationstechnologie (26-196-1B</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004144160-S</link>
@@ -17,7 +25,31 @@
       <description>Physikalisch-Technische Bundesanstalt · Braunschweig · Engineering &amp; Production</description>
     </item>
     <item>
-      <title>Werkstudent (m/w/d) - AI &amp; Agentic Engineering, Rommelag Engineering GmbH</title>
+      <title>Werkstudent / Abschlussarbeit (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004146834-S</link>
+      <guid isPermaLink="false">10001-1004146834-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Pneumed GmbH Herstellung u Vertrieb medizinischer Geräte · Idar-Oberstein · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent:in der Nachwuchskräftebetreuung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1663447-1-S</link>
+      <guid isPermaLink="false">12456-1663447-1-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Deutsche Bahn AG · Biederitz · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent Batterieelektrodenfertigung und Technologieentwicklung (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1663494-1-S</link>
+      <guid isPermaLink="false">12462-1663494-1-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>BMW AG · München · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent m/w/d - AI &amp; Agentic Engineering, Rommelag Engineering GmbH</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2395979-S</link>
       <guid isPermaLink="false">12811-2395979-S</guid>
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
@@ -25,12 +57,28 @@
       <description>Rommelag Engineering GmbH · Gaildorf · Engineering &amp; Production</description>
     </item>
     <item>
-      <title>Werkstudent (m/w/d) - Polymer Container Development and Testing, Rommelag Engineering GmbH</title>
+      <title>Werkstudent m/w/d - Polymer Container Development and Testing, Rommelag Engineering GmbH</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2395980-S</link>
       <guid isPermaLink="false">12811-2395980-S</guid>
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>Rommelag Engineering GmbH · Gaildorf · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent im Bereich Verkehr und Umwelt (w/m/d), Regional Club</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2396362-S</link>
+      <guid isPermaLink="false">12811-2396362-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>ADAC Nordrhein e.V. · Köln · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudententätigkeit - Benchmarking Database im Bereich Fahrzeugsicher..., Honda R&amp;D Europe (De...</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2396443-S</link>
+      <guid isPermaLink="false">12811-2396443-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Honda R&amp;D Europe (Deutschland) GmbH · Offenbach · Engineering &amp; Production</description>
     </item>
     <item>
       <title>Werkstudent Training &amp; Development Retail</title>
@@ -41,12 +89,68 @@
       <description>Circle K Deutschland GmbH · Berlin · Engineering &amp; Production</description>
     </item>
     <item>
+      <title>Werkstudent*in Serienentwicklung Elektromotorsystems</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1663557-1-S</link>
+      <guid isPermaLink="false">13151-1663557-1-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Mercedes-Benz Group AG · Sindelfingen · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent Engineering (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636372-7878-4973-S</link>
+      <guid isPermaLink="false">15939-BB-636372-7878-4973-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Rheinmetall AG · Kiel · €17.50/h · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent für die Optimierung von Serviceprozessen (w/m/div.)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303148Q-e373816-S</link>
+      <guid isPermaLink="false">15986-REF303148Q-e373816-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Robert Bosch GmbH · Wetzlar · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) konstruktiver Ingenieurbau</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17751-44627622-1211-S</link>
+      <guid isPermaLink="false">17751-44627622-1211-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Die Autobahn GmbH des Bundes Niederlassung Nordost Stolpe · Hennigsdorf · Engineering &amp; Production</description>
+    </item>
+    <item>
       <title>Werkstudent Produktion (all genders)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20293-2396222-S</link>
       <guid isPermaLink="false">20293-2396222-S</guid>
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>Kappa optronics GmbH · Göttingen · €17.73/h · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) in der Bauleitung Mainaschaff</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20514-2396642-S</link>
+      <guid isPermaLink="false">20514-2396642-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Geiger Kanaltechnik GmbH &amp; Co. KG · Mainaschaff · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) - Embedded Systems</title>
+      <link>https://www.arbeitnow.com/jobs/companies/brc-solar-gmbh/werkstudent-embedded-systems-ettlingen-214357</link>
+      <guid isPermaLink="false">an:werkstudent-embedded-systems-ettlingen-214357</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>BRC Solar GmbH · Ettlingen · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Security Operations Engineering</title>
+      <link>https://www.arbeitnow.com/jobs/companies/nviso/werkstudent-security-operations-engineering-frankfurt-am-main-292623</link>
+      <guid isPermaLink="false">an:werkstudent-security-operations-engineering-frankfurt-am-main-292623</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>NVISO · Frankfurt am Main · €17.00/h · Engineering &amp; Production</description>
     </item>
     <item>
       <title>Werkstudent Elektrotechnik (m/w/d) im Schaltschrankbau</title>
@@ -703,110 +807,6 @@
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>Land Nordrhein-Westfalen · Meschede · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) - ECM 3</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20918-0069254177-S</link>
-      <guid isPermaLink="false">20918-0069254177-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>R.A.T.H. GmbH · Düren · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Gebäudetechnik / TGA</title>
-      <link>https://www.arbeitnow.com/jobs/companies/arcus-planung-beratung-bauplanungsgesellschaft-mbh/werkstudent-gebaudetechnik-tga-cottbus-69388</link>
-      <guid isPermaLink="false">an:werkstudent-gebaudetechnik-tga-cottbus-69388</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>ARCUS Planung + Beratung Bauplanungsgesellschaft mbH · Cottbus · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) - im Bereich Elektro-, Automations- und Leittechnik</title>
-      <link>https://www.arbeitnow.com/jobs/companies/arcus-planung-beratung-bauplanungsgesellschaft-mbh/werkstudent-im-bereich-elektro-automations-und-leittechnik-berlin-415665</link>
-      <guid isPermaLink="false">an:werkstudent-im-bereich-elektro-automations-und-leittechnik-berlin-415665</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>ARCUS Planung + Beratung Bauplanungsgesellschaft mbH · Berlin · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Bereich Maschinenbau (Gerätekonstruktion und -berechnung)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208931507-S</link>
-      <guid isPermaLink="false">10000-1208931507-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>WEISS KLIMATECHNIK GmbH · Reiskirchen · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) in der Produktentwicklung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004120020-S</link>
-      <guid isPermaLink="false">10001-1004120020-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Dr.-Ing. Paul Christiani GmbH &amp; Co. KG · Konstanz · €17.00/h · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Aushilfskräfte / Werkstudenten, Abteilung Geotechnik Wasserbau (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004121177-S</link>
-      <guid isPermaLink="false">10001-1004121177-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Dr Spang GmbH · Witten · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Luftaufsicht, Erlaubnisse</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004122983-S</link>
-      <guid isPermaLink="false">10001-1004122983-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Landesamt für Bauen und Verkehr · Schönefeld bei Berlin · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent Entwicklung Kopfairbag und passive Fahrzeugsicherheit (w/m/x)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1661552-1-S</link>
-      <guid isPermaLink="false">12462-1661552-1-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>BMW AG · München · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Fahrzeugaufbereitung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-01caeec3_JB5302123-S</link>
-      <guid isPermaLink="false">13635-01caeec3_JB5302123-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>CheckCars24 · Teltow · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent Qualität (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636292-7878-2150-S</link>
-      <guid isPermaLink="false">15939-BB-636292-7878-2150-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Rheinmetall AG · Kassel · €18.14/h · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Bauingenieurwesen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-260615-66042253-S</link>
-      <guid isPermaLink="false">19192-260615-66042253-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Ingenieurbüro Funk · Riedlingen · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Technischer Werkstudent (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/helpcheck/technischer-werkstudent-dusseldorf-358016</link>
-      <guid isPermaLink="false">an:technischer-werkstudent-dusseldorf-358016</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>helpcheck · Düsseldorf · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Technische Dokumentation (BU1)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/live-reply-gmbh/werkstudent-technische-dokumentation-bu1-dusseldorf-295210</link>
-      <guid isPermaLink="false">an:werkstudent-technische-dokumentation-bu1-dusseldorf-295210</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Live Reply GmbH · Düsseldorf · Engineering &amp; Production</description>
     </item>
   </channel>
 </rss>

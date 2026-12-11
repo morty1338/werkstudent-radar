@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/other.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:10:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:11:01 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Aushilfe Werkstatt / Fahrradservice (m/w/d) / Minijob oder Werkstudententätigkeit</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004147163-S</link>
+      <guid isPermaLink="false">10001-1004147163-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Fahrrad Magdeburg Büchner GmbH i.I. · Magdeburg · €15.00/h · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent Versicherungsmathematik / Produktmodellierung (all genders)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004147175-S</link>
+      <guid isPermaLink="false">10001-1004147175-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>msg nexinsure ag · Ismaning · €16.00/h · Other</description>
+    </item>
     <item>
       <title>Werkstudent Autovermietung (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-C5XG7D-WLZ-S</link>
@@ -33,12 +49,28 @@
       <description>SIXT SE · Köln · Other</description>
     </item>
     <item>
+      <title>Menükurier in Teilzeit (18 Std. /Woche) - Aushilfe, Werkstudent, Quereinsteiger (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19228-000092036e0003-S</link>
+      <guid isPermaLink="false">19228-000092036e0003-S</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>MENÜLOGISTIK GmbH · Augsburg · €15.45/h · Other</description>
+    </item>
+    <item>
       <title>Werkstudent (gn) Deal Sourcing / Originiation</title>
       <link>https://www.arbeitnow.com/jobs/companies/paragon-partners-gmbh/werkstudent-gn-deal-sourcing-originiation-munchen-130394</link>
       <guid isPermaLink="false">an:werkstudent-gn-deal-sourcing-originiation-munchen-130394</guid>
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>Paragon Partners GmbH · München · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent*in im Bereich Client Acquisition</title>
+      <link>https://www.arbeitnow.com/jobs/companies/bettervest-gmbh/werkstudentin-im-bereich-client-acquisition-frankfurt-am-main-247978</link>
+      <guid isPermaLink="false">an:werkstudentin-im-bereich-client-acquisition-frankfurt-am-main-247978</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>bettervest GmbH · Frankfurt am Main · Other</description>
     </item>
     <item>
       <title>Werkstudent*in (m/w/d) für Prozessmanagement und Automatisierung in Microsoft 365</title>
@@ -775,38 +807,6 @@
       <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>Zirkla GmbH · Berlin · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Kundensupport (w/m/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/balolo/werkstudentin-kundensupport-siegburg-173329</link>
-      <guid isPermaLink="false">an:werkstudentin-kundensupport-siegburg-173329</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>BALOLO · Siegburg · Other</description>
-    </item>
-    <item>
-      <title>Working student in Customer Portfolio Management</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1661734-1-S</link>
-      <guid isPermaLink="false">13151-1661734-1-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Mercedes-Benz Group AG · Stuttgart · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Familienversicherung ab 16,75 EUR/Std.</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13999-k53401.35056-S</link>
-      <guid isPermaLink="false">13999-k53401.35056-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>jobtimum GmbH · Bremen · €16.50/h · Other</description>
-    </item>
-    <item>
-      <title>Postbote – Werkstudent (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14340-501237103-S</link>
-      <guid isPermaLink="false">14340-501237103-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>DHL AG Zentrale · Zwickau · Other</description>
     </item>
   </channel>
 </rss>
