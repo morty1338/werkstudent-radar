@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/ops.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:11:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:19:10 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Umschlaglager</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15112-44628529-1211-S</link>
+      <guid isPermaLink="false">15112-44628529-1211-S</guid>
+      <pubDate>Sat, 12 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Dachser SE Head Office · Herne · Operations &amp; Logistics</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Datenschutz, Einkauf und Facility Management</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004146323-S</link>
@@ -31,14 +39,6 @@
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>LIEBHERR-PURCHASING SERVICES G MBH · Biberach an der Riß · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Immobilienbewertung am Standort Berlin, Hamburg, München oder Nürnberg (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1662905-1-S</link>
-      <guid isPermaLink="false">11070-1662905-1-S</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>HypoVereinsbank - UniCredit Bank GmbH · Hamburg · €18.06/h · Operations &amp; Logistics</description>
     </item>
     <item>
       <title>Werkstudent Category Management / Einkauf Kosmetik (m/w/d)</title>
@@ -255,70 +255,6 @@
       <pubDate>Sun, 06 Dec 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>audibene · Berlin · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Einkauf (d/w/m)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208918076-S</link>
-      <guid isPermaLink="false">10000-1208918076-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Berliner Bäder-Betriebe Anstalt des öffentl.Rechts · Berlin · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Praktikum / Werkstudent (m/w/d) Supply Chain &amp; Operations</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004113664-S</link>
-      <guid isPermaLink="false">10001-1004113664-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>CeiliX Technology GmbH · Euskirchen · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Lager &amp; Logistik (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004115287-S</link>
-      <guid isPermaLink="false">10001-1004115287-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>David Viehmann · Viersen · €15.00/h · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Einkauf für Onlinehandel (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004115308-S</link>
-      <guid isPermaLink="false">10001-1004115308-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>David Viehmann · Viersen · €15.00/h · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Real Estate</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1661328-1-S</link>
-      <guid isPermaLink="false">12465-1661328-1-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Siemens AG · München · €15.00/h · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) im Einkauf, Berlin Headquarter</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2392286-S</link>
-      <guid isPermaLink="false">12811-2392286-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Eckert &amp; Ziegler Eurotope GmbH · Berlin · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) im Property Management</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17628-44613128-124-S</link>
-      <guid isPermaLink="false">17628-44613128-124-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Apleona GmbH · Düsseldorf · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (in) im Vertragsmanagement (d/m/w)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-100fe00003T0V-S</link>
-      <guid isPermaLink="false">18024-100fe00003T0V-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Berliner Stadtgüter GmbH · Berlin · €15.92/h · Operations &amp; Logistics</description>
     </item>
   </channel>
 </rss>

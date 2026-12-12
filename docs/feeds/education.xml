@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/education.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:11:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:19:10 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Lehrer/Werkstudent (m/w/d) - Französisch, Klax Schule</title>
@@ -95,14 +95,6 @@
       <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
       <category>Education &amp; Social</category>
       <description>Rhein Lahn Kreis · Bad Ems · €18.42/h · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent*in (m/w/d) für unser Verselbstständigungswohnen (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004111798-S</link>
-      <guid isPermaLink="false">10001-1004111798-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>teamZUKUNFT gGmbH · Köln · €15.00/h · Education &amp; Social</description>
     </item>
   </channel>
 </rss>

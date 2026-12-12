@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:11:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:19:10 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Product Management (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/doonails/werkstudent-product-management-koln-318923</link>
+      <guid isPermaLink="false">an:werkstudent-product-management-koln-318923</guid>
+      <pubDate>Sat, 12 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Doonails · Köln · Product &amp; Project Mgmt</description>
+    </item>
     <item>
       <title>Werkstudent Projektmanagement Odoo (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004149520-S</link>
@@ -97,14 +105,6 @@
       <description>Rheinmetall AG · Unterlüß · Product &amp; Project Mgmt</description>
     </item>
     <item>
-      <title>Werkstudent (w/m/d) Elektrotechnik für die Projektabwicklung von NS- und MS-Schaltanlagen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1661819-1-S</link>
-      <guid isPermaLink="false">12465-1661819-1-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Siemens AG · Leipzig · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
       <title>Werkstudent Projects (m/w/d), Cottbus</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2393693-S</link>
       <guid isPermaLink="false">12811-2393693-S</guid>
@@ -175,46 +175,6 @@
       <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>Reuter Bauunternehmen GmbH · Grevenbroich · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Business Administration &amp; Commercial Project Management</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1661311-1-S</link>
-      <guid isPermaLink="false">12465-1661311-1-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Siemens AG · Dortmund · €17.27/h · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Projektmanagement Elektrotechnik/Energietechnik</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1661318-1-S</link>
-      <guid isPermaLink="false">12465-1661318-1-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Siemens AG · Stuttgart · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Working Student Product Management</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978692-008-S</link>
-      <guid isPermaLink="false">16604-978692-008-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>thyssenkrupp Bilstein GmbH · Essen · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Technisches Produktmanagement &amp; AI Mietwagen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-3f37cb64e12e9d75548-S</link>
-      <guid isPermaLink="false">20208-3f37cb64e12e9d75548-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>CHECK24 Services Personal GmbH · Augsburg · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Produktmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20279-k62365.1123-S</link>
-      <guid isPermaLink="false">20279-k62365.1123-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>ENQT GmbH · Hamburg · Product &amp; Project Mgmt</description>
     </item>
   </channel>
 </rss>

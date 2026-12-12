@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/it.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:11:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:19:10 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent IT Admin (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudent-it-admin-rostock-6843</link>
+      <guid isPermaLink="false">an:werkstudent-it-admin-rostock-6843</guid>
+      <pubDate>Sat, 12 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Gusti Leder GmbH · Rostock · IT &amp; Software</description>
+    </item>
     <item>
       <title>Praktikant/Werkstudent IT-Systeme (Administration, IT-Infrastruktur) (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004146694-S</link>
@@ -703,110 +711,6 @@
       <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>Palmer Hargreaves GmbH · Köln · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent IT (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-1YBG68-EGK-S</link>
-      <guid isPermaLink="false">12518-1YBG68-EGK-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Hotel Bayerischer Hof · München · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent Jira Administration und IT-Prozessmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-10812-1-S</link>
-      <guid isPermaLink="false">12728-10812-1-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>envia Mitteldeutsche Energie AG · Chemnitz · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent IT-Sicherheit (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12781-16428610-KAL-S</link>
-      <guid isPermaLink="false">12781-16428610-KAL-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>NOZ Digital GmbH · Osnabrück · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent für militärische Support Systeme (all genders)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-23c85528-bf91-45a1--S</link>
-      <guid isPermaLink="false">12951-23c85528-bf91-45a1--S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>MTU Aero Engines AG · München · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) im Netzwerk-Support</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315602-S</link>
-      <guid isPermaLink="false">13644-315602-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>KKH Kaufmännische Krankenkasse · Hannover · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent IT Service Management (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14934-0069202987-S</link>
-      <guid isPermaLink="false">14934-0069202987-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>TechniData IT AG · Markdorf · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Working Student – A320 Family Programme Management &amp; Digitalization Support (d/f/m)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-988382996-S</link>
-      <guid isPermaLink="false">16947-988382996-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Airbus Operations GmbH Werk Bremen · Hamburg · €18.53/h · IT &amp; Software · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Anlagenprogrammierung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18896-8670362-S</link>
-      <guid isPermaLink="false">18896-8670362-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>SmarAct GmbH · Oldenburg (Oldb) · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Arbeitssicherheit, Umweltmanagement &amp; Digitalisierung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/21223-17013319-S</link>
-      <guid isPermaLink="false">21223-17013319-S</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>K.D. Pharma Bexbach GmbH · Bexbach · €15.50/h · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Arbeitssicherheit, Umweltmanagement &amp; Digitalisierung</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kd-pharma-group/werkstudent-arbeitssicherheit-umweltmanagement-digitalisierung-bexbach-74302</link>
-      <guid isPermaLink="false">an:werkstudent-arbeitssicherheit-umweltmanagement-digitalisierung-bexbach-74302</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>KD Pharma Group · Bexbach · €15.50/h · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) KI-Entwicklung mit Übernahmeperspektive</title>
-      <link>https://www.arbeitnow.com/jobs/companies/volcura-gmbh/werkstudent-ki-entwicklung-mit-ubernahmeperspektive-oberhaching-326065</link>
-      <guid isPermaLink="false">an:werkstudent-ki-entwicklung-mit-ubernahmeperspektive-oberhaching-326065</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Volcura GmbH · Oberhaching · €20.00/h · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) – Softwaretest &amp; Testautomatisierung</title>
-      <link>https://www.arbeitnow.com/jobs/companies/curevision-gmbh/werkstudent-softwaretest-testautomatisierung-munich-332567</link>
-      <guid isPermaLink="false">an:werkstudent-softwaretest-testautomatisierung-munich-332567</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>cureVision GmbH · München · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Working Student / Intern GTM AI Growth Development (f/m/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/plancraft/working-student-intern-gtm-ai-growth-development-hamburg-411526</link>
-      <guid isPermaLink="false">an:working-student-intern-gtm-ai-growth-development-hamburg-411526</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>plancraft · Hamburg · IT &amp; Software · no German needed</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/other.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:11:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:19:10 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Aushilfe Werkstatt / Fahrradservice (m/w/d) / Minijob oder Werkstudententätigkeit</title>
@@ -761,14 +761,6 @@
       <description>Hamburger Energienetze GmbH · Hamburg · Other</description>
     </item>
     <item>
-      <title>Werkstudent Regulatory Affairs, External and Governmental Relations (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15224-44621401-128-S</link>
-      <guid isPermaLink="false">15224-44621401-128-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>ProSiebenSat.1 Media SE · München · Other</description>
-    </item>
-    <item>
       <title>Working Student Online Supplier Campaigns (w/m/x)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20713-44621788-128-S</link>
       <guid isPermaLink="false">20713-44621788-128-S</guid>
@@ -807,6 +799,14 @@
       <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>Zirkla GmbH · Berlin · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent*in Kundensupport (w/m/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/balolo/werkstudentin-kundensupport-siegburg-173329</link>
+      <guid isPermaLink="false">an:werkstudentin-kundensupport-siegburg-173329</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>BALOLO · Siegburg · Other</description>
     </item>
   </channel>
 </rss>
