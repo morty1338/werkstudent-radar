@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/hr.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:57:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:33:40 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Human Resources</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-2g0svng5b18-S</link>
+      <guid isPermaLink="false">14927-2g0svng5b18-S</guid>
+      <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>Eberspächer Gruppe GmbH &amp; Co. KG · Landau an der Isar · HR &amp; Recruiting</description>
+    </item>
     <item>
       <title>Werkstudent Personal HR People and Culture (m/w/d) 15h</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004143976-S</link>
@@ -217,14 +225,6 @@
       <description>Glatfelter Dresden GmbH · Heidenau · HR &amp; Recruiting</description>
     </item>
     <item>
-      <title>Werkstudent:in Human Resources - Employer Branding &amp; HR Controlling (all genders)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f943j0458874-S</link>
-      <guid isPermaLink="false">12336-a26f943j0458874-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>Schleich GmbH · München · HR &amp; Recruiting</description>
-    </item>
-    <item>
       <title>Werkstudent (m/w/d) – Recruiting/ HR</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-5390c63c_JB5314873-S</link>
       <guid isPermaLink="false">13635-5390c63c_JB5314873-S</guid>
@@ -391,30 +391,6 @@
       <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
       <category>HR &amp; Recruiting</category>
       <description>Eye Security · The Hague · HR &amp; Recruiting · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent Recruiting (m/w/d), Berlin, Germany</title>
-      <link>https://www.arbeitnow.com/jobs/companies/emagine/werkstudent-recruiting-berlin-germany-495700</link>
-      <guid isPermaLink="false">an:werkstudent-recruiting-berlin-germany-495700</guid>
-      <pubDate>Sun, 06 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>Emagine · Berlin · HR &amp; Recruiting · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Recruiting / Talent Acquisition</title>
-      <link>https://www.arbeitnow.com/jobs/companies/bredehorst-clinical-medical-management/werkstudent-recruiting-talent-acquisition-dusseldorf-161475</link>
-      <guid isPermaLink="false">an:werkstudent-recruiting-talent-acquisition-dusseldorf-161475</guid>
-      <pubDate>Sun, 06 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>Bredehorst Clinical Medical Management · Düsseldorf · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Recruiting / Talent Acquisition</title>
-      <link>https://www.arbeitnow.com/jobs/companies/bredehorst-clinical-medical-management/werkstudent-recruiting-talent-acquisition-dusseldorf-25517</link>
-      <guid isPermaLink="false">an:werkstudent-recruiting-talent-acquisition-dusseldorf-25517</guid>
-      <pubDate>Sun, 06 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>Bredehorst Clinical Medical Management · Düsseldorf · HR &amp; Recruiting</description>
     </item>
   </channel>
 </rss>

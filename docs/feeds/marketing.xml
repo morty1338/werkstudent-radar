@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/marketing.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:57:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:33:40 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Servicefahrer Event/Catering (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-F1RQ1I-7YE-S</link>
+      <guid isPermaLink="false">12518-F1RQ1I-7YE-S</guid>
+      <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>aveato GmbH - aveato Catering Berlin · Berlin · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Digital Marketing</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-Y8VRP3-ANN-S</link>
+      <guid isPermaLink="false">12518-Y8VRP3-ANN-S</guid>
+      <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>Motel One Head Office · München · Marketing &amp; Communication</description>
+    </item>
     <item>
       <title>Bewerbertage 2027 - Wir suchen Werkstudent/in Social Media</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209003974-S</link>
@@ -583,14 +599,6 @@
       <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
       <category>Marketing &amp; Communication</category>
       <description>Storymachine GmbH · Berlin · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Content Creation</title>
-      <link>https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/werkstudent-content-creation-offenburg-154161</link>
-      <guid isPermaLink="false">an:werkstudent-content-creation-offenburg-154161</guid>
-      <pubDate>Sun, 06 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Claudius Wurth Agrarberatung · Offenburg · Marketing &amp; Communication</description>
     </item>
   </channel>
 </rss>

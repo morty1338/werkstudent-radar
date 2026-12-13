@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/engineering.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:57:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:33:40 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>WERKSTUDENT (m/w/d) FÜR DIE BAULEITUNG - BAUVORHABEN IN MAINBURG, BREMER Süd GmbH</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2396622-S</link>
+      <guid isPermaLink="false">12811-2396622-S</guid>
+      <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Bremer Süd GmbH · Ingolstadt · Engineering &amp; Production</description>
+    </item>
     <item>
       <title>Werkstudierende*n (w/m/d) (51/0518)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209006021-S</link>
@@ -601,14 +609,6 @@
       <description>AT CYCLES Hürth GmbH · Hürth · Engineering &amp; Production</description>
     </item>
     <item>
-      <title>Werkstudent Energietechnik (m|w|d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f679j0458864-S</link>
-      <guid isPermaLink="false">12336-a26f679j0458864-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Dr. Born - Dr. Ermel GmbH · München · Engineering &amp; Production</description>
-    </item>
-    <item>
       <title>Werkstudent Qualitätsmanagement Lebensmittelproduktion (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f997j0459026-S</link>
       <guid isPermaLink="false">12336-a26f997j0459026-S</guid>
@@ -687,14 +687,6 @@
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>BSH Hausgeräte Gruppe · Berlin · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent Planung Eisenbahninfrastruktur (all genders)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-b85e98d8_JB5312722-S</link>
-      <guid isPermaLink="false">13635-b85e98d8_JB5312722-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>GFK Ingenieure GmbH · Hannover · Engineering &amp; Production</description>
     </item>
     <item>
       <title>Werkstudent Digital Learning &amp; Technische Dokumentation (m/w/d)</title>
@@ -807,6 +799,14 @@
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>Land Nordrhein-Westfalen · Meschede · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) - ECM 3</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20918-0069254177-S</link>
+      <guid isPermaLink="false">20918-0069254177-S</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>R.A.T.H. GmbH · Düren · Engineering &amp; Production</description>
     </item>
   </channel>
 </rss>
