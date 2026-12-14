@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/legal.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 19:21:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:34:57 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent Legal, Compliance &amp; Datenschutz (m/w/d)</title>
@@ -47,14 +47,6 @@
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <category>Legal</category>
       <description>LESORA GmbH · Uslar · Legal</description>
-    </item>
-    <item>
-      <title>Werkstudent Portfoliomanagment -Rechtsfallbegleitung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-84f85a59-23c0-43ae--S</link>
-      <guid isPermaLink="false">12951-84f85a59-23c0-43ae--S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Legal</category>
-      <description>Vonovia Recruiting DE · Bochum · Legal</description>
     </item>
   </channel>
 </rss>

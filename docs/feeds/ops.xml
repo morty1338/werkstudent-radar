@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/ops.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 19:21:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:34:57 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Customer Solution Management &amp;amp; Operations (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-1c92e0dc-31cb-47af--S</link>
+      <guid isPermaLink="false">12951-1c92e0dc-31cb-47af--S</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>BWI GmbH · Bonn · €16.00/h · Operations &amp; Logistics</description>
+    </item>
     <item>
       <title>Werkstudent (m|w|d) im operativen Einkauf / Supply Chain Management</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f816j0459196-S</link>
@@ -223,54 +231,6 @@
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>Enter by baupal GmbH · Berlin · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Bereich Operations Defence</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208931773-S</link>
-      <guid isPermaLink="false">10000-1208931773-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Weiss Technik GmbH · Reiskirchen · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Warenverräumung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1474146-19724-1-S</link>
-      <guid isPermaLink="false">12608-1474146-19724-1-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>REWE-Markt GmbH Zweigniederlassung West · Rheinbach · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Paketsortierer (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12826-SA0151226_JB5316304-S</link>
-      <guid isPermaLink="false">12826-SA0151226_JB5316304-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Piening GmbH (Kiel) · Osterrönfeld · €15.33/h · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent/in (m/w/d) Prozessmanagement</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15330-j144S3793-9592-S</link>
-      <guid isPermaLink="false">15330-j144S3793-9592-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Greiwing logistics for you GmbH · Greven · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Procurement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636302-7878-1900-S</link>
-      <guid isPermaLink="false">15939-BB-636302-7878-1900-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Rheinmetall AG · Bremen · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Working Student, Product Operations (Vendor)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20390-JR0089848-S</link>
-      <guid isPermaLink="false">20390-JR0089848-S</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Delivery Hero SE · Berlin · Operations &amp; Logistics · no German needed</description>
     </item>
   </channel>
 </rss>
