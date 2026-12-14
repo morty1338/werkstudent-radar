@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/other.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:34:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:20:46 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Verlagsmedien (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f985j0459285-S</link>
+      <guid isPermaLink="false">12336-a26f985j0459285-S</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Datev eG · Nürnberg · Other</description>
+    </item>
     <item>
       <title>Werkstudent Autovermietung (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-LBGOYA-8ID-S</link>
@@ -15,6 +23,30 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>SIXT SE · Oldenburg (Oldb) · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent/in Sponsoring/Veranstaltungen (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-10805-2-S</link>
+      <guid isPermaLink="false">12728-10805-2-S</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>envia Mitteldeutsche Energie AG · Chemnitz · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent in der Netzplanung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1377-1-S</link>
+      <guid isPermaLink="false">12728-1377-1-S</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Westnetz GmbH Zentrale · Trier · €17.38/h · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent Erlösweiterleitung / Konzessionsabgaben (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1485-1-S</link>
+      <guid isPermaLink="false">12728-1485-1-S</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Westnetz GmbH Zentrale · Münster · Other</description>
     </item>
     <item>
       <title>Werkstudent Cluster Lead Business Support (m/w/d)</title>
@@ -33,12 +65,52 @@
       <description>BWI GmbH · Hannover · €16.00/h · Other</description>
     </item>
     <item>
+      <title>Studentische Aushilfe / Werkstudent im Sanitätsdienstzentrum (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15054-0015391:01-S</link>
+      <guid isPermaLink="false">15054-0015391:01-S</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Malteser Hilfsdienst gGmbH · Frankfurt am Main · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Informationssicherheit</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2397564-S</link>
+      <guid isPermaLink="false">19410-2397564-S</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>secunet Security Networks AG · Essen · €15.00/h · Other</description>
+    </item>
+    <item>
+      <title>Werkstudierender Channel Management französische YouTube-Channel (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/little-dot-studios-deutschland/studentische-hilfskraft-youtube-channel-management-berlin-89612</link>
+      <guid isPermaLink="false">an:studentische-hilfskraft-youtube-channel-management-berlin-89612</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Little Dot Studios Deutschland · Berlin · Other</description>
+    </item>
+    <item>
       <title>Werkstudent Growth Associate (m/w/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/eneto-gmbh/werkstudent-growth-associate-berlin-465460</link>
       <guid isPermaLink="false">an:werkstudent-growth-associate-berlin-465460</guid>
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>Eneto GmbH · Berlin · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) People Function</title>
+      <link>https://www.arbeitnow.com/jobs/companies/werfen-gmbh/werkstudent-people-function-munich-478238</link>
+      <guid isPermaLink="false">an:werkstudent-people-function-munich-478238</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Werfen GmbH · München · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent TPE (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/hummel-ag/werkstudent-tpe-denzlingen-421782</link>
+      <guid isPermaLink="false">an:werkstudent-tpe-denzlingen-421782</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>HUMMEL AG · Denzlingen · Other</description>
     </item>
     <item>
       <title>Werkstudent Autovermietung (m/w/d)</title>
@@ -735,78 +807,6 @@
       <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>SIXT SE · Paderborn · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent - Category Management (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-ea2264d8-7855-4377--S</link>
-      <guid isPermaLink="false">12951-ea2264d8-7855-4377--S</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Redcare Pharmacy N.V. · Köln · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Programmplanung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1663106-1-S</link>
-      <guid isPermaLink="false">13151-1663106-1-S</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Mercedes-Benz Group AG · Böblingen · Other</description>
-    </item>
-    <item>
-      <title>Customer Support (m/w/d) auf Werkstudenten-Basis | 15-20 Stunden</title>
-      <link>https://www.arbeitnow.com/jobs/companies/vision-brand-house-gmbh/customer-support-auf-werkstudenten-basis-15-20-stunden-delmenhorst-390432</link>
-      <guid isPermaLink="false">an:customer-support-auf-werkstudenten-basis-15-20-stunden-delmenhorst-390432</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Vision Brand House GmbH · Delmenhorst · Other</description>
-    </item>
-    <item>
-      <title>Customer Support (m/w/d) auf Werkstudenten-Basis | 15-20 Stunden</title>
-      <link>https://www.arbeitnow.com/jobs/companies/vision-brand-house-gmbh/customer-support-auf-werkstudenten-basis-15-20-stunden-oldenburg-316597</link>
-      <guid isPermaLink="false">an:customer-support-auf-werkstudenten-basis-15-20-stunden-oldenburg-316597</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Vision Brand House GmbH · Oldenburg · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/werraenergie-gmbh/werkstudent-bad-salzungen-196251</link>
-      <guid isPermaLink="false">an:werkstudent-bad-salzungen-196251</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>WerraEnergie GmbH · Bad Salzungen · Other · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent im Service (all gender)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-B27BC6-X95-S</link>
-      <guid isPermaLink="false">12518-B27BC6-X95-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Maritim Hotel am Schlossgarten Fulda · Fulda · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent im Bereich Human Recources (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12826-SA0153250_JB5319245-S</link>
-      <guid isPermaLink="false">12826-SA0153250_JB5319245-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Piening GmbH Niederlassung Bielefeld/Münster Office · Bielefeld · €15.00/h · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Bonitätsmanager (d/m/w)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-4cc20e2b-bc57-42f2--S</link>
-      <guid isPermaLink="false">12951-4cc20e2b-bc57-42f2--S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>VR Smart Finanz AG · Eschborn · Other</description>
-    </item>
-    <item>
-      <title>Werkstudentin Mobilität (a*)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13755-44619828-128-S</link>
-      <guid isPermaLink="false">13755-44619828-128-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Hamburger Energienetze GmbH · Hamburg · Other</description>
     </item>
   </channel>
 </rss>
