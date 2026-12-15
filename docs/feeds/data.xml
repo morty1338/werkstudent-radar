@@ -6,8 +6,64 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:20:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:51:12 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Datenanalyse &amp; Reporting-Entwicklung (w/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209042013-S</link>
+      <guid isPermaLink="false">10000-1209042013-S</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>HUK-COBURG VVaG · Coburg · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>GlobalFoundries Management Services GmbH &amp; Co. KG: Werkstudent*in im Bereich TCAD – Machine Learning</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3107711797289200-S</link>
+      <guid isPermaLink="false">11956-3107711797289200-S</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>GlobalFoundries Management Services GmbH &amp; Co. KG · Dresden · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent HSEQ Datenvisualisierung Power BI (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021708378-S</link>
+      <guid isPermaLink="false">12288-5021708378-S</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Schleswig-Holstein Netz GmbH · Quickborn · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent Maschinenbau (m/w/d) CAD-Datenmigration und Zeichnungsstandardisierung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12688-REG-48717-RJA-S</link>
+      <guid isPermaLink="false">12688-REG-48717-RJA-S</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Alimak Group Deutschland GmbH · Eppingen · €20.00/h · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent Data + AI Engineering (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/datasolut-gmbh/werkstudent-data-ai-engineering-koln-483107</link>
+      <guid isPermaLink="false">an:werkstudent-data-ai-engineering-koln-483107</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Datasolut Gmbh · Köln · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent*In (M/W/D) Crm Operations – Data &amp; Automation</title>
+      <link>https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/werkstudentin-crm-operations-data-automation-hamburg-260863</link>
+      <guid isPermaLink="false">an:werkstudentin-crm-operations-data-automation-hamburg-260863</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Ramp106 Gmbh · Hamburg · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Working Student Data &amp; AI (m/f/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/betterdoc/working-student-data-ai-koln-331087</link>
+      <guid isPermaLink="false">an:working-student-data-ai-koln-331087</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Betterdoc · Köln · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent Dokumentation und Sachdatenpflege (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1352-1-S</link>
@@ -113,14 +169,6 @@
       <description>DPD Deutschland GmbH · Karlstein am Main · Data &amp; Analytics</description>
     </item>
     <item>
-      <title>Werkstudent:in / Praktikant:in: Analytics Engineering &amp; BI – Supply Chain (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/1komma50/werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-332961</link>
-      <guid isPermaLink="false">an:werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-332961</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>1KOMMA5˚ · Berlin · Data &amp; Analytics</description>
-    </item>
-    <item>
       <title>Werkstudent Datenmanagement und Reporting (w|m|d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12457-1662535-1-S</link>
       <guid isPermaLink="false">12457-1662535-1-S</guid>
@@ -183,46 +231,6 @@
       <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>ENERCON GmbH · Bremen · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d)  im Bereich Datenanalyse und Metadatenpflege</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004129194-S</link>
-      <guid isPermaLink="false">10001-1004129194-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>C.C. Buchner Verlag GmbH &amp; Co. KG · Bamberg · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent:in (m/w/d) für Kanaldatenmanagement &amp; GIS</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004129387-S</link>
-      <guid isPermaLink="false">10001-1004129387-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Stadtverwaltung Ostfildern · Ostfildern · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Datenanalyse und Reporting im Bereich Home Connected</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-77ed2bb3_JB5305604-S</link>
-      <guid isPermaLink="false">13635-77ed2bb3_JB5305604-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Glasfaser Plus GmbH · Köln · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Intern / Working Student Data Engineer – Microsoft Fabric und AI (all genders welcome)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978914-008-S</link>
-      <guid isPermaLink="false">16604-978914-008-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>thyssenkrupp AG Entgeltabrechnung · Dortmund · Data &amp; Analytics · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent – Auftragsabwicklung, Export &amp; Stammdatenmanagement (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/werkstudent-auftragsabwicklung-export-stammdatenmanagement-gilching-415385</link>
-      <guid isPermaLink="false">an:werkstudent-auftragsabwicklung-export-stammdatenmanagement-gilching-415385</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Quantum-Systems GmbH · Gilching · Data &amp; Analytics</description>
     </item>
   </channel>
 </rss>

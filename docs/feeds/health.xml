@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/health.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:20:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:51:12 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent oder studentische Aushilfe im Bereich Prozessmanagement (m/w/d),Crailsheim,Crailsheim</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398235-S</link>
+      <guid isPermaLink="false">12811-2398235-S</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>HBC-radiomatic GmbH · Crailsheim · Health &amp; Care</description>
+    </item>
     <item>
       <title>Werkstudentin/Werkstudent (m/w/d) Beschwerdemanagement und Gewaltprävention</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209010201-S</link>
@@ -63,30 +71,6 @@
       <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
       <category>Health &amp; Care</category>
       <description>IONOS SE · Karlsruhe · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent*in - Gesundheitsmanagement</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208960979-S</link>
-      <guid isPermaLink="false">10000-1208960979-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>Wirtschaftsbetriebe Duisburg - AöR · Duisburg · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent / Student (m/w/d) im Praxissemester</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004124644-S</link>
-      <guid isPermaLink="false">10001-1004124644-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>Peter Gross Hochbau GmbH &amp; Co. KG · Karlsruhe · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Digital Health &amp; Innovation</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12952-2026_1820914-S</link>
-      <guid isPermaLink="false">12952-2026_1820914-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>VALUNY GmbH · Hannover · Health &amp; Care</description>
     </item>
   </channel>
 </rss>

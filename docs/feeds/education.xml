@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/education.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:20:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:51:12 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent/in (m/w/d) Microsoft 365 Schulungen und Anwenderbetreuung Geschäftsstelle Mayen</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004161793-S</link>
+      <guid isPermaLink="false">10001-1004161793-S</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Katholische KiTa gGmbH Koblenz Geschäftsstelle · Mayen · Education &amp; Social</description>
+    </item>
     <item>
       <title>Erzieher (m/w/d), 25€, Minijob / Werkstudent</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13092-13952605-S</link>
@@ -71,38 +79,6 @@
       <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
       <category>Education &amp; Social</category>
       <description>Rheinmetall AG · Düsseldorf · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-1222c46f_JB5303641-S</link>
-      <guid isPermaLink="false">13635-1222c46f_JB5303641-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>medermis clinics GmbH · Augsburg · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Soziale Arbeit – offene soziale Altenarb</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-14c5f0e9_JB5316641-S</link>
-      <guid isPermaLink="false">13635-14c5f0e9_JB5316641-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Caritasverband Düsseldorf e.V. · Düsseldorf · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent*in (w/m/d) – Kinder- und Jugendhilfe</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-3e993e68_JB5315131-S</link>
-      <guid isPermaLink="false">13635-3e993e68_JB5315131-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>SWH Sozialwerk Hamburg gGmbH · Hamburg · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent Kita in Düsseldorf (d/m/w)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13805-0069246867-S</link>
-      <guid isPermaLink="false">13805-0069246867-S</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>pme Familienservice GmbH Zentrale · Düsseldorf · Education &amp; Social</description>
     </item>
   </channel>
 </rss>
