@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/health.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:51:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:37:26 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Logopädie &amp; Sprachtherapie | Rehabilitation | Bad Kösen Praktikanten Logopädie</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20263-2398358-S</link>
+      <guid isPermaLink="false">20263-2398358-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>MEDIAN Saale Klinik Bad Kösen II GmbH &amp; Co. KG · Naumburg (Saale) · Health &amp; Care</description>
+    </item>
     <item>
       <title>Werkstudent oder studentische Aushilfe im Bereich Prozessmanagement (m/w/d),Crailsheim,Crailsheim</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398235-S</link>
@@ -63,14 +71,6 @@
       <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
       <category>Health &amp; Care</category>
       <description>Bergman Germany HoldCo GmbH · Bremen · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) - Compensation &amp; Benefits /1724</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004132328-S</link>
-      <guid isPermaLink="false">10001-1004132328-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>IONOS SE · Karlsruhe · Health &amp; Care</description>
     </item>
   </channel>
 </rss>

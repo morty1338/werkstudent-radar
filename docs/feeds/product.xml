@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:51:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:37:26 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Project Management Office (m/w/d), Dortmund</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398470-S</link>
+      <guid isPermaLink="false">12811-2398470-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Materna Information &amp; Communications SE · Dortmund · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent Internationales Produktmanagement (w/m/div.)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303359O-0512956-S</link>
+      <guid isPermaLink="false">15986-REF303359O-0512956-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Robert Bosch GmbH · Wetzlar · Product &amp; Project Mgmt</description>
+    </item>
     <item>
       <title>Werkstudent für den Bereich Projektplanung PKP-S (w/m/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1664406-1-S</link>
@@ -167,54 +183,6 @@
       <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>Westenergie · Essen · €17.38/h · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) kaufmännisches Projektmanagement</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1662577-1-S</link>
-      <guid isPermaLink="false">12465-1662577-1-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Siemens AG · Erlangen · €15.00/h · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Projektleitung Qualität Fahrzeuge für Änderungsjahre</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1662167-1-S</link>
-      <guid isPermaLink="false">13151-1662167-1-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Mercedes-Benz Group AG · Sindelfingen · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Projektmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636325-7878-5799-S</link>
-      <guid isPermaLink="false">15939-BB-636325-7878-5799-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Rheinmetall AG · Bremen · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Programs (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636330-7878-8787-S</link>
-      <guid isPermaLink="false">15939-BB-636330-7878-8787-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Rheinmetall AG · Kiel · €17.50/h · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Programs (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636331-7878-8043-S</link>
-      <guid isPermaLink="false">15939-BB-636331-7878-8043-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Rheinmetall AG · Hamburg · €17.50/h · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent CapEx Projects (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636333-7878-5711-S</link>
-      <guid isPermaLink="false">15939-BB-636333-7878-5711-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Rheinmetall AG · Unterlüß · Product &amp; Project Mgmt</description>
     </item>
   </channel>
 </rss>

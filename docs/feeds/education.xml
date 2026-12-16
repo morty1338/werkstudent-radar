@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/education.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:51:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:37:26 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (w/m/d) für Siemens Professional Education / Ausbildungsabteilung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1664638-1-S</link>
+      <guid isPermaLink="false">12465-1664638-1-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Siemens AG · Düsseldorf · Education &amp; Social</description>
+    </item>
+    <item>
+      <title>Werkstudentin (m/w/d) Soziale Arbeit für das SOS-Kindertageszentrum Neua..., Wiesentfelser Straße 68</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398504-S</link>
+      <guid isPermaLink="false">12811-2398504-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>SOS-Kinderdorf e.V. · München · Education &amp; Social</description>
+    </item>
     <item>
       <title>Werkstudent/in (m/w/d) Microsoft 365 Schulungen und Anwenderbetreuung Geschäftsstelle Mayen</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004161793-S</link>
@@ -55,30 +71,6 @@
       <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
       <category>Education &amp; Social</category>
       <description>Lernpinsel gGmbH · Hannover · €15.00/h · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent*in (m/w/d) für unser Verselbstständigungswohnen (m/w/d), teamZUKUNFT gGmbH</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2394497-S</link>
-      <guid isPermaLink="false">12811-2394497-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>teamZUKUNFT gGmbH · Köln · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Nachhilfelehrer (m/w/d) in Seelze – Mo + Mi 13:30–16:00 Uhr, ab 15 EUR/Std., Minijob, Werkstudent od</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-ab8e227d_JB5306438-S</link>
-      <guid isPermaLink="false">13635-ab8e227d_JB5306438-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Lernpinsel gGmbH · Seelze · €15.00/h · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent People Development &amp; Employee Engagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636319-7878-4000-S</link>
-      <guid isPermaLink="false">15939-BB-636319-7878-4000-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Rheinmetall AG · Düsseldorf · Education &amp; Social</description>
     </item>
   </channel>
 </rss>

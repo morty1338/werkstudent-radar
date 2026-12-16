@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/consulting.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:51:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:37:26 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent im Bereich strategischer Einkauf (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022835426-S</link>
+      <guid isPermaLink="false">12288-5022835426-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Consulting &amp; Strategy</category>
+      <description>avitea GmbH · Lippstadt · Consulting &amp; Strategy</description>
+    </item>
     <item>
       <title>Werkstudent Beratung und Support individuelle digitale Geschäftsprozesse (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f985j0459266-S</link>
@@ -39,22 +47,6 @@
       <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
       <category>Consulting &amp; Strategy</category>
       <description>celonis · München · Consulting &amp; Strategy · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Fiskalberatung (m/w/d) - AI focus</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-W1XKE2-RH6-S</link>
-      <guid isPermaLink="false">12518-W1XKE2-RH6-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>Scopevisio AG · Halle (Westfalen) · Consulting &amp; Strategy</description>
-    </item>
-    <item>
-      <title>Werkstudent*in (m/w/d) Strategie Fernwärme</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18624-0069270692-S</link>
-      <guid isPermaLink="false">18624-0069270692-S</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>Stadtwerke Augsburg Holding GmbH · Augsburg · €18.00/h · Consulting &amp; Strategy</description>
     </item>
   </channel>
 </rss>
