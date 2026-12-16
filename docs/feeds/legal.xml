@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/legal.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:37:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:34:03 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Datenschutz (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-10922172v1-S</link>
+      <guid isPermaLink="false">20601-10922172v1-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Legal</category>
+      <description>ERGO Group AG · Düsseldorf · Legal</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Compliance &amp; AML</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021601047-S</link>

@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/hr.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:37:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:34:03 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (m/w/d) Recruiting</title>
@@ -15,6 +15,22 @@
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>HR &amp; Recruiting</category>
       <description>Stiftung Leuchtfeuer · Köln · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent:in (m/w/d) im Bereich Personal</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004168168-S</link>
+      <guid isPermaLink="false">10001-1004168168-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>Europäisches Hansemuseum Lübeck gGmbH · Lübeck · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) im Recruiting / Sales / Placement</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11119-5030811178-S</link>
+      <guid isPermaLink="false">11119-5030811178-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>DEKRA Arbeit GmbH · Leipzig · HR &amp; Recruiting</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d) Active Sourcing Personalberatung (hybrid in München, min. 15 Std/W)</title>
@@ -65,6 +81,38 @@
       <description>DIS AG Germany · Kiel · HR &amp; Recruiting</description>
     </item>
     <item>
+      <title>Werkstudent Social Media &amp; Talent Acquisition (m/w/d), Düsseldorf</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398351-S</link>
+      <guid isPermaLink="false">12811-2398351-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>Baker Tilly · Düsseldorf · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent / Praktikant (all genders) im Bereich Human Resources, H World International</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398880-S</link>
+      <guid isPermaLink="false">12811-2398880-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>H World International - Team Center · Frankfurt am Main · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) in der Personalabteilung, Ratingen</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399214-S</link>
+      <guid isPermaLink="false">12811-2399214-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>Neumann&amp;Müller Veranstaltungstechnik · Ratingen · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Personalmanagement</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-e2a08245-a2b9-43e6--S</link>
+      <guid isPermaLink="false">12951-e2a08245-a2b9-43e6--S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>VALUNY GmbH · Hannover · HR &amp; Recruiting</description>
+    </item>
+    <item>
       <title>Werkstudent (m/w/d) Personalmanagement</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12952-2026_1828953-S</link>
       <guid isPermaLink="false">12952-2026_1828953-S</guid>
@@ -73,12 +121,28 @@
       <description>VALUNY GmbH · Hannover · HR &amp; Recruiting</description>
     </item>
     <item>
+      <title>Werkstudent HR Services (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-11125997v1-S</link>
+      <guid isPermaLink="false">20601-11125997v1-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>ERGO Group AG · Düsseldorf · HR &amp; Recruiting</description>
+    </item>
+    <item>
       <title>People &amp; Culture Working Student (m/w/x)</title>
       <link>https://www.arbeitnow.com/jobs/companies/jameda/people-culture-working-student-berlin-320231</link>
       <guid isPermaLink="false">an:people-culture-working-student-berlin-320231</guid>
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>HR &amp; Recruiting</category>
       <description>Jameda · Berlin · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Recruiting Burgermeister</title>
+      <link>https://www.arbeitnow.com/jobs/companies/burgermeister/werkstudent-recruiting-burgermeister-berlin-325644</link>
+      <guid isPermaLink="false">an:werkstudent-recruiting-burgermeister-berlin-325644</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>Burgermeister · Berlin · HR &amp; Recruiting</description>
     </item>
     <item>
       <title>Werkstudent Recruiting / Talent Management / Staffing (m/w/d)</title>

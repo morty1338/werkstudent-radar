@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:37:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:34:03 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent Empfang &amp; Standortorganisation (m/w/d)</title>
@@ -15,6 +15,14 @@
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>CGI · Erfurt · €16.00/h · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent / studentischer Helfer (gn) - 18,75 Wochenstunden</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030581577-S</link>
+      <guid isPermaLink="false">12288-5030581577-S</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>HORNBACH · Wiesbaden · Office &amp; Admin</description>
     </item>
     <item>
       <title>Studentische Aushilfe / Werkstudent als persönliche Assistenz für Menschen mit Behinderungen (m/w/d)</title>
