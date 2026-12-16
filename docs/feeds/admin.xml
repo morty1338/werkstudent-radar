@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:34:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:10:13 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working Student CEO Office (m/f/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/codesphere/working-student-ceo-office-karlsruhe-444435</link>
+      <guid isPermaLink="false">an:working-student-ceo-office-karlsruhe-444435</guid>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Codesphere · Karlsruhe · Office &amp; Admin · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent Empfang &amp; Standortorganisation (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022380309-S</link>
@@ -17,28 +25,12 @@
       <description>CGI · Erfurt · €16.00/h · Office &amp; Admin</description>
     </item>
     <item>
-      <title>Werkstudent / studentischer Helfer (gn) - 18,75 Wochenstunden</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5030581577-S</link>
-      <guid isPermaLink="false">12288-5030581577-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>HORNBACH · Wiesbaden · Office &amp; Admin</description>
-    </item>
-    <item>
       <title>Studentische Aushilfe / Werkstudent als persönliche Assistenz für Menschen mit Behinderungen (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-55506-YF-S</link>
       <guid isPermaLink="false">12117-YF-55506-YF-S</guid>
       <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Vereinigung Integrations-Förderung e. V. · München · €15.69/h · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Verwaltung (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-b0e45885604f23ae-S</link>
-      <guid isPermaLink="false">19220-b0e45885604f23ae-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>MEG Neuensalz GmbH · Neuensalz · Office &amp; Admin</description>
     </item>
     <item>
       <title>Werkstudent/in Grundsatzmanagement (m|w|d)</title>
@@ -79,22 +71,6 @@
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>FOM Hochschule für Oekonomie &amp; Management Gemeinn GmbH · Essen · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Büroadministration (m/w/d), Plan International Deutschland e.V.</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2395791-S</link>
-      <guid isPermaLink="false">12811-2395791-S</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Plan International Deutschland e.V. · Hamburg · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Customer Support – Livechat &amp; Patient Op</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-dfd1c080_JB5319045-S</link>
-      <guid isPermaLink="false">13635-dfd1c080_JB5319045-S</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Bloomwell Group GmbH · Frankfurt am Main · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>

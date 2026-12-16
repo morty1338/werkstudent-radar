@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/finance.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:34:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:10:13 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (m/w/d) Rechnungswesen &amp; Prozessoptimierung</title>
@@ -223,30 +223,6 @@
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
       <category>Finance &amp; Controlling</category>
       <description>bettervest GmbH · Frankfurt am Main · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent (in) BWL/Steuerberatung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208978239-S</link>
-      <guid isPermaLink="false">10000-1208978239-S</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Albrecht&amp; Partner Steuerberatungsgesellschaft · Gotha · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent im Bereich Corporate/Finance/Tax (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004138248-S</link>
-      <guid isPermaLink="false">10001-1004138248-S</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>SHW Automotive GmbH · Aalen · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent Steuern/Tax (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-MEEHEJ-810-S</link>
-      <guid isPermaLink="false">12518-MEEHEJ-810-S</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>SIXT SE · München · Finance &amp; Controlling</description>
     </item>
   </channel>
 </rss>

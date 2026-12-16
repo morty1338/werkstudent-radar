@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:34:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:10:13 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent:in Projektmanagement (m/w/d)</title>
@@ -63,14 +63,6 @@
       <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>FERCHAU GmbH Niederlassung Hannover · Hannover · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent/in (m/w/d) Projektleitung Hochbau</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-260727-83003852-S</link>
-      <guid isPermaLink="false">19192-260727-83003852-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Reuter Bauunternehmen GmbH · Grevenbroich · Product &amp; Project Mgmt</description>
     </item>
     <item>
       <title>Werkstudent Projekt- und Accountmanagement (m/w/d) im Facility Management</title>
@@ -183,30 +175,6 @@
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>the nu company GmbH · Leipzig · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Project Management Office Next Gen ERP (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315824-S</link>
-      <guid isPermaLink="false">13644-315824-S</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>PERI Group · Weißenhorn · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Produktmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100919365-S</link>
-      <guid isPermaLink="false">16818-100919365-S</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Westenergie · Dortmund · €17.38/h · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Produktmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100919366-S</link>
-      <guid isPermaLink="false">16818-100919366-S</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Westenergie · Essen · €17.38/h · Product &amp; Project Mgmt</description>
     </item>
   </channel>
 </rss>
