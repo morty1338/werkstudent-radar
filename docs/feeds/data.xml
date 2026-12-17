@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:10:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:09:47 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Teilzeitkraft / Werkstudent\*in im Bereich open data (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209072687-S</link>
+      <guid isPermaLink="false">10000-1209072687-S</guid>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Stadt Münster Verwaltung · Münster · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>GISA GmbH: Werkstudent:in Business Intelligence, Analytics und AI (m/w/d)*</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2985001797462001-S</link>
+      <guid isPermaLink="false">11956-2985001797462001-S</guid>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>GISA GmbH · Chemnitz · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent:in AI Engineering &amp; Machine Learning (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13884-352784-S</link>
@@ -15,6 +31,30 @@
       <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Obungi GmbH · Bremen · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Sustainability Reporting &amp; ESG Data</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14470-44636286-1216-S</link>
+      <guid isPermaLink="false">14470-44636286-1216-S</guid>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Körber AG · Hamburg · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent Data Analytics (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16470-44636055-1216-S</link>
+      <guid isPermaLink="false">16470-44636055-1216-S</guid>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Telefónica Germany GmbH &amp; Co. OHG · Teltow · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Bachelorarbeit Data Science / Datenmanagement mit Werkstudententätigkeit (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/21508-7468590-S</link>
+      <guid isPermaLink="false">21508-7468590-S</guid>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Josef WITT GmbH · Weiden in der Oberpfalz · Data &amp; Analytics</description>
     </item>
     <item>
       <title>Werkstudent (w/m/d) - Einkauf, Supply Chain und Datenmanagement</title>
