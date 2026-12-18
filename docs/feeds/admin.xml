@@ -6,8 +6,48 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:09:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:43:43 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent am Empfang/Rezeption (all gender)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-M9LS39-IMS-S</link>
+      <guid isPermaLink="false">12518-M9LS39-IMS-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Maritim Hotel am Schlossgarten Fulda · Fulda · Office &amp; Admin · no German needed</description>
+    </item>
+    <item>
+      <title>Werkstudent Reklamationsmanagement / dm- Marken (w/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-274293181126-S</link>
+      <guid isPermaLink="false">12787-274293181126-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>dm-drogerie markt GmbH + Co.KG · Karlsruhe · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent Wohnmobilvermietung (m/w/d) - Gebrauchtwagencenter Chemnitz</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-9b908eaf_JB5324416-S</link>
+      <guid isPermaLink="false">13635-9b908eaf_JB5324416-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Schneider Gruppe · Chemnitz · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Studentische Aushilfe/Werkstudent Sekretariat München (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16751-150080-S</link>
+      <guid isPermaLink="false">16751-150080-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Luther Rechtsanwaltsgesellschaft mbH · München · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent:in Administration Ökostrom (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/klimainvest-green-concepts/werkstudentin-administration-okostrom-hamburg-345624</link>
+      <guid isPermaLink="false">an:werkstudentin-administration-okostrom-hamburg-345624</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>KlimaInvest Green Concepts · Hamburg · €15.00/h · Office &amp; Admin</description>
+    </item>
     <item>
       <title>Werkstudent (w/m/d) Zivilmilitärische Zusammenarbeit &amp; Internationales</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17751-44636700-1216-S</link>
@@ -55,30 +95,6 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Stadt Mannheim · Mannheim · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Order Management (m/w/d), INIT Karlsruhe - Käppelestraße</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2396725-S</link>
-      <guid isPermaLink="false">12811-2396725-S</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>INIT Innovative Informatikanwendungen in Transport-, Verkehrs- und Leitsystemen GmbH · Karlsruhe · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Office &amp; Location Management (m/w/d/x)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1647718-2-S</link>
-      <guid isPermaLink="false">13151-1647718-2-S</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Mercedes-Benz Group AG · Berlin · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Planung von Hochschulstudiengängen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19637-nGzzJ7np-S</link>
-      <guid isPermaLink="false">19637-nGzzJ7np-S</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>FOM Hochschule für Oekonomie &amp; Management Gemeinn GmbH · Essen · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>

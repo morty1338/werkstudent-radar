@@ -6,8 +6,40 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:09:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:43:43 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Technische Aushilfe / Werkstudent (m/w/d) für Datenpflege und Instandhaltung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004176205-S</link>
+      <guid isPermaLink="false">10001-1004176205-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>ROWA GROUP Holding GmbH · Seevetal · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) Data Engineering</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1643618-3-S</link>
+      <guid isPermaLink="false">12465-1643618-3-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Siemens AG · Erlangen · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent Data Science (m/w/d),Berlin,Dortmund,Düsseldorf</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399696-S</link>
+      <guid isPermaLink="false">12811-2399696-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Materna Information &amp; Communications SE · Dortmund · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent:in / Praktikant:in: Analytics Engineering &amp; BI – Supply Chain (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/1komma50/werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-465849</link>
+      <guid isPermaLink="false">an:werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-465849</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>1KOMMA5˚ · Berlin · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Teilzeitkraft / Werkstudent\*in im Bereich open data (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209072687-S</link>
@@ -231,38 +263,6 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>getmomo · Berlin · €17.00/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Data Analytics &amp; Prozessoptimierung im Grubenbetrieb (m|w|d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f697j0459175-S</link>
-      <guid isPermaLink="false">12336-a26f697j0459175-S</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>K+S Aktiengesellschaft · Philippsthal (Werra) · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent HSEQ Datenvisualisierung Power BI (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1577-1-S</link>
-      <guid isPermaLink="false">12728-1577-1-S</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Schleswig-Holstein Netz GmbH · Quickborn · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Datenanalyse &amp; Projektmanagement ESG-Rating, Dürrholz / Daufenbach</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2396424-S</link>
-      <guid isPermaLink="false">12811-2396424-S</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Best4Tires Daufenbach · Dürrholz · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent*in HR Analytics, Compensation &amp; Insights</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12846-1663292-1-S</link>
-      <guid isPermaLink="false">12846-1663292-1-S</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Commerz Real AG Commerz Real Düsseldorf · Wiesbaden · Data &amp; Analytics</description>
     </item>
   </channel>
 </rss>

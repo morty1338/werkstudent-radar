@@ -6,8 +6,48 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/sales.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:09:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:43:43 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Vertrieb (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031625143-S</link>
+      <guid isPermaLink="false">12288-5031625143-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>Evoke · Duisburg · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Werkstudent International Key Account Management &amp; OEM (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-75f238f6_JB5325237-S</link>
+      <guid isPermaLink="false">13635-75f238f6_JB5325237-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>ROTHENBERGER Gruppe · Kelkheim (Taunus) · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Werkstudent Vertrieb / Telefonische Outbound-Akquise (m/w/d) 100% Homeoffice</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14133-k32921.6647-S</link>
+      <guid isPermaLink="false">14133-k32921.6647-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>Pako Consulting · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Werkstudent Business Development - Deloitte Private (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-472011_50618-1-S</link>
+      <guid isPermaLink="false">15794-472011_50618-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>Deloitte GmbH · Frankfurt am Main · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Werkstudent (alle Geschlechter) im technischen Vertrieb</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20874-joblocal_15521155-8-S</link>
+      <guid isPermaLink="false">20874-joblocal_15521155-8-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>DYWIDAG-Systems International GmbH · Unterschleißheim · Sales &amp; Business Development</description>
+    </item>
     <item>
       <title>Werkstudent Sales Support (m/w/d) bis zu 20 Stunden/Woche</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004172838-S</link>
@@ -263,38 +303,6 @@
       <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
       <category>Sales &amp; Business Development</category>
       <description>E.ON Home Deutschland GmbH · Heidelberg · €17.66/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent B2B Sales &amp; Leadgenerierung (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f964j0459156-S</link>
-      <guid isPermaLink="false">12336-a26f964j0459156-S</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>Smart InsurTech AG · Berlin · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) im Neukundenvertrieb, Bamberg</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2396386-S</link>
-      <guid isPermaLink="false">12811-2396386-S</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>medatixx · Bamberg · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Kundenservice &amp; Operations (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/finn/werkstudent-kundenservice-operations-munich-371652</link>
-      <guid isPermaLink="false">an:werkstudent-kundenservice-operations-munich-371652</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>FINN · München · €16.00/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Working Student - B2B Sales (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/finn/working-student-b2b-sales-munich-104263</link>
-      <guid isPermaLink="false">an:working-student-b2b-sales-munich-104263</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>FINN · München · €16.00/h · Sales &amp; Business Development</description>
     </item>
   </channel>
 </rss>

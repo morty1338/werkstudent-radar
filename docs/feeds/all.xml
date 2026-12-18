@@ -6,8 +6,904 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:09:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:43:43 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) – Life Science Center Düsseldorf</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209078313-S</link>
+      <guid isPermaLink="false">10000-1209078313-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Düsseldorfer Innovations-u.Technologiezentr um GmbH · Düsseldorf · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent/in (m/w/d) – Marketing, Digitalisierung &amp; Innovation</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209085497-S</link>
+      <guid isPermaLink="false">10000-1209085497-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Zimmerer GmbH · Rottweil · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent:in - Human Resources (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000744092-S</link>
+      <guid isPermaLink="false">10001-1000744092-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>wige Solutions GmbH &amp; Co. KG Meckenheim · Meckenheim · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent/in IT (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004174173-S</link>
+      <guid isPermaLink="false">10001-1004174173-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>CMS Credit Management Service GmbH · Mainz · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) – Verkauf &amp; Kundenberatung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004174480-S</link>
+      <guid isPermaLink="false">10001-1004174480-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>Epsilon Shop GmbH · Selb · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Werkstudent Video Development (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004174656-S</link>
+      <guid isPermaLink="false">10001-1004174656-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Kardex Produktion Deutschland GmbH Werk Bellheim · Bellheim · €17.00/h · Design &amp; UX</description>
+    </item>
+    <item>
+      <title>Werkstudent*in Social Media/Performance Marketing (all genders)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004175190-S</link>
+      <guid isPermaLink="false">10001-1004175190-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>shobbits GmbH · München · €15.00/h · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent Natur- und Landschaftspflege (w/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004175765-S</link>
+      <guid isPermaLink="false">10001-1004175765-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>Die Autobahn GmbH des Bundes Niederlassung Ost (Halle/Saale) · Erfurt · Health &amp; Care</description>
+    </item>
+    <item>
+      <title>Werkstudent im Bereich Digitalisierung im Fertigungsumfeld (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004176026-S</link>
+      <guid isPermaLink="false">10001-1004176026-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Rohde &amp; Schwarz Messgerätebau GmbH · Memmingen · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Technische Aushilfe / Werkstudent (m/w/d) für Datenpflege und Instandhaltung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004176205-S</link>
+      <guid isPermaLink="false">10001-1004176205-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>ROWA GROUP Holding GmbH · Seevetal · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) im Bereich Marketing &amp; Kundenservice</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004178243-S</link>
+      <guid isPermaLink="false">10001-1004178243-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>IMAConsulting Vornehm e. K. · Schierling · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent im Bereich Personal (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004179035-S</link>
+      <guid isPermaLink="false">10001-1004179035-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>MLF Mercator Leasing GmbH &amp; Co. Finanz-KG · Schweinfurt · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Spa Attendant (m/w/d) – Aushilfe / Werkstudent</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004179674-S</link>
+      <guid isPermaLink="false">10001-1004179674-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Vorreiter Hospitality GmbH Terra Saar · Saarburg · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent Industriell Engineering (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004180313-S</link>
+      <guid isPermaLink="false">10001-1004180313-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Minimax GmbH · Bad Oldesloe · €15.80/h · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent Versorgungstechnik &amp; Prüfstands-Infrastruktur (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1630637-2-S</link>
+      <guid isPermaLink="false">11070-1630637-2-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>MAN Truck &amp; Bus · Nürnberg · €18.00/h · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent Office Management, Fuhrpark &amp; Facility (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11119-5031518440-S</link>
+      <guid isPermaLink="false">11119-5031518440-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Allgeier IT GmbH · Wiesbaden · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Werkstudenten im Produktmanagement (m/w/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031585528-S</link>
+      <guid isPermaLink="false">12288-5031585528-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>BOGE KOMPRESSOREN Otto Boge GmbH &amp; Co. KG · Bielefeld · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Leistungsmanagement Berufs- und Dienstunfähigkeit</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031596000-S</link>
+      <guid isPermaLink="false">12288-5031596000-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>SIGNAL IDUNA · Hamburg · Education &amp; Social</description>
+    </item>
+    <item>
+      <title>Working Student / Intern - Employer Branding &amp; Communications (m/f/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031598002-S</link>
+      <guid isPermaLink="false">12288-5031598002-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>METRO/MAKRO · Düsseldorf · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent Vertrieb (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031625143-S</link>
+      <guid isPermaLink="false">12288-5031625143-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>Evoke · Duisburg · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>PRAKTIKANT ODER WERKSTUDENT (m/w/d) IN DER KALKULATION SCHLÜSSELFERTIGBAU</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031639296-S</link>
+      <guid isPermaLink="false">12288-5031639296-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Bremer Ost GmbH · Leipzig · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent Kreditoren- und Debitorenbuchhaltung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f897j0459434-S</link>
+      <guid isPermaLink="false">12336-a26f897j0459434-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>HAMBURG WASSER · Hamburg · Finance &amp; Controlling</description>
+    </item>
+    <item>
+      <title>Werkstudent:in im Personalmanagement HR Business Partner:in</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1665353-1-S</link>
+      <guid isPermaLink="false">12456-1665353-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>Deutsche Bahn AG · Leipzig · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent:in HR Management</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1665356-1-S</link>
+      <guid isPermaLink="false">12456-1665356-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>Deutsche Bahn AG · Frankfurt am Main · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent Entwicklung elektronischer Steuergeräte für Hochvoltspeicher (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1665567-1-S</link>
+      <guid isPermaLink="false">12462-1665567-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>BMW AG · München · Finance &amp; Controlling</description>
+    </item>
+    <item>
+      <title>Werkstudent Projektmanagement und KI in der Hochvoltspeicherentwicklung (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1665569-1-S</link>
+      <guid isPermaLink="false">12462-1665569-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>BMW AG · München · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent Cyber Security Produktion (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1665574-1-S</link>
+      <guid isPermaLink="false">12462-1665574-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>BMW AG · München · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) Data Engineering</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1643618-3-S</link>
+      <guid isPermaLink="false">12465-1643618-3-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Siemens AG · Erlangen · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) im Industrial Engineering in der Produktion am Standort Rastatt</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1645212-2-S</link>
+      <guid isPermaLink="false">12465-1645212-2-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Siemens AG · Rastatt · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) für Automatisierungstechnik im Technical and Specialist Support</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1662286-2-S</link>
+      <guid isPermaLink="false">12465-1662286-2-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Siemens AG · Fürth · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Working Student (f/m/d) Generative AI &amp; Software Modernization</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1665736-1-S</link>
+      <guid isPermaLink="false">12465-1665736-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Siemens AG · Garching an der Alz · IT &amp; Software · no German needed</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) Lern- und Kompetenzmanagement im Werksumfeld</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1665744-1-S</link>
+      <guid isPermaLink="false">12465-1665744-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Siemens AG · Erlangen · Education &amp; Social</description>
+    </item>
+    <item>
+      <title>Werkstudent:in Transformation &amp; Change (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1665745-1-S</link>
+      <guid isPermaLink="false">12465-1665745-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Siemens AG · Karlsruhe · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) im Marketing</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007665262-S</link>
+      <guid isPermaLink="false">12513-0007665262-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>Sander Pflege GmbH · Emsdetten · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent Reservierung (all gender)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-61PROJ-IJ6-S</link>
+      <guid isPermaLink="false">12518-61PROJ-IJ6-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Maritim Hotel am Schlossgarten Fulda · Fulda · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent Autovermietung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-ELGCN9-9BZ-S</link>
+      <guid isPermaLink="false">12518-ELGCN9-9BZ-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>SIXT SE · München · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent Accounting (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-KL4R67-OT1-S</link>
+      <guid isPermaLink="false">12518-KL4R67-OT1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>SIXT SE · Rostock · Finance &amp; Controlling</description>
+    </item>
+    <item>
+      <title>Werkstudent am Empfang/Rezeption (all gender)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-M9LS39-IMS-S</link>
+      <guid isPermaLink="false">12518-M9LS39-IMS-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Maritim Hotel am Schlossgarten Fulda · Fulda · Office &amp; Admin · no German needed</description>
+    </item>
+    <item>
+      <title>Werkstudent Autovermietung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-RAJO18-JG3-S</link>
+      <guid isPermaLink="false">12518-RAJO18-JG3-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>SIXT SE · Ulm · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent Veranstaltungsverkauf (all gender)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-S856G2-CAY-S</link>
+      <guid isPermaLink="false">12518-S856G2-CAY-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>Maritim Hotel am Schlossgarten Fulda · Fulda · Retail &amp; Hospitality · no German needed</description>
+    </item>
+    <item>
+      <title>Werkstudent Autovermietung Van &amp; Truck (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-U2KVHO-NP2-S</link>
+      <guid isPermaLink="false">12518-U2KVHO-NP2-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>SIXT SE · München · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Werkstudent Autovermietung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-VLBGEL-6SM-S</link>
+      <guid isPermaLink="false">12518-VLBGEL-6SM-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>SIXT SE · Koblenz am Rhein · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1477243-39589-1-S</link>
+      <guid isPermaLink="false">12608-1477243-39589-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>REWE Markt GmbH · Essen · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Werkstudent interne Kommunikation (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1477256-28033-1-S</link>
+      <guid isPermaLink="false">12608-1477256-28033-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>REWE Group · Köln · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent Global Learning und Executive Development (w/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1695-1-S</link>
+      <guid isPermaLink="false">12728-1695-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>E.ON SE · Essen · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent Reklamationsmanagement / dm- Marken (w/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-274293181126-S</link>
+      <guid isPermaLink="false">12787-274293181126-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>dm-drogerie markt GmbH + Co.KG · Karlsruhe · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent Arbeitsrecht Grundsatz (w/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-274993021226-S</link>
+      <guid isPermaLink="false">12787-274993021226-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Legal</category>
+      <description>dm-drogerie markt GmbH + Co.KG · Karlsruhe · Legal</description>
+    </item>
+    <item>
+      <title>Werkstudent*in (w/m/d) Projekt Support Startup Unit, KölnBusiness Wirtschaftsförderungs-GmbH</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399594-S</link>
+      <guid isPermaLink="false">12811-2399594-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Köln Business · Köln · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent Software Testing  (m/w/d), INIT Karlsruhe - Käppelestraße</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399622-S</link>
+      <guid isPermaLink="false">12811-2399622-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>INIT Innovative Informatikanwendungen in Transport-, Verkehrs- und Leitsystemen GmbH · Karlsruhe · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent Data Science (m/w/d),Berlin,Dortmund,Düsseldorf</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399696-S</link>
+      <guid isPermaLink="false">12811-2399696-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Materna Information &amp; Communications SE · Dortmund · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent Social Media und Kommunikation (m/w/d), Ottweiler</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399707-S</link>
+      <guid isPermaLink="false">12811-2399707-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>OBG-Gruppe · Ottweiler · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent Marketing, Hamburg</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399770-S</link>
+      <guid isPermaLink="false">12811-2399770-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>LESER GmbH &amp; Co. KG · Hamburg · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudentin im Verkauf (m/w/d) | CALZEDONIA Hannover</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-373c4f41-75c2-4d14--S</link>
+      <guid isPermaLink="false">12951-373c4f41-75c2-4d14--S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>Calzedonia Germany GmbH · Hannover · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Werkstudent Online Marketing SEO/GEO (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-8dc3e05a-ba29-41ae--S</link>
+      <guid isPermaLink="false">12951-8dc3e05a-ba29-41ae--S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>KLÜH Service Management GmbH · Düsseldorf · €15.00/h · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Social Media Manager (m/w/d) | Werkstudent oder Minijob</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13091-13955634-S</link>
+      <guid isPermaLink="false">13091-13955634-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>akut... Medizinische Personallogistik GmbH · Wolfsburg · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent Digitalisierungsmanagement / Archiv (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13126-44638737-1217-S</link>
+      <guid isPermaLink="false">13126-44638737-1217-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Vetter Pharma GmbH &amp; Co. KG · Ravensburg · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent*in ADAS Releasemanagement</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1665164-1-S</link>
+      <guid isPermaLink="false">13151-1665164-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Mercedes-Benz Group AG · Sindelfingen · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent*in Fahrbarkeit &amp; Betriebsstrategie zukünftiger Antriebssysteme</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1665365-1-S</link>
+      <guid isPermaLink="false">13151-1665365-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Consulting &amp; Strategy</category>
+      <description>Mercedes-Benz Group AG · Sindelfingen · Consulting &amp; Strategy</description>
+    </item>
+    <item>
+      <title>Werkstudent*in Betreuung Testinfrastruktur und Testing</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1665662-1-S</link>
+      <guid isPermaLink="false">13151-1665662-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Mercedes-Benz Group AG · Sindelfingen · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent*in Digitalisierung &amp; Softwareentwicklung der Supply-Chain Planung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1665683-1-S</link>
+      <guid isPermaLink="false">13151-1665683-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Mercedes-Benz Group AG · Sindelfingen · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Personalwesen | Kassel</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6ad14001-S</link>
+      <guid isPermaLink="false">13465-00021a6ad14001-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>WISAG Job &amp; Karriere GmbH &amp; Co. KG · Kassel · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) IT- und Informationssicherheit</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-1c361857_JB5324996-S</link>
+      <guid isPermaLink="false">13635-1c361857_JB5324996-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Glasfaser NordWest GmbH &amp; Co. KG · Oldenburg (Oldb) · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent:in Marketing (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-569fdc40_JB5325128-S</link>
+      <guid isPermaLink="false">13635-569fdc40_JB5325128-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>upvin Steuerberatungsgesellschaft mbH · Bremen · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent für Lager &amp; Kommissionierung (m/w/d)  Logistikzentrum NDH – Nachmittag/Abend</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-6ddaee2a_JB5323478-S</link>
+      <guid isPermaLink="false">13635-6ddaee2a_JB5323478-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>HS-C. Hempelmann KG · Nordhausen · €14.33/h · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Werkstudent International Key Account Management &amp; OEM (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-75f238f6_JB5325237-S</link>
+      <guid isPermaLink="false">13635-75f238f6_JB5325237-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>ROTHENBERGER Gruppe · Kelkheim (Taunus) · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Working Student Accounting (m/f/d) (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-919f09d4_JB5324935-S</link>
+      <guid isPermaLink="false">13635-919f09d4_JB5324935-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>Synapticon GmbH · Schönaich · Finance &amp; Controlling</description>
+    </item>
+    <item>
+      <title>Werkstudent Buchhaltung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-94af0612_JB5312103-S</link>
+      <guid isPermaLink="false">13635-94af0612_JB5312103-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>zollsoft GmbH · Jena · Finance &amp; Controlling</description>
+    </item>
+    <item>
+      <title>Werkstudent Wohnmobilvermietung (m/w/d) - Gebrauchtwagencenter Chemnitz</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-9b908eaf_JB5324416-S</link>
+      <guid isPermaLink="false">13635-9b908eaf_JB5324416-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Schneider Gruppe · Chemnitz · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) im Vertragsmanagement  für den Bereich Straßen- und Brückenbau</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-ce55ffdd_JB5325214-S</link>
+      <guid isPermaLink="false">13635-ce55ffdd_JB5325214-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>ZETCON Ingenieure GmbH · Berlin · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudenten (m/w/d) Architektur</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-e17c2ae3_JB5325213-S</link>
+      <guid isPermaLink="false">13635-e17c2ae3_JB5325213-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>ZETCON Ingenieure GmbH · Bochum · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Growth &amp; CRM</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-f60adc09_JB5305671-S</link>
+      <guid isPermaLink="false">13635-f60adc09_JB5305671-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>Habanero Networks GmbH · München · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) Bauingenieurwesen / Verkehrsinfrastruktur - Planung, Bau &amp; Erhaltung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13645-290793-S</link>
+      <guid isPermaLink="false">13645-290793-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Die Autobahn GmbH des Bundes · Güstrow · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent soziale Arbeit (m/w/d) | Freizeit.plus | Bielefeld / Eckardtsheim / Gütersloh</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13916-109859X358977-S</link>
+      <guid isPermaLink="false">13916-109859X358977-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Stiftung Bethel · Bielefeld · Education &amp; Social</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Leistungsmanagement im Gesundheitswesen ab 16,75 EUR Std.</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13999-k53401.35290-S</link>
+      <guid isPermaLink="false">13999-k53401.35290-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>jobtimum GmbH · Bremen · €16.50/h · Health &amp; Care</description>
+    </item>
+    <item>
+      <title>Werkstudent / Studentische Aushilfe Kasse (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14011-44639018-1217-S</link>
+      <guid isPermaLink="false">14011-44639018-1217-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>Bauhaus AG · Berlin · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Werkstudent Vertrieb / Telefonische Outbound-Akquise (m/w/d) 100% Homeoffice</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14133-k32921.6647-S</link>
+      <guid isPermaLink="false">14133-k32921.6647-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>Pako Consulting · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) im Verkauf für unsere Neueröffnung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14543-26153-1808341-0-S</link>
+      <guid isPermaLink="false">14543-26153-1808341-0-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>NKD Deutschland GmbH · Köln · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Werkstudent Projektmanagement SAP (w/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14893-0069489788-S</link>
+      <guid isPermaLink="false">14893-0069489788-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Agaplesion Management und Beratungsgesellschaft mbH · Frankfurt am Main · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent im Bereich Experience (d/w/m)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15356-44638997-1217-S</link>
+      <guid isPermaLink="false">15356-44638997-1217-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Ottobock SE &amp; Co. KGaA · Berlin · €15.50/h · Design &amp; UX</description>
+    </item>
+    <item>
+      <title>Werkstudent Business Development - Deloitte Private (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-472011_50618-1-S</link>
+      <guid isPermaLink="false">15794-472011_50618-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>Deloitte GmbH · Frankfurt am Main · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Werkstudent Systemmodellierung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-635556-7878-7437-S</link>
+      <guid isPermaLink="false">15939-BB-635556-7878-7437-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Rheinmetall AG · Unterlüß · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent im Bereich Fertigungsplanung (w/m/div.)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF301250O-140864e-S</link>
+      <guid isPermaLink="false">15986-REF301250O-140864e-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Robert Bosch GmbH · Ravensburg · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent für den Einkauf bei Bosch Smart Home (w/m/div.)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303625J-10c410e-S</link>
+      <guid isPermaLink="false">15986-REF303625J-10c410e-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Robert Bosch GmbH · Stuttgart · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Studentische Aushilfe/Werkstudent Sekretariat München (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16751-150080-S</link>
+      <guid isPermaLink="false">16751-150080-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Luther Rechtsanwaltsgesellschaft mbH · München · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent AI &amp; Systems Engineering (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100921928-S</link>
+      <guid isPermaLink="false">16818-100921928-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Knorr-Bremse Systeme für Schienenfahrzeuge GmbH · München · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Working Student Sustainability (m/f/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17402-44638555-1217-S</link>
+      <guid isPermaLink="false">17402-44638555-1217-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>ENERCON GmbH · Bremen · Finance &amp; Controlling</description>
+    </item>
+    <item>
+      <title>Werkstudent Online Marketing SEO/GEO (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17710-0069470833-S</link>
+      <guid isPermaLink="false">17710-0069470833-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>Klüh Service Management GmbH · Düsseldorf · €15.00/h · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent Bauleitung Bahnbrückenbau (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18188-k60270.1826-S</link>
+      <guid isPermaLink="false">18188-k60270.1826-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>AMAND Bau NRW  GmbH &amp; Co. KG · Kamen · €18.50/h · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent Verkauf (m/w/d) Memmingen Goldhofer Straße</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18247-NJg6AzYl-S</link>
+      <guid isPermaLink="false">18247-NJg6AzYl-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>FRISTO SE · Memmingen · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Working Student Marketing - Video &amp; Motion Design (all genders)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18251-35564-S</link>
+      <guid isPermaLink="false">18251-35564-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Zalando SE · Ansbach · Design &amp; UX · no German needed</description>
+    </item>
+    <item>
+      <title>Werkstudent Prüfzentrum (m|w|d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19041-44638775-1217-S</link>
+      <guid isPermaLink="false">19041-44638775-1217-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>VDM Metals GmbH · Werdohl · €15.50/h · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Menükurier (m/w/d) in Teilzeit (18 Std./Woche) - Aushilfsjob, Werkstudentenjob, Quereinstieg</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19228-00009203283002-S</link>
+      <guid isPermaLink="false">19228-00009203283002-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>MENÜLOGISTIK GmbH · Rheine · €14.45/h · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Vertrieb - SAP Beratung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19780-k61497.1043-S</link>
+      <guid isPermaLink="false">19780-k61497.1043-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Deutsche Business Consulting GmbH · Bad Homburg vor der Höhe · €16.50/h · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Account Management - Hotel Connect</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-103ed027d645df2b10c-S</link>
+      <guid isPermaLink="false">20208-103ed027d645df2b10c-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>CHECK24 Services Personal GmbH · München · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Digitales Produktmanagement Marketing - Hotel</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-12a2121c9297ffd4a32-S</link>
+      <guid isPermaLink="false">20208-12a2121c9297ffd4a32-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>CHECK24 Services Personal GmbH · Münster · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent:in (m/w/d) im Hafenbau für ein Großprojekt in Rostock</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-5399-S</link>
+      <guid isPermaLink="false">20506-5399-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>ED. ZÜBLIN AG · Rostock · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent (alle Geschlechter) im technischen Vertrieb</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20874-joblocal_15521155-8-S</link>
+      <guid isPermaLink="false">20874-joblocal_15521155-8-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>DYWIDAG-Systems International GmbH · Unterschleißheim · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>WERKSTUDENT*IN (M/W/D) LOGISTIK, VERANSTALTUNGEN UND SERVICE</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20874-joblocal_4051404b-f-S</link>
+      <guid isPermaLink="false">20874-joblocal_4051404b-f-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Stadt Mannheim · Mannheim · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Werkstudent (all genders) Prozessmanagement &amp; Dokumentenlogistik im Raum Reinbek/Hamburg</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20874-joblocal_6357b53a-5-S</link>
+      <guid isPermaLink="false">20874-joblocal_6357b53a-5-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Ernst Dello GmbH &amp; Co. KG · Wentorf bei Hamburg · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Influencer Marketing Manager*in Werkstudent*in</title>
+      <link>https://www.arbeitnow.com/jobs/companies/balolo/influencer-marketing-managerin-werkstudentin-siegburg-18019</link>
+      <guid isPermaLink="false">an:influencer-marketing-managerin-werkstudentin-siegburg-18019</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>BALOLO · Siegburg · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Verkäuferin (m/w/d) - Werkstudent</title>
+      <link>https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/verkauferin-werkstudent-bamberg-245260</link>
+      <guid isPermaLink="false">an:verkauferin-werkstudent-bamberg-245260</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>Gusti Leder GmbH · Bamberg · Retail &amp; Hospitality</description>
+    </item>
+    <item>
+      <title>Werkstudent Brand Communications DACH (all genders)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/tonies/werkstudent-brand-communications-dach-all-genders-dusseldorf-32576</link>
+      <guid isPermaLink="false">an:werkstudent-brand-communications-dach-all-genders-dusseldorf-32576</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>Tonies · Düsseldorf · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-420214</link>
+      <guid isPermaLink="false">an:werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-420214</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>Kevin Kehr · Hamburg · Finance &amp; Controlling</description>
+    </item>
+    <item>
+      <title>Werkstudent/in IT-Risk Management (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/flatexdegiro-se/werkstudent-in-it-risk-management-frankfurt-am-main-454888</link>
+      <guid isPermaLink="false">an:werkstudent-in-it-risk-management-frankfurt-am-main-454888</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>flatexDEGIRO SE · Frankfurt am Main · €17.00/h · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent/in (m/w/d) mit Schwerpunkt Digitalisierung &amp; Prozessmanagement</title>
+      <link>https://www.arbeitnow.com/jobs/companies/drbaum-kollegen/werkstudent-in-mit-schwerpunkt-digitalisierung-prozessmanagement-kassel-136777</link>
+      <guid isPermaLink="false">an:werkstudent-in-mit-schwerpunkt-digitalisierung-prozessmanagement-kassel-136777</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Dr.Baum &amp; Kollegen · Kassel · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Projektentwicklung Photovoltaik</title>
+      <link>https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-139688</link>
+      <guid isPermaLink="false">an:werkstudent-projektentwicklung-photovoltaik-berlijn-139688</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Novar Nederland BV · Berlijn · Design &amp; UX</description>
+    </item>
+    <item>
+      <title>Werkstudent Technische Ausrüstung (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/ilf-consulting-engineers-germany-gmbh/werkstudent-technische-ausrustung-leipzig-304763</link>
+      <guid isPermaLink="false">an:werkstudent-technische-ausrustung-leipzig-304763</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>ILF Consulting Engineers Germany GmbH · Leipzig · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent:in Administration Ökostrom (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/klimainvest-green-concepts/werkstudentin-administration-okostrom-hamburg-345624</link>
+      <guid isPermaLink="false">an:werkstudentin-administration-okostrom-hamburg-345624</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>KlimaInvest Green Concepts · Hamburg · €15.00/h · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent*in Kundensupport (w/m/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/balolo/werkstudentin-kundensupport-siegburg-140024</link>
+      <guid isPermaLink="false">an:werkstudentin-kundensupport-siegburg-140024</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>BALOLO · Siegburg · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent:in / Praktikant:in: Analytics Engineering &amp; BI – Supply Chain (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/1komma50/werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-465849</link>
+      <guid isPermaLink="false">an:werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-465849</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>1KOMMA5˚ · Berlin · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent*in Social Media/Performance Marketing (all genders)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/onetwosocial/werkstudentin-social-media-performance-marketing-all-genders-munich-291827</link>
+      <guid isPermaLink="false">an:werkstudentin-social-media-performance-marketing-all-genders-munich-291827</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Marketing &amp; Communication</category>
+      <description>OneTwoSocial · München · Marketing &amp; Communication</description>
+    </item>
+    <item>
+      <title>Working Student, SpaceOps</title>
+      <link>https://www.arbeitnow.com/jobs/companies/planetlabs/working-student-spaceops-berlin-432432</link>
+      <guid isPermaLink="false">an:working-student-spaceops-berlin-432432</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>planetlabs · Berlin · Other · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent*in - Gefäßchirurgie</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209067510-S</link>
@@ -457,14 +1353,6 @@
       <description>Die Autobahn GmbH des Bundes Zentrale Berlin, Weidt Park Corner · Berlin · €19.38/h · Office &amp; Admin</description>
     </item>
     <item>
-      <title>Working Student Marketing - Video &amp; Motion Design (all genders)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18251-35511-S</link>
-      <guid isPermaLink="false">18251-35511-S</guid>
-      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Zalando SE · Ansbach · Design &amp; UX · no German needed</description>
-    </item>
-    <item>
       <title>Werkstudent (m/w/d) Bauingenieurwesen</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-260615-95286485-S</link>
       <guid isPermaLink="false">19192-260615-95286485-S</guid>
@@ -479,14 +1367,6 @@
       <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>Uhlmann Pac-Systeme GmbH &amp; Co. KG · Laupheim · €16.00/h · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent Innovation &amp; Business Transformation (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20778-2399301-S</link>
-      <guid isPermaLink="false">20778-2399301-S</guid>
-      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>SozialBank AG · Köln · Engineering &amp; Production</description>
     </item>
     <item>
       <title>Werkstudent Corporate Responsibility (m/w/d)</title>
@@ -1025,14 +1905,6 @@
       <description>Schleswig-Holstein Netz GmbH · Quickborn · €16.92/h · IT &amp; Software</description>
     </item>
     <item>
-      <title>Praktikant/Werkstudent Social Media &amp; Digital Marketing (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022141288-S</link>
-      <guid isPermaLink="false">12288-5022141288-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Molkerei Alois Müller GmbH &amp; Co. KG · Fischach · Marketing &amp; Communication</description>
-    </item>
-    <item>
       <title>Werkstudent/in Sparkassenprüfung/Wirtschaftsprüfung mit Schwerpunkt KI- und Datenanalyse (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022152301-S</link>
       <guid isPermaLink="false">12288-5022152301-S</guid>
@@ -1087,14 +1959,6 @@
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Finanz Informatik GmbH &amp; Co. KG · Hannover · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>WERKSTUDENTEN / PRAKTIKANTEN (m/w/d) FÜR DIE BAULEITUNG SCHLÜSSELFERTIGBAU IN HAMBURG</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022362586-S</link>
-      <guid isPermaLink="false">12288-5022362586-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Bremer Nord GmbH · Hamburg · Engineering &amp; Production</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d) Valuation</title>
@@ -1289,14 +2153,6 @@
       <description>BMW AG · München · Engineering &amp; Production</description>
     </item>
     <item>
-      <title>Werkstudent HR IT, Künstliche Intelligenz und Digitalisierung (w/m/x)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1664515-1-S</link>
-      <guid isPermaLink="false">12462-1664515-1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>BMW AG · München · IT &amp; Software</description>
-    </item>
-    <item>
       <title>Werkstudent Cost Engineering Rohstoffe und Nachhaltigkeit (w/m/x)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1665027-1-S</link>
       <guid isPermaLink="false">12462-1665027-1-S</guid>
@@ -1417,28 +2273,12 @@
       <description>Westnetz GmbH Zentrale · Gummersbach · €17.38/h · Other</description>
     </item>
     <item>
-      <title>Werkstudent:in IT – Systemadministration und Projekte (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1662-1-S</link>
-      <guid isPermaLink="false">12728-1662-1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>E.ON Energy Solutions GmbH · Essen · IT &amp; Software</description>
-    </item>
-    <item>
       <title>Werkstudent Hochschulkooperationen (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-784-2-S</link>
       <guid isPermaLink="false">12728-784-2-S</guid>
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>E.DIS AG · Fürstenwalde/Spree · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Social Media &amp; Talent Acquisition (m/w/d), Düsseldorf</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398351-S</link>
-      <guid isPermaLink="false">12811-2398351-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>Baker Tilly · Düsseldorf · HR &amp; Recruiting</description>
     </item>
     <item>
       <title>Werkstudent (all genders) Enterprise Risk Management, H World International</title>
@@ -1529,14 +2369,6 @@
       <description>ATLANTIC Hotel Sail City · Bremerhaven · €16.10/h · Finance &amp; Controlling</description>
     </item>
     <item>
-      <title>Werkstudent Bauingenieurwesen (m/w/d), SEH Reconstruction GmbH Büro Fürth</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398940-S</link>
-      <guid isPermaLink="false">12811-2398940-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>SEH Reconstruction GmbH · Fürth · Engineering &amp; Production</description>
-    </item>
-    <item>
       <title>Werkstudent (m/w/d) Marketing und Vertrieb, WNT WOB</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398948-S</link>
       <guid isPermaLink="false">12811-2398948-S</guid>
@@ -1575,838 +2407,6 @@
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>Finance &amp; Controlling</category>
       <description>H World International Germany · Frankfurt am Main · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Logopädie &amp; Sprachtherapie | Rehabilitation | Bad Kösen Praktikanten Logopädie</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-77bce71e-31c5-4623--S</link>
-      <guid isPermaLink="false">12951-77bce71e-31c5-4623--S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>MEDIAN Unternehmensgruppe B.V. &amp; Co. KG · Naumburg (Saale) · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Personalmanagement</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-e2a08245-a2b9-43e6--S</link>
-      <guid isPermaLink="false">12951-e2a08245-a2b9-43e6--S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>VALUNY GmbH · Hannover · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent E-Commerce &amp; Online-Marketing (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-f837c61c-46ff-4ba0--S</link>
-      <guid isPermaLink="false">12951-f837c61c-46ff-4ba0--S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>TAKKT AG · Stuttgart · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Personalmanagement</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12952-2026_1828953-S</link>
-      <guid isPermaLink="false">12952-2026_1828953-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>VALUNY GmbH · Hannover · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent*in LV-Bordnetzbatterien</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1649910-2-S</link>
-      <guid isPermaLink="false">13151-1649910-2-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Mercedes-Benz Group AG · Sindelfingen · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Entwicklung Verbrennungsmotoren</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1664265-1-S</link>
-      <guid isPermaLink="false">13151-1664265-1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Mercedes-Benz Group AG · Sindelfingen · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Produktmanagement und Kommunikation Original-Zubehör &amp; Collection</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1664273-1-S</link>
-      <guid isPermaLink="false">13151-1664273-1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Mercedes-Benz Group AG · Berlin · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Finance Operations O2C Germany</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1664614-1-S</link>
-      <guid isPermaLink="false">13151-1664614-1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Mercedes-Benz Group AG · Berlin · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Marketing &amp; Eventlogistik (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-47a5cd63_JB5324163-S</link>
-      <guid isPermaLink="false">13635-47a5cd63_JB5324163-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>zollsoft GmbH · Schleswig · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent Marketing (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-5957c40c_JB5323545-S</link>
-      <guid isPermaLink="false">13635-5957c40c_JB5323545-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Luithle + Luithle GmbH · Gemmrigheim · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Steuern und Prüfung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-7ab6159b_JB5322818-S</link>
-      <guid isPermaLink="false">13635-7ab6159b_JB5322818-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>RWT · Stuttgart · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent/Praktikant oder Schülerjob (m/w/d) - Betonfertigteilwerk</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-86582026_JB5322993-S</link>
-      <guid isPermaLink="false">13635-86582026_JB5322993-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Schulte Bauunternehmen · Haselünne · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Systems Engineering - IT-Support (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-be70ae1e_JB5308223-S</link>
-      <guid isPermaLink="false">13635-be70ae1e_JB5308223-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Manos Holding AG · Frankfurt am Main · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent S/4 HANA Product Costing &amp; Digital Documentation (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-e2695fbc_JB5322391-S</link>
-      <guid isPermaLink="false">13635-e2695fbc_JB5322391-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>BSH Hausgeräte Gruppe · Berlin · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) KI &amp; Softwareentwicklung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-js_rv_59_JB5324444-S</link>
-      <guid isPermaLink="false">13635-js_rv_59_JB5324444-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>fpt robotics · Amtzell · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Social Media Marketing für MaxiNutr ...</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13884-352761-S</link>
-      <guid isPermaLink="false">13884-352761-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>HNC Healthy Nutrition Company GmbH · Bergisch Gladbach · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent*in IT-Support (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14089-01522443-S</link>
-      <guid isPermaLink="false">14089-01522443-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Theater, Oper und Orchester GmbH Halle · Halle · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent Datenanalyst im Controlling (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14244-BB-440207-7878-2877-S</link>
-      <guid isPermaLink="false">14244-BB-440207-7878-2877-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>ARAG SE · Düsseldorf · €15.00/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Business Analyst im Controlling (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14244-BB-440208-7878-2486-S</link>
-      <guid isPermaLink="false">14244-BB-440208-7878-2486-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>ARAG SE · Düsseldorf · €15.00/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Konstruktion</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14373-k36443.4344-S</link>
-      <guid isPermaLink="false">14373-k36443.4344-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>EMBEKA Technologies GmbH · Langenlonsheim · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) eCommerce Operations</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14774-BB-566517-12683-225-S</link>
-      <guid isPermaLink="false">14774-BB-566517-12683-225-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Deichmann SE · Essen · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent Einkauf (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636414-7878-8038-S</link>
-      <guid isPermaLink="false">15939-BB-636414-7878-8038-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Rheinmetall AG · Stockach · Operations &amp; Logistics · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent Projektleiter (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636415-7878-8514-S</link>
-      <guid isPermaLink="false">15939-BB-636415-7878-8514-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Rheinmetall AG · Bremen · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Engineering (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636419-7878-3414-S</link>
-      <guid isPermaLink="false">15939-BB-636419-7878-3414-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Rheinmetall AG · Kassel · €18.14/h · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent Drive-by-Wire Vorentwicklung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636429-7878-2802-S</link>
-      <guid isPermaLink="false">15939-BB-636429-7878-2802-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Rheinmetall AG · Kassel · €18.14/h · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent Internationales Produktmanagement (w/m/div.)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303359O-0512956-S</link>
-      <guid isPermaLink="false">15986-REF303359O-0512956-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Robert Bosch GmbH · Wetzlar · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Submarines (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-979619-008-S</link>
-      <guid isPermaLink="false">16604-979619-008-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>TKMS GmbH · Kiel · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent (d/m/w) im Bereich H135 &amp; H145 Products</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990243330-S</link>
-      <guid isPermaLink="false">16947-990243330-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Airbus Defence and Space GmbH · Donauwörth · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Working Student for Quality Communications (d/f/m)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990243830-S</link>
-      <guid isPermaLink="false">16947-990243830-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Airbus Defence and Space GmbH · München · Marketing &amp; Communication · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent (d/m/w) im Bereich Bodenstationen für Satellitenkommunikation</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990419766-S</link>
-      <guid isPermaLink="false">16947-990419766-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Airbus Defence and Space GmbH · Immenstaad am Bodensee · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17838-GH25051284101-S</link>
-      <guid isPermaLink="false">17838-GH25051284101-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>AUTO1 Group AG · Göttingen · €13.90/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent*in / Praktikant*in (all genders) Social Media &amp; Content-Produktion mit KI</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-10Q6Q00000h00-S</link>
-      <guid isPermaLink="false">18024-10Q6Q00000h00-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>LexCom Informationssysteme GmbH · München · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent:in (all genders) Einkauf MTSI</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18593-1664483-1-S</link>
-      <guid isPermaLink="false">18593-1664483-1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>KLE Klinik Logistik &amp; Engineering GmbH · Hamburg · €18.00/h · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent:in - Service (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18765-0069411648-S</link>
-      <guid isPermaLink="false">18765-0069411648-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>JUFA Hotels Deutschland GmbH · Königswinter · €14.60/h · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent IT-Plattformen &amp; Automatisierung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19950-fb9215e025dc-S</link>
-      <guid isPermaLink="false">19950-fb9215e025dc-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Recrutis Consulting GmbH · Michelbach an der Bilz · €17.50/h · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Kundenservice Ferienwohnungen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-3cb5d9c84df3ebe50de-S</link>
-      <guid isPermaLink="false">20208-3cb5d9c84df3ebe50de-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>CHECK24 Services Personal GmbH · Düsseldorf · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Aushilfe / Werkstudent (m/w/d) Kundenservice Kredite (Inbound)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-6647a0c3a8f7473d8d9-S</link>
-      <guid isPermaLink="false">20208-6647a0c3a8f7473d8d9-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>CHECK24 Services Personal GmbH · München · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Aushilfe / Werkstudent (m/w/d) Kundenservice Kredite (Inbound)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-b1b1f85934235b69d0e-S</link>
-      <guid isPermaLink="false">20208-b1b1f85934235b69d0e-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>CHECK24 Services Personal GmbH · Dortmund · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Risikomanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-10922165v1-S</link>
-      <guid isPermaLink="false">20601-10922165v1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>ERGO Group AG · Düsseldorf · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Datenschutz (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-10922172v1-S</link>
-      <guid isPermaLink="false">20601-10922172v1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Legal</category>
-      <description>ERGO Group AG · Düsseldorf · Legal</description>
-    </item>
-    <item>
-      <title>Werkstudent Investor &amp; Rating Relations (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-10994221v1-S</link>
-      <guid isPermaLink="false">20601-10994221v1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>ERGO Group AG · Düsseldorf · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Reservierung Leben Klassik (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-11110281v1-S</link>
-      <guid isPermaLink="false">20601-11110281v1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>ERGO Group AG · Hamburg · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent HR Services (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-11125997v1-S</link>
-      <guid isPermaLink="false">20601-11125997v1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>ERGO Group AG · Düsseldorf · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent:in (w/m/d) Science Group mit Fokus auf KI Governance</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/21008-2399192-S</link>
-      <guid isPermaLink="false">21008-2399192-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>PD - Berater der öffentlichen Hand GmbH · Hamburg · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) im Logistikbereich</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/21307-P4eJnuWr-S</link>
-      <guid isPermaLink="false">21307-P4eJnuWr-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>INOTEC Sicherheitstechnik GmbH · Ense · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Fleet Reliability and Maintenance Working Student</title>
-      <link>https://www.arbeitnow.com/jobs/companies/qwelloeu/fleet-reliability-and-maintenance-working-student-munich-bavaria-374854</link>
-      <guid isPermaLink="false">an:fleet-reliability-and-maintenance-working-student-munich-bavaria-374854</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Qwello.eu · München · €20.00/h · Other</description>
-    </item>
-    <item>
-      <title>IT Working Student</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kertos/it-working-student-munich-311968</link>
-      <guid isPermaLink="false">an:it-working-student-munich-311968</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Kertos · München · €18.00/h · IT &amp; Software · no German needed</description>
-    </item>
-    <item>
-      <title>People &amp; Culture Working Student (m/w/x)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/jameda/people-culture-working-student-berlin-320231</link>
-      <guid isPermaLink="false">an:people-culture-working-student-berlin-320231</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>Jameda · Berlin · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Praktikant oder Werkstudent Online-Marketing (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kf-design-gmbh/praktikant-oder-werkstudent-online-marketing-krefeld-86761</link>
-      <guid isPermaLink="false">an:praktikant-oder-werkstudent-online-marketing-krefeld-86761</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>KF Design GmbH · Krefeld · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Praktikant / Werkstudent (m/w/d) Projektmanagement Industrial Automation and Robotic Application</title>
-      <link>https://www.arbeitnow.com/jobs/companies/agilerobotsse/praktikant-werkstudent-projektmanagement-industrial-automation-and-robotic-application-munich-bavaria-245136</link>
-      <guid isPermaLink="false">an:praktikant-werkstudent-projektmanagement-industrial-automation-and-robotic-application-munich-bavaria-245136</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Agilerobotsse · München · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-365535</link>
-      <guid isPermaLink="false">an:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-365535</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Kevin Kehr · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-232352</link>
-      <guid isPermaLink="false">an:werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-232352</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Kevin Kehr · Hamburg · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent für Social Media &amp; Content Creation (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/pottkorn/werkstudent-fur-social-media-content-creation-oberhausen-381599</link>
-      <guid isPermaLink="false">an:werkstudent-fur-social-media-content-creation-oberhausen-381599</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Pottkorn · Oberhausen · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Grafikdesign</title>
-      <link>https://www.arbeitnow.com/jobs/companies/trolleymaker-gmbh/werkstudent-grafikdesign-karlsruhe-400620</link>
-      <guid isPermaLink="false">an:werkstudent-grafikdesign-karlsruhe-400620</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>trolleymaker gmbh · Karlsruhe · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent IT-System-Management / IT &amp; Business (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/octogate-it-security-systems-gmbh/werkstudent-it-system-management-it-business-33100-490474</link>
-      <guid isPermaLink="false">an:werkstudent-it-system-management-it-business-33100-490474</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>OctoGate IT Security Systems GmbH · 33100 · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-329005</link>
-      <guid isPermaLink="false">an:werkstudent-kundenberatung-fahrzeugankauf-329005</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>Auto1Group · €13.90/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-422627</link>
-      <guid isPermaLink="false">an:werkstudent-kundenberatung-fahrzeugankauf-422627</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>Auto1Group · €13.90/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kult-olymp-hades/werkstudent-potsdam-246618</link>
-      <guid isPermaLink="false">an:werkstudent-potsdam-246618</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>KULT | OLYMP &amp; HADES · Potsdam · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Recruiting Burgermeister</title>
-      <link>https://www.arbeitnow.com/jobs/companies/burgermeister/werkstudent-recruiting-burgermeister-berlin-325644</link>
-      <guid isPermaLink="false">an:werkstudent-recruiting-burgermeister-berlin-325644</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>Burgermeister · Berlin · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent:in (m/w/d) für (Social-Media-) Marketing</title>
-      <link>https://www.arbeitnow.com/jobs/companies/michelsen-gebaude-und-liegenschaftsmanagement-gmbh/werkstudentin-fur-social-media-marketing-kiel-492959</link>
-      <guid isPermaLink="false">an:werkstudentin-fur-social-media-marketing-kiel-492959</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Michelsen Gebäude- und Liegenschaftsmanagement GmbH · Kiel · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Working Student (m/w/d) – AI Developer</title>
-      <link>https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420</link>
-      <guid isPermaLink="false">an:working-student-ai-developer-berlin-277420</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Cyber Insight GmbH · Leipzig · IT &amp; Software · no German needed</description>
-    </item>
-    <item>
-      <title>Working Student  – EMC/EMI Engineering (m/f/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-emc-emi-engineering-gilching-237778</link>
-      <guid isPermaLink="false">an:working-student-emc-emi-engineering-gilching-237778</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Quantum-Systems GmbH · Gilching · Engineering &amp; Production · no German needed</description>
-    </item>
-    <item>
-      <title>IT &amp; KI – Mitarbeiter (m/w/d) in Teilzeit, als Werkstudent oder auf Minijob-Basis</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209038414-S</link>
-      <guid isPermaLink="false">10000-1209038414-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Asmus-Reimer &amp; Partner PartG mbB · Flensburg · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent Datenanalyse &amp; Reporting-Entwicklung (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209042013-S</link>
-      <guid isPermaLink="false">10000-1209042013-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>HUK-COBURG VVaG · Coburg · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Marketing im Bereich Produktfotos und Social Media (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004158206-S</link>
-      <guid isPermaLink="false">10001-1004158206-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Sinas GmbH &amp; Co. KG · Bremen · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) für angewandte KI im Brodos Business Development</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004159188-S</link>
-      <guid isPermaLink="false">10001-1004159188-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>Brodos AG · Baiersdorf · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent für Lager &amp; Kommissionierung (m/w/d) Logistikzentrum Nordhausen – Nachmittag/Abend</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004159262-S</link>
-      <guid isPermaLink="false">10001-1004159262-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>HS-C. Hempelmann KG Fachgroßhandel für Haustechnik · Nordhausen · €14.33/h · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent Marketing/Vertrieb (m/w/d) bei ETM</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004159558-S</link>
-      <guid isPermaLink="false">10001-1004159558-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>MP Verlagsgesellschaft mbH · Stuttgart · €16.00/h · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent Content &amp; Social Media Marketing (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004160181-S</link>
-      <guid isPermaLink="false">10001-1004160181-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>TINEMA GmbH · Steinbach (Taunus) · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent-/in (m/w/d) Deponiebau, Geotechnik</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004160597-S</link>
-      <guid isPermaLink="false">10001-1004160597-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Eiffage Infra-Ost GmbH · Wilsdruff · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent Social Media / Paid Media (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004160700-S</link>
-      <guid isPermaLink="false">10001-1004160700-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>Kresse &amp; Discher GmbH · Offenburg · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) KI, Tools &amp; Automatisierung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004160944-S</link>
-      <guid isPermaLink="false">10001-1004160944-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Dentara Management GmbH · München · €17.00/h · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Vertrieb &amp; Business Development</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004161116-S</link>
-      <guid isPermaLink="false">10001-1004161116-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>Dental-Kosmetik GmbH &amp; Co. KG. · Dresden · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent/ Auszubildenter/ Schüler als Alltagsbegleiter für Senioren (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004161637-S</link>
-      <guid isPermaLink="false">10001-1004161637-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>PAZ Pflegerische Ambulanzzentren GmbH · Ludwigsburg · €15.75/h · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent/in (m/w/d) Microsoft 365 Schulungen und Anwenderbetreuung Geschäftsstelle Mayen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004161793-S</link>
-      <guid isPermaLink="false">10001-1004161793-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Katholische KiTa gGmbH Koblenz Geschäftsstelle · Mayen · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent Organisationsentwicklung (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1414461-3-S</link>
-      <guid isPermaLink="false">11070-1414461-3-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>MAN Truck &amp; Bus · München · €18.00/h · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Non Financial Risks Management (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1590095-2-S</link>
-      <guid isPermaLink="false">11070-1590095-2-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>HypoVereinsbank - UniCredit Bank GmbH · München · €18.06/h · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) im Produktsupport für digitale Produkte</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1664404-1-S</link>
-      <guid isPermaLink="false">11070-1664404-1-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>KHS GmbH · Dortmund · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent für den Bereich Projektplanung PKP-S (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1664406-1-S</link>
-      <guid isPermaLink="false">11070-1664406-1-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>MAN Truck &amp; Bus · Salzgitter · €18.00/h · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent/-in im Bauwesen (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-139662-STA-S</link>
-      <guid isPermaLink="false">11858-SDE-139662-STA-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Landratsamt Fürstenfeldbruck · Fürstenfeldbruck · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent Category Management Home &amp; Living (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-37529_60041-1-S</link>
-      <guid isPermaLink="false">11937-37529_60041-1-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Tchibo GmbH Abteilung HRO/HRO-P · Hamburg · Other</description>
-    </item>
-    <item>
-      <title>GlobalFoundries Management Services GmbH &amp; Co. KG: Werkstudent*in im Bereich Tape-Out Engineering</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3031311797289201-S</link>
-      <guid isPermaLink="false">11956-3031311797289201-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>GlobalFoundries Management Services GmbH &amp; Co. KG · Dresden · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>GlobalFoundries Management Services GmbH &amp; Co. KG: Werkstudent*in im Bereich TCAD – Machine Learning</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3107711797289200-S</link>
-      <guid isPermaLink="false">11956-3107711797289200-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>GlobalFoundries Management Services GmbH &amp; Co. KG · Dresden · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Studentische Aushilfe / Werkstudent als persönliche Assistenz für Menschen mit Behinderungen (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-55506-YF-S</link>
-      <guid isPermaLink="false">12117-YF-55506-YF-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Vereinigung Integrations-Förderung e. V. · München · €15.69/h · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Technisches Projektmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-528574_JB5323009-S</link>
-      <guid isPermaLink="false">12265-528574_JB5323009-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>FERCHAU GmbH Niederlassung Hannover · Hannover · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Recruiting / Talent Management / Staffing (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021503482-S</link>
-      <guid isPermaLink="false">12288-5021503482-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>grey engineering GmbH · Holzwickede · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent IT Governance (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021509962-S</link>
-      <guid isPermaLink="false">12288-5021509962-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Müller Service GmbH · Fischach · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Compliance &amp; AML</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021601047-S</link>
-      <guid isPermaLink="false">12288-5021601047-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Legal</category>
-      <description>HANSAINVEST · Hamburg · Legal</description>
-    </item>
-    <item>
-      <title>Werkstudent Mechanische Konstruktion (d/m/w)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021625787-S</link>
-      <guid isPermaLink="false">12288-5021625787-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Schaeffler Technologies AG &amp; Co. KG · Bad Vilbel · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent HSEQ Datenvisualisierung Power BI (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021708378-S</link>
-      <guid isPermaLink="false">12288-5021708378-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Schleswig-Holstein Netz GmbH · Quickborn · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Softwareentwicklung – Personalwirtschaft (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f985j0459325-S</link>
-      <guid isPermaLink="false">12336-a26f985j0459325-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>Datev eG · Nürnberg · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Digital Sales (m/w/d/-) - congstar GmbH</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12444-563465375179225-DT-S</link>
-      <guid isPermaLink="false">12444-563465375179225-DT-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>Deutsche Telekom AG · Köln · €16.00/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Autovermietung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-0FKJ4M-J3E-S</link>
-      <guid isPermaLink="false">12518-0FKJ4M-J3E-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIXT SE · Offenbach · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Autovermietung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-7XNT0Z-6PY-S</link>
-      <guid isPermaLink="false">12518-7XNT0Z-6PY-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIXT SE · Meiningen · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Autovermietung (m/w/d) Flughafen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-AMZZ6S-A4N-S</link>
-      <guid isPermaLink="false">12518-AMZZ6S-A4N-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIXT SE · Taunusstein · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Autovermietung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-OUPYVD-8UI-S</link>
-      <guid isPermaLink="false">12518-OUPYVD-8UI-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIXT SE · Mainz · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Autovermietung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-TAANTE-1CW-S</link>
-      <guid isPermaLink="false">12518-TAANTE-1CW-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIXT SE · Fürth · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent:in im Frühstücksservice (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-W6DFOD-IN6-S</link>
-      <guid isPermaLink="false">12518-W6DFOD-IN6-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>KAMEHA Grand Bonn Betriebsgesellschaft mbH · Bonn · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Büro</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-X6PNYU-GYF-S</link>
-      <guid isPermaLink="false">12518-X6PNYU-GYF-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Aramark Deutschland · Koblenz am Rhein · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Autovermietung (m/w/d) in Erlangen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-YHMCTT-ZLR-S</link>
-      <guid isPermaLink="false">12518-YHMCTT-ZLR-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIXT SE · Landshut · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Kommunikation Kaufleute (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1476226-28033-1-S</link>
-      <guid isPermaLink="false">12608-1476226-28033-1-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Marketing &amp; Communication</category>
-      <description>REWE Markt GmbH · Köln · Marketing &amp; Communication</description>
-    </item>
-    <item>
-      <title>Werkstudent Operations Solutions REWE E-Food (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1476241-28042-1-S</link>
-      <guid isPermaLink="false">12608-1476241-28042-1-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>REWE Markt GmbH · Köln · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Maschinenbau (m/w/d) CAD-Datenmigration und Zeichnungsstandardisierung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12688-REG-48717-RJA-S</link>
-      <guid isPermaLink="false">12688-REG-48717-RJA-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Alimak Group Deutschland GmbH · Eppingen · €20.00/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Finance und Controlling Beteiligungsmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1578-1-S</link>
-      <guid isPermaLink="false">12728-1578-1-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Westenergie AG · Essen · €17.38/h · Finance &amp; Controlling</description>
     </item>
   </channel>
 </rss>
