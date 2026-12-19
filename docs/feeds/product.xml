@@ -6,8 +6,48 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:43:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:15:53 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working Student Customer Support Projects (all genders)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5032188839-S</link>
+      <guid isPermaLink="false">12288-5032188839-S</guid>
+      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>METRO/MAKRO · Düsseldorf · Product &amp; Project Mgmt · no German needed</description>
+    </item>
+    <item>
+      <title>Werkstudent Projektmanagement (gn)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007665829-S</link>
+      <guid isPermaLink="false">12513-0007665829-S</guid>
+      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Elettronica GmbH · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Projektgeschäft Energietechnik</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6ad98001-S</link>
+      <guid isPermaLink="false">13465-00021a6ad98001-S</guid>
+      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>WISAG Elektrotechnik Nord GmbH &amp; Co. KG · Kiel · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent Projekteinkauf (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879597-S</link>
+      <guid isPermaLink="false">15537-JOB-879597-S</guid>
+      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>SMA Solar Technology AG · Kassel · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent für das Thema Demokratie (w/m/div.)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303672V-cac7d92-S</link>
+      <guid isPermaLink="false">15986-REF303672V-cac7d92-S</guid>
+      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Robert Bosch GmbH · Stuttgart · Product &amp; Project Mgmt</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) – Life Science Center Düsseldorf</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209078313-S</link>
@@ -113,14 +153,6 @@
       <description>FERCHAU GmbH Niederlassung Hannover · Hannover · Product &amp; Project Mgmt</description>
     </item>
     <item>
-      <title>Werkstudent Projekt- und Accountmanagement (m/w/d) im Facility Management</title>
-      <link>https://www.arbeitnow.com/jobs/companies/es-group/werkstudent-projekt-und-accountmanagement-im-facility-management-stuttgart-151313</link>
-      <guid isPermaLink="false">an:werkstudent-projekt-und-accountmanagement-im-facility-management-stuttgart-151313</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Es Group · Stuttgart · €16.50/h · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
       <title>Werkstudenten im Produktmanagement (m/w/x)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12688-REG-48674-RJA-S</link>
       <guid isPermaLink="false">12688-REG-48674-RJA-S</guid>
@@ -199,14 +231,6 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>TKMS GmbH · Hamburg · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Product Management (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/doonails/werkstudent-product-management-koln-318923</link>
-      <guid isPermaLink="false">an:werkstudent-product-management-koln-318923</guid>
-      <pubDate>Sat, 12 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Doonails · Köln · Product &amp; Project Mgmt</description>
     </item>
   </channel>
 </rss>
