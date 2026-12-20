@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/finance.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:15:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:19:34 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Steuern (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-MEEHEJ-HMN-S</link>
+      <guid isPermaLink="false">12518-MEEHEJ-HMN-S</guid>
+      <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>SIXT SE · München · Finance &amp; Controlling</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) in der Steuerberatung</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004183232-S</link>
@@ -225,14 +233,6 @@
       <description>Kevin Kehr · Finance &amp; Controlling</description>
     </item>
     <item>
-      <title>Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-232352</link>
-      <guid isPermaLink="false">an:werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-232352</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Kevin Kehr · Hamburg · Finance &amp; Controlling</description>
-    </item>
-    <item>
       <title>Werkstudent Finance und Controlling Beteiligungsmanagement (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1578-1-S</link>
       <guid isPermaLink="false">12728-1578-1-S</guid>
@@ -263,14 +263,6 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <category>Finance &amp; Controlling</category>
       <description>Stadtwerke Bad Homburg v.d. Höhe · Bad Homburg vor der Höhe · €17.00/h · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Working Student Finance</title>
-      <link>https://www.arbeitnow.com/jobs/companies/intersnack-group-gmbh-co-kg/working-student-finance-dusseldorf-141293</link>
-      <guid isPermaLink="false">an:working-student-finance-dusseldorf-141293</guid>
-      <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Intersnack Group GmbH &amp; Co. KG · Düsseldorf · Finance &amp; Controlling</description>
     </item>
   </channel>
 </rss>

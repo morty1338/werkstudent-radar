@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/retail.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:15:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:19:34 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (m/w/d) im Verkauf</title>
@@ -295,22 +295,6 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <category>Retail &amp; Hospitality</category>
       <description>NKD Deutschland GmbH · Weißenfels · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>WERKSTUDENT* IM VERKAUF, Filiale #11817 C</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2397117-S</link>
-      <guid isPermaLink="false">12811-2397117-S</guid>
-      <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>NEW YORKER · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) - Oldenburg-Blohfelder Straße</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-2pevt1civ5a-S</link>
-      <guid isPermaLink="false">14927-2pevt1civ5a-S</guid>
-      <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>dennree GmbH · Oldenburg (Oldb) · Retail &amp; Hospitality</description>
     </item>
   </channel>
 </rss>

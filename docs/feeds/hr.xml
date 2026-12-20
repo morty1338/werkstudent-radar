@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/hr.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:15:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:19:34 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Personalabteilung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004184981-S</link>
+      <guid isPermaLink="false">10001-1004184981-S</guid>
+      <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>Helios Klinikum Uelzen GmbH · Uelzen · HR &amp; Recruiting</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Recruiting</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11868-13957425-S</link>
@@ -383,14 +391,6 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <category>HR &amp; Recruiting</category>
       <description>Thermo Fisher Scient. Ger. B.V. &amp; Co. KG · Karlsruhe · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Human Resources</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-2g0svng5b18-S</link>
-      <guid isPermaLink="false">14927-2g0svng5b18-S</guid>
-      <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>Eberspächer Gruppe GmbH &amp; Co. KG · Landau an der Isar · HR &amp; Recruiting</description>
     </item>
   </channel>
 </rss>

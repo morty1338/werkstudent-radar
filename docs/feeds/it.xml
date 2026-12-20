@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/it.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:15:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:19:34 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent IT-System-Management / IT &amp; Business (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/octogate-it-security-systems-gmbh/werkstudent-it-system-management-it-business-33100-415602</link>
+      <guid isPermaLink="false">an:werkstudent-it-system-management-it-business-33100-415602</guid>
+      <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>OctoGate IT Security Systems GmbH · 33100 · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Working student SAP CoC  (m/f/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/sgb-smit-group/working-student-sap-coc-regensburg-458348</link>
+      <guid isPermaLink="false">an:working-student-sap-coc-regensburg-458348</guid>
+      <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>SGB-SMIT Group · Regensburg · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Working Student Software</title>
+      <link>https://www.arbeitnow.com/jobs/companies/manugy-gmbh/working-student-software-cologne-384824</link>
+      <guid isPermaLink="false">an:working-student-software-cologne-384824</guid>
+      <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Manugy GmbH · Köln · IT &amp; Software · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent Wirtschaftsinformatik / Informatik (w/d/m)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5032167819-S</link>
@@ -183,14 +207,6 @@
       <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>flatexDEGIRO SE · Frankfurt am Main · €17.00/h · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent/in (m/w/d) mit Schwerpunkt Digitalisierung &amp; Prozessmanagement</title>
-      <link>https://www.arbeitnow.com/jobs/companies/drbaum-kollegen/werkstudent-in-mit-schwerpunkt-digitalisierung-prozessmanagement-kassel-136777</link>
-      <guid isPermaLink="false">an:werkstudent-in-mit-schwerpunkt-digitalisierung-prozessmanagement-kassel-136777</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Dr.Baum &amp; Kollegen · Kassel · IT &amp; Software</description>
     </item>
     <item>
       <title>Werkstudent/in IT (m/w/d)</title>
@@ -449,14 +465,6 @@
       <description>Agilerobotsse · München · IT &amp; Software</description>
     </item>
     <item>
-      <title>Werkstudent IT-System-Management / IT &amp; Business (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/octogate-it-security-systems-gmbh/werkstudent-it-system-management-it-business-33100-490474</link>
-      <guid isPermaLink="false">an:werkstudent-it-system-management-it-business-33100-490474</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>OctoGate IT Security Systems GmbH · 33100 · IT &amp; Software</description>
-    </item>
-    <item>
       <title>Working Student (m/w/d) – AI Developer</title>
       <link>https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420</link>
       <guid isPermaLink="false">an:working-student-ai-developer-berlin-277420</guid>
@@ -703,14 +711,6 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>Agilerobotsse · München · IT &amp; Software · no German needed</description>
-    </item>
-    <item>
-      <title>Working Student - System Engineering BESS (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/secondfoundationgermany/working-student-system-engineering-bess-berlin-332819</link>
-      <guid isPermaLink="false">an:working-student-system-engineering-bess-berlin-332819</guid>
-      <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>Secondfoundationgermany · Berlin · IT &amp; Software</description>
     </item>
   </channel>
 </rss>

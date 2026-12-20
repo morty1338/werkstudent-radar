@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/ops.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:15:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:19:34 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent:in im Bereich Konzerneinkauf (m/w/d) am Standort Stuttgart</title>
@@ -215,22 +215,6 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>E.ON SE · Essen · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m|w|d) im operativen Einkauf / Supply Chain Management</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f816j0459196-S</link>
-      <guid isPermaLink="false">12336-a26f816j0459196-S</guid>
-      <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Voith SE &amp; Co. KG · Crailsheim · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Healthcare Logistics (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/audibenehearcom/werkstudent-healthcare-logistics-berlin-berlin-433768</link>
-      <guid isPermaLink="false">an:werkstudent-healthcare-logistics-berlin-berlin-433768</guid>
-      <pubDate>Sun, 13 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Audibenehearcom · Berlin · Operations &amp; Logistics</description>
     </item>
   </channel>
 </rss>

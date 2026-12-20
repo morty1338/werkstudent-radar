@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/engineering.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:15:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:19:34 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Bauingenieurwesen (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261118-09788887-S</link>
+      <guid isPermaLink="false">19192-261118-09788887-S</guid>
+      <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>SEH Engineering GmbH · Fürth · Engineering &amp; Production</description>
+    </item>
     <item>
       <title>Werkstudent (M/W/D) Fahrer für Fahrzeug-Überführung</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004183034-S</link>
@@ -513,14 +521,6 @@
       <description>Siemens AG · Chemnitz · Engineering &amp; Production</description>
     </item>
     <item>
-      <title>Werkstudent TV-Produktion &amp; Live Broadcast (m/w/d), Ismaning</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398465-S</link>
-      <guid isPermaLink="false">12811-2398465-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>HSE · Ismaning · Engineering &amp; Production</description>
-    </item>
-    <item>
       <title>Werkstudent (m/w/d) - Engineering, Neumarkt</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398805-S</link>
       <guid isPermaLink="false">12811-2398805-S</guid>
@@ -682,14 +682,6 @@
     </item>
     <item>
       <title>Werkstudent Bauingenieurwesen (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261118-72158219-S</link>
-      <guid isPermaLink="false">19192-261118-72158219-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>SEH Engineering GmbH · Fürth · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent Bauingenieurwesen (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261202-29285097-S</link>
       <guid isPermaLink="false">19192-261202-29285097-S</guid>
       <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
@@ -807,6 +799,14 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>ED. ZÜBLIN AG · Stuttgart · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent:in (m/w/d) in der Bauleitung - Wesel</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-5336-S</link>
+      <guid isPermaLink="false">20506-5336-S</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>STRABAG AG · Köln · Engineering &amp; Production</description>
     </item>
   </channel>
 </rss>
