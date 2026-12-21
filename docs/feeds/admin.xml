@@ -6,8 +6,40 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:19:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:08:19 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) TGA Planer, DE - Wiesbaden (Büro/Branch Office) - DE</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2400065-S</link>
+      <guid isPermaLink="false">12811-2400065-S</guid>
+      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Dorsch Engineers GmbH · Wiesbaden · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent Empfang (w/m/d), Frankfurt</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2400156-S</link>
+      <guid isPermaLink="false">12811-2400156-S</guid>
+      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Gleiss Lutz Support · Frankfurt am Main · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Kundenempfang in Köln, Köln</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2401203-S</link>
+      <guid isPermaLink="false">12811-2401203-S</guid>
+      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Gerhard D. Wempe GmbH &amp; Co. KG · Köln · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent Office &amp; Team Management - Köln (F/M/*)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/amber/werkstudent-office-team-management-koln-f-m-70330</link>
+      <guid isPermaLink="false">an:werkstudent-office-team-management-koln-f-m-70330</guid>
+      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Amber · Köln · €16.00/h · Office &amp; Admin</description>
+    </item>
     <item>
       <title>Werkstudent Credit Officer im Corporate Credit (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1334546-5-S</link>
@@ -65,14 +97,6 @@
       <description>Die Autobahn GmbH des Bundes Zentrale Berlin, Weidt Park Corner · Berlin · €19.38/h · Office &amp; Admin</description>
     </item>
     <item>
-      <title>Working Student CEO Office (m/f/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/codesphere/working-student-ceo-office-karlsruhe-444435</link>
-      <guid isPermaLink="false">an:working-student-ceo-office-karlsruhe-444435</guid>
-      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Codesphere · Karlsruhe · Office &amp; Admin · no German needed</description>
-    </item>
-    <item>
       <title>Werkstudent Empfang &amp; Standortorganisation (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022380309-S</link>
       <guid isPermaLink="false">12288-5022380309-S</guid>
@@ -87,22 +111,6 @@
       <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Vereinigung Integrations-Förderung e. V. · München · €15.69/h · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent/in Grundsatzmanagement (m|w|d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-10811-2-S</link>
-      <guid isPermaLink="false">12728-10811-2-S</guid>
-      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>envia Mitteldeutsche Energie AG · Kabelsketal · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudierende für die Abteilung Zentrale Dienst- und Serviceleistungen (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20874-joblocal_ee75d209-3-S</link>
-      <guid isPermaLink="false">20874-joblocal_ee75d209-3-S</guid>
-      <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Stadt Mannheim · Mannheim · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>
