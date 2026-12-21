@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/health.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:08:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:10:12 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (w/m/d) Augenklinik</title>
@@ -79,14 +79,6 @@
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>Health &amp; Care</category>
       <description>MEDIAN Unternehmensgruppe B.V. &amp; Co. KG · Naumburg (Saale) · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent oder studentische Aushilfe im Bereich Prozessmanagement (m/w/d),Crailsheim,Crailsheim</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398235-S</link>
-      <guid isPermaLink="false">12811-2398235-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>HBC-radiomatic GmbH · Crailsheim · Health &amp; Care</description>
     </item>
   </channel>
 </rss>

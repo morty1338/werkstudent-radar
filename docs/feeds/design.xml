@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:08:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:10:12 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Projektentwicklung Photovoltaik</title>
+      <link>https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-212873</link>
+      <guid isPermaLink="false">an:werkstudent-projektentwicklung-photovoltaik-berlijn-212873</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Novar Nederland BV · Berlijn · Design &amp; UX</description>
+    </item>
     <item>
       <title>Werkstudent Content Creation, Video und Social Media (m/w/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/werkstudent-content-creation-video-und-social-media-regensburg-461770</link>
@@ -57,28 +65,12 @@
       <description>Zalando SE · Ansbach · Design &amp; UX · no German needed</description>
     </item>
     <item>
-      <title>Werkstudent (m/w/d) Projektentwicklung Photovoltaik</title>
-      <link>https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-139688</link>
-      <guid isPermaLink="false">an:werkstudent-projektentwicklung-photovoltaik-berlijn-139688</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Novar Nederland BV · Berlijn · Design &amp; UX</description>
-    </item>
-    <item>
       <title>Werkstudent (m/w/d) Grafikdesign</title>
       <link>https://www.arbeitnow.com/jobs/companies/trolleymaker-gmbh/werkstudent-grafikdesign-karlsruhe-400620</link>
       <guid isPermaLink="false">an:werkstudent-grafikdesign-karlsruhe-400620</guid>
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>trolleymaker gmbh · Karlsruhe · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent Marketing im Bereich Produktfotos und Social Media (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004158206-S</link>
-      <guid isPermaLink="false">10001-1004158206-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Sinas GmbH &amp; Co. KG · Bremen · Design &amp; UX</description>
     </item>
   </channel>
 </rss>

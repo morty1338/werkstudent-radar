@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/education.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:08:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:10:12 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent* Ambulant Betreutes Wohnen</title>
@@ -57,14 +57,6 @@
       <description>SIGNAL IDUNA · Hamburg · Education &amp; Social</description>
     </item>
     <item>
-      <title>Werkstudent (w/m/d) Lern- und Kompetenzmanagement im Werksumfeld</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1665744-1-S</link>
-      <guid isPermaLink="false">12465-1665744-1-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Siemens AG · Erlangen · Education &amp; Social</description>
-    </item>
-    <item>
       <title>Werkstudent soziale Arbeit (m/w/d) | Freizeit.plus | Bielefeld / Eckardtsheim / Gütersloh</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13916-109859X358977-S</link>
       <guid isPermaLink="false">13916-109859X358977-S</guid>
@@ -87,14 +79,6 @@
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>Education &amp; Social</category>
       <description>SOS-Kinderdorf e.V. · München · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent/in (m/w/d) Microsoft 365 Schulungen und Anwenderbetreuung Geschäftsstelle Mayen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004161793-S</link>
-      <guid isPermaLink="false">10001-1004161793-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Katholische KiTa gGmbH Koblenz Geschäftsstelle · Mayen · Education &amp; Social</description>
     </item>
   </channel>
 </rss>

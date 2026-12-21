@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/retail.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:08:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:10:12 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Verkäuferin (m/w/d) - Werkstudent</title>
+      <link>https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/verkauferin-werkstudent-stralsund-410658</link>
+      <guid isPermaLink="false">an:verkauferin-werkstudent-stralsund-410658</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>Gusti Leder GmbH · Stralsund · Retail &amp; Hospitality</description>
+    </item>
     <item>
       <title>Werkstudent Verkauf (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1477590-81749-1-S</link>
@@ -95,6 +103,14 @@
       <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
       <category>Retail &amp; Hospitality</category>
       <description>Maritim Hotel am Schlossgarten Fulda · Fulda · Retail &amp; Hospitality · no German needed</description>
+    </item>
+    <item>
+      <title>Werkstudent Autovermietung Van &amp; Truck (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-U2KVHO-NP2-S</link>
+      <guid isPermaLink="false">12518-U2KVHO-NP2-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Retail &amp; Hospitality</category>
+      <description>SIXT SE · München · Retail &amp; Hospitality</description>
     </item>
     <item>
       <title>Werkstudent (m/w/d)</title>
@@ -263,22 +279,6 @@
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>Retail &amp; Hospitality</category>
       <description>ERGO Group AG · Hamburg · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent für Lager &amp; Kommissionierung (m/w/d) Logistikzentrum Nordhausen – Nachmittag/Abend</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004159262-S</link>
-      <guid isPermaLink="false">10001-1004159262-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>HS-C. Hempelmann KG Fachgroßhandel für Haustechnik · Nordhausen · €14.33/h · Retail &amp; Hospitality</description>
-    </item>
-    <item>
-      <title>Werkstudent / Studentische Aushilfe Kasse (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14011-44631986-1214-S</link>
-      <guid isPermaLink="false">14011-44631986-1214-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Retail &amp; Hospitality</category>
-      <description>Bauhaus AG · Karlsruhe · Retail &amp; Hospitality</description>
     </item>
   </channel>
 </rss>

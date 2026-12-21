@@ -6,15 +6,15 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/legal.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:08:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:10:12 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
-      <title>Werkstudent Compliance (all genders)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5032160378-S</link>
-      <guid isPermaLink="false">12288-5032160378-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
+      <title>Werkstudent Datenschutz &amp; Compliance (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/franklin-institute/werkstudent-datenschutz-compliance-munchen-91133</link>
+      <guid isPermaLink="false">an:werkstudent-datenschutz-compliance-munchen-91133</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <category>Legal</category>
-      <description>METRO/MAKRO · Düsseldorf · Legal</description>
+      <description>Franklin Institute · München · Legal</description>
     </item>
     <item>
       <title>Werkstudent Arbeitsrecht Grundsatz (w/m/d)</title>
@@ -31,14 +31,6 @@
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>Legal</category>
       <description>ERGO Group AG · Düsseldorf · Legal</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Compliance &amp; AML</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021601047-S</link>
-      <guid isPermaLink="false">12288-5021601047-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Legal</category>
-      <description>HANSAINVEST · Hamburg · Legal</description>
     </item>
   </channel>
 </rss>

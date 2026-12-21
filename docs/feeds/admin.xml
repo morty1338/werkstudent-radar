@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:08:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:10:12 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (m/w/d) TGA Planer, DE - Wiesbaden (Büro/Branch Office) - DE</title>
@@ -103,14 +103,6 @@
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>CGI · Erfurt · €16.00/h · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Studentische Aushilfe / Werkstudent als persönliche Assistenz für Menschen mit Behinderungen (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-55506-YF-S</link>
-      <guid isPermaLink="false">12117-YF-55506-YF-S</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Vereinigung Integrations-Förderung e. V. · München · €15.69/h · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>
