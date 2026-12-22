@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:10:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:54:25 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Technische Aushilfe / Werkstudent (m/w/d) für Datenpflege und Instandhaltung</title>
@@ -31,6 +31,14 @@
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>SCHEUERLE Fahrzeugfabrik GmbH · Pfedelbach · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent*in Stammdaten- und Energiedatenmanagement</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17811-00071304d83001-S</link>
+      <guid isPermaLink="false">17811-00071304d83001-S</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>SachsenNetze GmbH · Dresden · €16.00/h · Data &amp; Analytics</description>
     </item>
     <item>
       <title>Werkstudent/-in BWL, VWL, Data Science im Datenmanagement (w/m/d) im Referat Konjunkturindizes, S...</title>
@@ -145,6 +153,14 @@
       <description>1KOMMA5˚ · Berlin · Data &amp; Analytics</description>
     </item>
     <item>
+      <title>Teilzeitkraft / Werkstudent\*in im Bereich open data (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209072687-S</link>
+      <guid isPermaLink="false">10000-1209072687-S</guid>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Stadt Münster Verwaltung · Münster · Data &amp; Analytics</description>
+    </item>
+    <item>
       <title>GISA GmbH: Werkstudent:in Business Intelligence, Analytics und AI (m/w/d)*</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2985001797462001-S</link>
       <guid isPermaLink="false">11956-2985001797462001-S</guid>
@@ -159,6 +175,14 @@
       <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Obungi GmbH · Bremen · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Sustainability Reporting &amp; ESG Data</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14470-44636286-1216-S</link>
+      <guid isPermaLink="false">14470-44636286-1216-S</guid>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Körber AG · Hamburg · Data &amp; Analytics</description>
     </item>
     <item>
       <title>Bachelorarbeit Data Science / Datenmanagement mit Werkstudententätigkeit (m/w/d)</title>

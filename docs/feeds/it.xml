@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/it.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:10:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:54:25 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (m/w/d) Elektronik / Software</title>
@@ -15,6 +15,14 @@
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>KESSEL SE + Co. KG · Lenting · €14.00/h · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Working Student Technology - Coating and bonding (no internship)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004192884-S</link>
+      <guid isPermaLink="false">10001-1004192884-S</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>ASML Berlin SE · Berlin · IT &amp; Software</description>
     </item>
     <item>
       <title>Werkstudent 3D-Factory-Scanning und Digitalisierung der Produktion (w/m/x)</title>
@@ -65,6 +73,14 @@
       <description>Mercedes-Benz Group AG · Sindelfingen · IT &amp; Software</description>
     </item>
     <item>
+      <title>Werkstudent (w/m/d) KI</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-316272-S</link>
+      <guid isPermaLink="false">13644-316272-S</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>freenet · Köln · IT &amp; Software</description>
+    </item>
+    <item>
       <title>Werkstudent Prozessoptimierung mit KI (m/w/x)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13660-991390656-S</link>
       <guid isPermaLink="false">13660-991390656-S</guid>
@@ -81,12 +97,36 @@
       <description>ProMinent GmbH · Heidelberg · €17.50/h · IT &amp; Software</description>
     </item>
     <item>
+      <title>Werkstudent KI &amp; Prozessautomatisierung (m/w/d), Benecke ...</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13884-352974-S</link>
+      <guid isPermaLink="false">13884-352974-S</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Bäcker Göing GmbH · Hannover · €17.70/h · IT &amp; Software</description>
+    </item>
+    <item>
       <title>Werkstudent im Bereich Agentic AI, AI Security und Developer Automation (w/m/div.)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303805T-21ed60c-S</link>
       <guid isPermaLink="false">15986-REF303805T-21ed60c-S</guid>
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>Robert Bosch GmbH · Lollar · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent im Bereich Research &amp; Technology Airframe Moveables (m/f/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-991568000-S</link>
+      <guid isPermaLink="false">16947-991568000-S</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Airbus Operations GmbH Werk Bremen · Bremen · €19.10/h · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Praktikant/Werkstudent Digitalisierung von Vertriebsprozessen mit Office 365 (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19006-k61127.1495-S</link>
+      <guid isPermaLink="false">19006-k61127.1495-S</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>PRETTL Electronics GmbH · Radeberg · IT &amp; Software</description>
     </item>
     <item>
       <title>Werkstudent Arbeitssicherheit (m/w/d)</title>
@@ -295,6 +335,14 @@
       <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>Rohde &amp; Schwarz Messgerätebau GmbH · Memmingen · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent Cyber Security Produktion (w/m/x)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1665574-1-S</link>
+      <guid isPermaLink="false">12462-1665574-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>BMW AG · München · IT &amp; Software</description>
     </item>
     <item>
       <title>Werkstudent Software Testing  (m/w/d), INIT Karlsruhe - Käppelestraße</title>
