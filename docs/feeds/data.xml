@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:54:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:43:58 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Marktanalyse &amp; Business Support</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12790-j122S3161-8009-S</link>
+      <guid isPermaLink="false">12790-j122S3161-8009-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Bühler AG · Alzenau in Unterfranken · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Technische Aushilfe / Werkstudent (m/w/d) für Datenpflege und Instandhaltung</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-56153-YF-S</link>
@@ -81,7 +89,7 @@
       <description>New Horizons Hamburg GmbH · Hamburg · Data &amp; Analytics</description>
     </item>
     <item>
-      <title>Werkstudent Data (m/w/d)</title>
+      <title>Werkstudent Data Analytics und Digitale Innovation (m/w/d...</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879596-S</link>
       <guid isPermaLink="false">15537-JOB-879596-S</guid>
       <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
@@ -135,6 +143,14 @@
       <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>ROWA GROUP Holding GmbH · Seevetal · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) Data Engineering</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1643618-3-S</link>
+      <guid isPermaLink="false">12465-1643618-3-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Siemens AG · Erlangen · Data &amp; Analytics</description>
     </item>
     <item>
       <title>Werkstudent Data Science (m/w/d),Berlin,Dortmund,Düsseldorf</title>
@@ -191,86 +207,6 @@
       <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Josef WITT GmbH · Weiden in der Oberpfalz · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) - Einkauf, Supply Chain und Datenmanagement</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004164110-S</link>
-      <guid isPermaLink="false">10001-1004164110-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Henkell &amp; Co. Sektkellerei KG · Wiesbaden · €17.00/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) im Bereich Produktinformationsmanagement</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-55937-YF-S</link>
-      <guid isPermaLink="false">12117-YF-55937-YF-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Somfy GmbH · Rottenburg am Neckar · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Digitalisierung &amp; Datenanalyse - Produktion</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021904799-S</link>
-      <guid isPermaLink="false">12288-5021904799-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Liebherr Rostock GmbH · Rostock · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent/in Sparkassenprüfung/Wirtschaftsprüfung mit Schwerpunkt KI- und Datenanalyse (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022152301-S</link>
-      <guid isPermaLink="false">12288-5022152301-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Sparkassen Personalberatung GmbH · München · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudierende (m/w/d) für Datenanalysen im Projektumfeld</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022222738-S</link>
-      <guid isPermaLink="false">12288-5022222738-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Finanz Informatik GmbH &amp; Co. KG · Hannover · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudierende (m/w/d) für Datenanalysen im Projektumfeld</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022353444-S</link>
-      <guid isPermaLink="false">12288-5022353444-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Finanz Informatik GmbH &amp; Co. KG · Hannover · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Valuation</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022367886-S</link>
-      <guid isPermaLink="false">12288-5022367886-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>HANSAINVEST · Hamburg · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Data Science und Data Analytics in der Fahrzeugentwicklung (w/m/x)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1665034-1-S</link>
-      <guid isPermaLink="false">12462-1665034-1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>BMW AG · München · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Datenanalyst im Controlling (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14244-BB-440207-7878-2877-S</link>
-      <guid isPermaLink="false">14244-BB-440207-7878-2877-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>ARAG SE · Düsseldorf · €15.00/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Business Analyst im Controlling (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14244-BB-440208-7878-2486-S</link>
-      <guid isPermaLink="false">14244-BB-440208-7878-2486-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>ARAG SE · Düsseldorf · €15.00/h · Data &amp; Analytics</description>
     </item>
   </channel>
 </rss>

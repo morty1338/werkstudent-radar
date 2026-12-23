@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/consulting.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:54:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:43:58 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (d/m/w) im Bereich Strategy Transversal &amp; DDMS Germany</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-991764570-S</link>
+      <guid isPermaLink="false">16947-991764570-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Consulting &amp; Strategy</category>
+      <description>Airbus Defence and Space GmbH · Manching · Consulting &amp; Strategy</description>
+    </item>
     <item>
       <title>Werkstudent Strategie und Projektmanagement mit Schwerpunkt China (w/m/x)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1666072-1-S</link>
@@ -39,14 +47,6 @@
       <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
       <category>Consulting &amp; Strategy</category>
       <description>Merck KGaA · Darmstadt · Consulting &amp; Strategy · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent im Bereich strategischer Einkauf (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022835426-S</link>
-      <guid isPermaLink="false">12288-5022835426-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>avitea GmbH · Lippstadt · Consulting &amp; Strategy</description>
     </item>
   </channel>
 </rss>

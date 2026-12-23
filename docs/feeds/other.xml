@@ -6,8 +6,88 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/other.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:54:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:43:58 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) CRM, ERP und Prozesse</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004200103-S</link>
+      <guid isPermaLink="false">10001-1004200103-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Sotemo GmbH · Lübbecke · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) administrative Unterstützung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1667209-1-S</link>
+      <guid isPermaLink="false">12465-1667209-1-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Siemens AG · Nürnberg · €15.00/h · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent/in Public Affairs Grid (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-10824-1-S</link>
+      <guid isPermaLink="false">12728-10824-1-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>envia Mitteldeutsche Energie AG · Kabelsketal · Other</description>
+    </item>
+    <item>
+      <title>Working Student - Development (m|w|d), Wettenberg , DEU</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2402873-S</link>
+      <guid isPermaLink="false">12811-2402873-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>PVA Löt- und Werkstofftechnik GmbH · Wettenberg · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) im Bereich der Geschäftsleitung gesucht!</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1667149-1-S</link>
+      <guid isPermaLink="false">13151-1667149-1-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Mercedes-Benz Group AG · Neuhausen auf den Fildern · €16.50/h · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent Growth &amp; Development Fitness (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/zirkla-gmbh/werkstudent-growth-development-fitness-berlin-192091</link>
+      <guid isPermaLink="false">an:werkstudent-growth-development-fitness-berlin-192091</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Zirkla GmbH · Berlin · €15.00/h · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent/in im Bereich regulatorisches Transaktionsmeldewesen (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/flatexdegiro-se/werkstudent-in-im-bereich-regulatorisches-transaktionsmeldewesen-frankfurt-am-main-293531</link>
+      <guid isPermaLink="false">an:werkstudent-in-im-bereich-regulatorisches-transaktionsmeldewesen-frankfurt-am-main-293531</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>flatexDEGIRO SE · Frankfurt am Main · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent München (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/my-jewellery/werkstudent-munchen-385876</link>
+      <guid isPermaLink="false">an:werkstudent-munchen-385876</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>My Jewellery · München · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent:in Guest Service (m/f/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/limehome/werkstudentin-guest-service-munich-118353</link>
+      <guid isPermaLink="false">an:werkstudentin-guest-service-munich-118353</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>limehome · München · Other</description>
+    </item>
+    <item>
+      <title>Working Student, Prototyping (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/starforge/working-student-prototyping-munich-392455</link>
+      <guid isPermaLink="false">an:working-student-prototyping-munich-392455</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Starforge · München · Other · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent ganzheitliche Bearbeitung Lebensversicherung (w/m/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209124332-S</link>
@@ -225,14 +305,6 @@
       <description>PAZ Pflegerische Ambulanzzentren GmbH · Stuttgart · €15.00/h · Other</description>
     </item>
     <item>
-      <title>Werkstudent Corporate Public Policy in Berlin (all genders)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5032153914-S</link>
-      <guid isPermaLink="false">12288-5032153914-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>METRO/MAKRO · Berlin · Other</description>
-    </item>
-    <item>
       <title>Werkstudent (m/w/d) Netzplanung</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12688-REG-48960-RJA-S</link>
       <guid isPermaLink="false">12688-REG-48960-RJA-S</guid>
@@ -345,14 +417,6 @@
       <description>BALOLO · Siegburg · Other</description>
     </item>
     <item>
-      <title>Working Student, SpaceOps</title>
-      <link>https://www.arbeitnow.com/jobs/companies/planetlabs/working-student-spaceops-berlin-432432</link>
-      <guid isPermaLink="false">an:working-student-spaceops-berlin-432432</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>planetlabs · Berlin · Other · no German needed</description>
-    </item>
-    <item>
       <title>Werkstudent:in als Texter / Ghostwriter (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004169832-S</link>
       <guid isPermaLink="false">10001-1004169832-S</guid>
@@ -439,174 +503,6 @@
       <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>Think Cell · Other · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Kalkulation Krankenversicherung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004162299-S</link>
-      <guid isPermaLink="false">10001-1004162299-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIGNAL IDUNA Krankenversicherung a. G. · Dortmund · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) People Experience - Intranet und Diversity</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004163255-S</link>
-      <guid isPermaLink="false">10001-1004163255-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>United Internet AG · Karlsruhe · €17.00/h · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Wohnmobilvermietung (m/w/d) - Gebrauchtwagencenter Chemnitz</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004167175-S</link>
-      <guid isPermaLink="false">10001-1004167175-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Die Schneider Gruppe GmbH · Chemnitz · Other</description>
-    </item>
-    <item>
-      <title>GISA GmbH: Werkstudent:in Enterprise Information Management (m/w/d)*</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2940811797375601-S</link>
-      <guid isPermaLink="false">11956-2940811797375601-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>GISA GmbH · Halle · Other</description>
-    </item>
-    <item>
-      <title>PRAKTIKANT ODER WERKSTUDENT (m/w/d) IN DER PLANUNG (AB JANUAR 2027)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021799946-S</link>
-      <guid isPermaLink="false">12288-5021799946-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Bremer Ost GmbH · Potsdam · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Kundenfeedback &amp; Prozessverbesserung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021840982-S</link>
-      <guid isPermaLink="false">12288-5021840982-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SV SparkassenVersicherung · Stuttgart · Other</description>
-    </item>
-    <item>
-      <title>Werkstudentin Mobilität (a*)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021943945-S</link>
-      <guid isPermaLink="false">12288-5021943945-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Hamburger Energienetze GmbH · Hamburg · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent:in für den Bereich Vertragsmanagement Industrie (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021988208-S</link>
-      <guid isPermaLink="false">12288-5021988208-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SV SparkassenVersicherung · Stuttgart · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Kalkulation Krankenversicherung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022451239-S</link>
-      <guid isPermaLink="false">12288-5022451239-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIGNAL IDUNA · Hamburg · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Contract Management (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022701689-S</link>
-      <guid isPermaLink="false">12288-5022701689-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Liebherr Electronics and Drives GmbH · Lindau (Bodensee) · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent/in Nachhaltigkeit (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12514-202612bun0wns01-S</link>
-      <guid isPermaLink="false">12514-202612bun0wns01-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Bundesliga · Frankfurt am Main · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Autovermietung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-0R8EYF-VVO-S</link>
-      <guid isPermaLink="false">12518-0R8EYF-VVO-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIXT SE · Göttingen · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Netzplanung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1387-1-S</link>
-      <guid isPermaLink="false">12728-1387-1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Westnetz GmbH Zentrale · Gummersbach · €17.38/h · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Hochschulkooperationen (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-784-2-S</link>
-      <guid isPermaLink="false">12728-784-2-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>E.DIS AG · Fürstenwalde/Spree · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Infrastructure Transactions</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12846-1621573-2-S</link>
-      <guid isPermaLink="false">12846-1621573-2-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Commerz Real AG Commerz Real Düsseldorf · Wiesbaden · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent/Praktikant oder Schülerjob (m/w/d) - Betonfertigteilwerk</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-86582026_JB5322993-S</link>
-      <guid isPermaLink="false">13635-86582026_JB5322993-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Schulte Bauunternehmen · Haselünne · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Submarines (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-979619-008-S</link>
-      <guid isPermaLink="false">16604-979619-008-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>TKMS GmbH · Kiel · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Risikomanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-10922165v1-S</link>
-      <guid isPermaLink="false">20601-10922165v1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>ERGO Group AG · Düsseldorf · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Investor &amp; Rating Relations (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-10994221v1-S</link>
-      <guid isPermaLink="false">20601-10994221v1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>ERGO Group AG · Düsseldorf · Other</description>
-    </item>
-    <item>
-      <title>Fleet Reliability and Maintenance Working Student</title>
-      <link>https://www.arbeitnow.com/jobs/companies/qwelloeu/fleet-reliability-and-maintenance-working-student-munich-bavaria-374854</link>
-      <guid isPermaLink="false">an:fleet-reliability-and-maintenance-working-student-munich-bavaria-374854</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Qwello.eu · München · €20.00/h · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/kult-olymp-hades/werkstudent-potsdam-246618</link>
-      <guid isPermaLink="false">an:werkstudent-potsdam-246618</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>KULT | OLYMP &amp; HADES · Potsdam · Other</description>
     </item>
   </channel>
 </rss>

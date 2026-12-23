@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/education.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:54:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:43:58 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Pädagogische:r Mitarbeiter:in auf Werkstudentenbasis  (w/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004197058-S</link>
+      <guid isPermaLink="false">10001-1004197058-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Drudel 11 e.V. · Jena · Education &amp; Social</description>
+    </item>
+    <item>
+      <title>Pädagoge/ Pädagogin auf Werkstudentenbasis (w/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16481-1979188-S</link>
+      <guid isPermaLink="false">16481-1979188-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Drudel 11 e.V. · Jena · Education &amp; Social</description>
+    </item>
     <item>
       <title>Werkstudent* Ambulant Betreutes Wohnen</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004189231-S</link>
@@ -57,28 +73,20 @@
       <description>SIGNAL IDUNA · Hamburg · Education &amp; Social</description>
     </item>
     <item>
+      <title>Werkstudent (w/m/d) Lern- und Kompetenzmanagement im Werksumfeld</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1665744-1-S</link>
+      <guid isPermaLink="false">12465-1665744-1-S</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Siemens AG · Erlangen · Education &amp; Social</description>
+    </item>
+    <item>
       <title>Werkstudent soziale Arbeit (m/w/d) | Freizeit.plus | Bielefeld / Eckardtsheim / Gütersloh</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13916-109859X358977-S</link>
       <guid isPermaLink="false">13916-109859X358977-S</guid>
       <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
       <category>Education &amp; Social</category>
       <description>Stiftung Bethel · Bielefeld · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) für Siemens Professional Education / Ausbildungsabteilung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1664638-1-S</link>
-      <guid isPermaLink="false">12465-1664638-1-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Siemens AG · Düsseldorf · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Werkstudentin (m/w/d) Soziale Arbeit für das SOS-Kindertageszentrum Neua..., Wiesentfelser Straße 68</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398504-S</link>
-      <guid isPermaLink="false">12811-2398504-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>SOS-Kinderdorf e.V. · München · Education &amp; Social</description>
     </item>
   </channel>
 </rss>

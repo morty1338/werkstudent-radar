@@ -6,10 +6,26 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:54:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:43:58 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
-      <title>Werkstudenten im Office Management (m/w/d), COMCAVE.COLLEGE® OBERHAUSEN</title>
+      <title>Werkstudent (m/w/d) - Prozessoptimierung &amp; Materialorganisation, Arnstadt</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2402800-S</link>
+      <guid isPermaLink="false">12811-2402800-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>N3eos · Arnstadt · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Studentische Aushilfe/Werkstudent Sekretariat München (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16751-150266-S</link>
+      <guid isPermaLink="false">16751-150266-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Luther Rechtsanwaltsgesellschaft mbH · München · Office &amp; Admin</description>
+    </item>
+    <item>
+      <title>Werkstudent im Office Management (m/w/d) - Oberhausen, COMCAVE.COLLEGE® OBERHAUSEN</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2402412-S</link>
       <guid isPermaLink="false">12811-2402412-S</guid>
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
@@ -89,14 +105,6 @@
       <description>Schneider Gruppe · Chemnitz · Office &amp; Admin</description>
     </item>
     <item>
-      <title>Studentische Aushilfe/Werkstudent Sekretariat München (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16751-150080-S</link>
-      <guid isPermaLink="false">16751-150080-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Luther Rechtsanwaltsgesellschaft mbH · München · Office &amp; Admin</description>
-    </item>
-    <item>
       <title>Werkstudent:in Administration Ökostrom (m/w/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/klimainvest-green-concepts/werkstudentin-administration-okostrom-hamburg-345624</link>
       <guid isPermaLink="false">an:werkstudentin-administration-okostrom-hamburg-345624</guid>
@@ -111,14 +119,6 @@
       <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Die Autobahn GmbH des Bundes Zentrale Berlin, Weidt Park Corner · Berlin · €19.38/h · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Empfang &amp; Standortorganisation (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022380309-S</link>
-      <guid isPermaLink="false">12288-5022380309-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>CGI · Erfurt · €16.00/h · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>

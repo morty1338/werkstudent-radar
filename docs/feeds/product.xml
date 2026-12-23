@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:54:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:43:58 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Product Management (x|w|m)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004199805-S</link>
+      <guid isPermaLink="false">10001-1004199805-S</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Sartorius Corporate Administration GmbH · Göttingen · Product &amp; Project Mgmt</description>
+    </item>
     <item>
       <title>Werkstudent im Bereich Produktmanagement (m/w/d) - 14335</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004191377-S</link>
@@ -23,14 +31,6 @@
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>Deutsche Bahn AG · München · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) im Projekteinkauf</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1666826-1-S</link>
-      <guid isPermaLink="false">12465-1666826-1-S</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Siemens AG · Frankfurt am Main · Product &amp; Project Mgmt</description>
     </item>
     <item>
       <title>Studium - Praktikant / Werkstudent (m/w/d) Projektmanagement Office, Otto Dunkel GmbH</title>
@@ -159,46 +159,6 @@
       <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>futrue · Gräfelfing · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Projektmanagement (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004168089-S</link>
-      <guid isPermaLink="false">10001-1004168089-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Alarm Dispatcher Systems GmbH · Dresden · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Projekteinkauf &amp; Commodity Management Support (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-56021-YF-S</link>
-      <guid isPermaLink="false">12117-YF-56021-YF-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>MAT Commercial Vehicle Products GmbH · Marienheide · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Project Management Office (m/w/d), Dortmund</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2398470-S</link>
-      <guid isPermaLink="false">12811-2398470-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Materna Information &amp; Communications SE · Dortmund · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Projektleiter (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636415-7878-8514-S</link>
-      <guid isPermaLink="false">15939-BB-636415-7878-8514-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Rheinmetall AG · Bremen · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Internationales Produktmanagement (w/m/div.)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303359O-0512956-S</link>
-      <guid isPermaLink="false">15986-REF303359O-0512956-S</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Robert Bosch GmbH · Wetzlar · Product &amp; Project Mgmt</description>
     </item>
   </channel>
 </rss>
