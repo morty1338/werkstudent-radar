@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:43:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:48:48 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (w/m/d) PMO und Projektleitungsunterstützung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1667205-1-S</link>
+      <guid isPermaLink="false">12465-1667205-1-S</guid>
+      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Siemens AG · Berlin · €17.27/h · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) im Bereich Projektmanagement</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-2e31ebf3-eeb3-4e4d--S</link>
+      <guid isPermaLink="false">12951-2e31ebf3-eeb3-4e4d--S</guid>
+      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Bureau Veritas Germany Holding GmbH · Halle · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Werkstudent/in (d/w/m) | DEG Impulse | Projektförderung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20290-2402916-S</link>
+      <guid isPermaLink="false">20290-2402916-S</guid>
+      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>DEG-Deutsche Investitions- und Entwicklungsgesellschaft mbH · Köln · Product &amp; Project Mgmt</description>
+    </item>
     <item>
       <title>Werkstudent Product Management (x|w|m)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004199805-S</link>
@@ -151,14 +175,6 @@
       <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>ED. ZÜBLIN AG · Rostock · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Product Management - OMFORTA / FUTRUE</title>
-      <link>https://www.arbeitnow.com/jobs/companies/futrue/werkstudent-product-management-omforta-futrue-grafelfing-235464</link>
-      <guid isPermaLink="false">an:werkstudent-product-management-omforta-futrue-grafelfing-235464</guid>
-      <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>futrue · Gräfelfing · Product &amp; Project Mgmt</description>
     </item>
   </channel>
 </rss>
