@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:48:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent UX/UI Design (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/abrio-gmbh/werkstudent-ux-ui-design-frankfurt-327213</link>
+      <guid isPermaLink="false">an:werkstudent-ux-ui-design-frankfurt-327213</guid>
+      <pubDate>Fri, 25 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>ABRIO GmbH · Frankfurt am Main · Design &amp; UX</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Design/Media &amp; Events</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209141210-S</link>
@@ -119,30 +127,6 @@
       <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>ad fontes Solartechnik · Kiel · €16.00/h · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent Video Development (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004174656-S</link>
-      <guid isPermaLink="false">10001-1004174656-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Kardex Produktion Deutschland GmbH Werk Bellheim · Bellheim · €17.00/h · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent im Bereich Experience (d/w/m)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15356-44638997-1217-S</link>
-      <guid isPermaLink="false">15356-44638997-1217-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Ottobock SE &amp; Co. KGaA · Berlin · €15.50/h · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Working Student Marketing - Video &amp; Motion Design (all genders)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18251-35564-S</link>
-      <guid isPermaLink="false">18251-35564-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Zalando SE · Ansbach · Design &amp; UX · no German needed</description>
     </item>
   </channel>
 </rss>

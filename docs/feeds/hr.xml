@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/hr.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:48:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) im Bereich Recruitment</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-267961_JB5330015-S</link>
+      <guid isPermaLink="false">12265-267961_JB5330015-S</guid>
+      <pubDate>Fri, 25 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>FERCHAU GmbH Niederlassung Bremen City · Bremen · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent Recruiting (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-268511_JB5329968-S</link>
+      <guid isPermaLink="false">12265-268511_JB5329968-S</guid>
+      <pubDate>Fri, 25 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>FERCHAU GmbH Niederlassung München Mobility · München · HR &amp; Recruiting</description>
+    </item>
+    <item>
+      <title>Werkstudent Personalabteilung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-TBROHT-6AI-S</link>
+      <guid isPermaLink="false">12518-TBROHT-6AI-S</guid>
+      <pubDate>Fri, 25 Dec 2026 06:30:00 +0100</pubDate>
+      <category>HR &amp; Recruiting</category>
+      <description>Hotel Bayerischer Hof · München · HR &amp; Recruiting · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent Recruiting und Ausbildung (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004201723-S</link>
@@ -367,54 +391,6 @@
       <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
       <category>HR &amp; Recruiting</category>
       <description>Bundesgesellschaft für Endlag erung mbH (BGE) · Peine · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Human Resources</title>
-      <link>https://www.arbeitnow.com/jobs/companies/betterdoc-gmbh/werkstudent-human-resources-cologne-261371</link>
-      <guid isPermaLink="false">an:werkstudent-human-resources-cologne-261371</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>BetterDoc GmbH · Köln · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent:in - Human Resources (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000744092-S</link>
-      <guid isPermaLink="false">10001-1000744092-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>wige Solutions GmbH &amp; Co. KG Meckenheim · Meckenheim · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent im Bereich Personal (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004179035-S</link>
-      <guid isPermaLink="false">10001-1004179035-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>MLF Mercator Leasing GmbH &amp; Co. Finanz-KG · Schweinfurt · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent:in im Personalmanagement HR Business Partner:in</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1665353-1-S</link>
-      <guid isPermaLink="false">12456-1665353-1-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>Deutsche Bahn AG · Leipzig · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent:in HR Management</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1665356-1-S</link>
-      <guid isPermaLink="false">12456-1665356-1-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>Deutsche Bahn AG · Frankfurt am Main · HR &amp; Recruiting</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Personalwesen | Kassel</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6ad14001-S</link>
-      <guid isPermaLink="false">13465-00021a6ad14001-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>HR &amp; Recruiting</category>
-      <description>WISAG Job &amp; Karriere GmbH &amp; Co. KG · Kassel · HR &amp; Recruiting</description>
     </item>
   </channel>
 </rss>

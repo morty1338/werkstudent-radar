@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/finance.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:48:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (w/m/d) Engineering für Steuerung von Triebzügen</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1667621-1-S</link>
+      <guid isPermaLink="false">12465-1667621-1-S</guid>
+      <pubDate>Fri, 25 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>Siemens AG · Erlangen · €15.00/h · Finance &amp; Controlling</description>
+    </item>
     <item>
       <title>Werkstudent Debitorenbuchhaltung (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004201763-S</link>
@@ -287,54 +295,6 @@
       <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
       <category>Finance &amp; Controlling</category>
       <description>Immo-Marketer · Bochum · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent Kreditoren- und Debitorenbuchhaltung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f897j0459434-S</link>
-      <guid isPermaLink="false">12336-a26f897j0459434-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>HAMBURG WASSER · Hamburg · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent Entwicklung elektronischer Steuergeräte für Hochvoltspeicher (w/m/x)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1665567-1-S</link>
-      <guid isPermaLink="false">12462-1665567-1-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>BMW AG · München · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent Accounting (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-KL4R67-OT1-S</link>
-      <guid isPermaLink="false">12518-KL4R67-OT1-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>SIXT SE · Rostock · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Working Student Accounting (m/f/d) (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-919f09d4_JB5324935-S</link>
-      <guid isPermaLink="false">13635-919f09d4_JB5324935-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Synapticon GmbH · Schönaich · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent Buchhaltung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-94af0612_JB5312103-S</link>
-      <guid isPermaLink="false">13635-94af0612_JB5312103-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>zollsoft GmbH · Jena · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Working Student Sustainability (m/f/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17402-44638555-1217-S</link>
-      <guid isPermaLink="false">17402-44638555-1217-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>ENERCON GmbH · Bremen · Finance &amp; Controlling</description>
     </item>
   </channel>
 </rss>

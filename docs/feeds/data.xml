@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:48:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent für Digitalisierung und Datenanalyse in der Logistik (w/m/d)</title>
@@ -199,38 +199,6 @@
       <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Q Energy · Berlin · Data &amp; Analytics · no German needed</description>
-    </item>
-    <item>
-      <title>Technische Aushilfe / Werkstudent (m/w/d) für Datenpflege und Instandhaltung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004176205-S</link>
-      <guid isPermaLink="false">10001-1004176205-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>ROWA GROUP Holding GmbH · Seevetal · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Data Engineering</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1643618-3-S</link>
-      <guid isPermaLink="false">12465-1643618-3-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Siemens AG · Erlangen · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Data Science (m/w/d),Berlin,Dortmund,Düsseldorf</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399696-S</link>
-      <guid isPermaLink="false">12811-2399696-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Materna Information &amp; Communications SE · Dortmund · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent:in / Praktikant:in: Analytics Engineering &amp; BI – Supply Chain (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/1komma50/werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-465849</link>
-      <guid isPermaLink="false">an:werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-465849</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>1KOMMA5˚ · Berlin · Data &amp; Analytics</description>
     </item>
   </channel>
 </rss>

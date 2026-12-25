@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/ops.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:48:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Kundenakquise Immobilienbereich | Köln Rheinauhafen</title>
+      <link>https://www.arbeitnow.com/jobs/companies/planethome-group-gmbh/werkstudent-kundenakquise-immobilienbereich-koln-rheinauhafen-55617</link>
+      <guid isPermaLink="false">an:werkstudent-kundenakquise-immobilienbereich-koln-rheinauhafen-55617</guid>
+      <pubDate>Fri, 25 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>PlanetHome Group GmbH · Köln · €17.00/h · Operations &amp; Logistics</description>
+    </item>
     <item>
       <title>Werkstudent*in Leergutmanagement</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1667571-1-S</link>
@@ -191,38 +199,6 @@
       <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>Octopus Energy Group · Berlin · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent Office Management, Fuhrpark &amp; Facility (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11119-5031518440-S</link>
-      <guid isPermaLink="false">11119-5031518440-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Allgeier IT GmbH · Wiesbaden · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent für den Einkauf bei Bosch Smart Home (w/m/div.)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303625J-10c410e-S</link>
-      <guid isPermaLink="false">15986-REF303625J-10c410e-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Robert Bosch GmbH · Stuttgart · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>WERKSTUDENT*IN (M/W/D) LOGISTIK, VERANSTALTUNGEN UND SERVICE</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20874-joblocal_4051404b-f-S</link>
-      <guid isPermaLink="false">20874-joblocal_4051404b-f-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Stadt Mannheim · Mannheim · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (all genders) Prozessmanagement &amp; Dokumentenlogistik im Raum Reinbek/Hamburg</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20874-joblocal_6357b53a-5-S</link>
-      <guid isPermaLink="false">20874-joblocal_6357b53a-5-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Ernst Dello GmbH &amp; Co. KG · Wentorf bei Hamburg · Operations &amp; Logistics</description>
     </item>
   </channel>
 </rss>

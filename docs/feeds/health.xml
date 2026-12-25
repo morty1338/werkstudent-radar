@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/health.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:48:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent Customer Care Opaerations (m/w/d)</title>
@@ -63,22 +63,6 @@
       <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
       <category>Health &amp; Care</category>
       <description>ERGO Group AG · Köln · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent Natur- und Landschaftspflege (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004175765-S</link>
-      <guid isPermaLink="false">10001-1004175765-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>Die Autobahn GmbH des Bundes Niederlassung Ost (Halle/Saale) · Erfurt · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Leistungsmanagement im Gesundheitswesen ab 16,75 EUR Std.</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13999-k53401.35290-S</link>
-      <guid isPermaLink="false">13999-k53401.35290-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>jobtimum GmbH · Bremen · €16.50/h · Health &amp; Care</description>
     </item>
   </channel>
 </rss>

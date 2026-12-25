@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/legal.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:48:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent Datenschutz &amp; Compliance (m/w/d)</title>
@@ -23,14 +23,6 @@
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <category>Legal</category>
       <description>Franklin Institute · München · Legal</description>
-    </item>
-    <item>
-      <title>Werkstudent Arbeitsrecht Grundsatz (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-274993021226-S</link>
-      <guid isPermaLink="false">12787-274993021226-S</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Legal</category>
-      <description>dm-drogerie markt GmbH + Co.KG · Karlsruhe · Legal</description>
     </item>
   </channel>
 </rss>
