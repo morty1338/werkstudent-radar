@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:11:27 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (w/m/d) PMO und Projektleitungsunterstützung</title>
@@ -103,38 +103,6 @@
       <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>Robert Bosch GmbH · Reutlingen · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Projektmanagement (gn)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007665829-S</link>
-      <guid isPermaLink="false">12513-0007665829-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Elettronica GmbH · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Projektgeschäft Energietechnik</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6ad98001-S</link>
-      <guid isPermaLink="false">13465-00021a6ad98001-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>WISAG Elektrotechnik Nord GmbH &amp; Co. KG · Kiel · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Projekteinkauf (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879597-S</link>
-      <guid isPermaLink="false">15537-JOB-879597-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>SMA Solar Technology AG · Kassel · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent für das Thema Demokratie (w/m/div.)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303672V-cac7d92-S</link>
-      <guid isPermaLink="false">15986-REF303672V-cac7d92-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Robert Bosch GmbH · Stuttgart · Product &amp; Project Mgmt</description>
     </item>
   </channel>
 </rss>

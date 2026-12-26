@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:11:27 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Signalverarbeitung &amp; Datenanalyse (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007666457-S</link>
+      <guid isPermaLink="false">12513-0007666457-S</guid>
+      <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Korsch AG · Berlin · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent für Digitalisierung und Datenanalyse in der Logistik (w/m/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1667418-1-S</link>
@@ -143,62 +151,6 @@
       <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Arvato · Marienfeld · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Informatik - Datenbankmanagement | Künstliche Intelligenz | Automatisierung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004181126-S</link>
-      <guid isPermaLink="false">10001-1004181126-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>New Horizons Hamburg GmbH · Hamburg · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Data Analytics und Digitale Innovation (m/w/d...</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879596-S</link>
-      <guid isPermaLink="false">15537-JOB-879596-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>SMA Solar Technology AG · Kassel · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Data Science (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879598-S</link>
-      <guid isPermaLink="false">15537-JOB-879598-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>SMA Solar Technology AG · Kassel · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Data Engineering (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879632-S</link>
-      <guid isPermaLink="false">15537-JOB-879632-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>SMA Solar Technology AG · Kassel · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Entwicklung Diagnosedatenbanken</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-880732-S</link>
-      <guid isPermaLink="false">15537-JOB-880732-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>KNDS Deutschland GmbH &amp; Co. KG · Kassel · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Data Science &amp; Operations im Spare Parts Mana...</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-883175-S</link>
-      <guid isPermaLink="false">15537-JOB-883175-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>SMA Solar Technology AG · Kassel · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Working Student - Cost Control &amp; Data Analysis ( all genders)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/q-energy/working-student-cost-control-data-analysis-all-genders-berlin-318023</link>
-      <guid isPermaLink="false">an:working-student-cost-control-data-analysis-all-genders-berlin-318023</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Q Energy · Berlin · Data &amp; Analytics · no German needed</description>
     </item>
   </channel>
 </rss>

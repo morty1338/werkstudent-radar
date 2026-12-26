@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:11:27 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Projektentwicklung Photovoltaik</title>
+      <link>https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-241189</link>
+      <guid isPermaLink="false">an:werkstudent-projektentwicklung-photovoltaik-berlijn-241189</guid>
+      <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Novar Nederland BV · Berlijn · Design &amp; UX</description>
+    </item>
+    <item>
+      <title>Working Student Overall Aircraft Design (all genders)</title>
+      <link>https://www.arbeitnow.nl/jobs/companies/vaeridion/working-student-overall-aircraft-design-all-genders-delft-32177</link>
+      <guid isPermaLink="false">an:working-student-overall-aircraft-design-all-genders-delft-32177</guid>
+      <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>væridion · Delft · Design &amp; UX · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent UX/UI Design (m/w/d)</title>
       <link>https://www.arbeitnow.com/jobs/companies/abrio-gmbh/werkstudent-ux-ui-design-frankfurt-327213</link>
@@ -89,14 +105,6 @@
       <description>rhenag Rheinische Energie Aktiengesellschaft · Köln · €15.50/h · Design &amp; UX</description>
     </item>
     <item>
-      <title>Werkstudent (m/w/d) Projektentwicklung Photovoltaik</title>
-      <link>https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-212873</link>
-      <guid isPermaLink="false">an:werkstudent-projektentwicklung-photovoltaik-berlijn-212873</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Novar Nederland BV · Berlijn · Design &amp; UX</description>
-    </item>
-    <item>
       <title>Working Student Motion &amp; Graphic Design</title>
       <link>https://www.arbeitnow.com/jobs/companies/zattoo/working-student-motion-graphic-design-berlin-305989</link>
       <guid isPermaLink="false">an:working-student-motion-graphic-design-berlin-305989</guid>
@@ -111,22 +119,6 @@
       <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>HANS Brainfood GmbH · Regensburg · €16.00/h · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent*in (m/w/d)  Social Media Content &amp; Design</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-fd45aa60_JB5326252-S</link>
-      <guid isPermaLink="false">13635-fd45aa60_JB5326252-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>UNO-Flüchtlingshilfe e.V. · Bonn · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent | (m/w/d) technischer Planer Photovoltaik</title>
-      <link>https://www.arbeitnow.com/jobs/companies/ad-fontes-solartechnik/werkstudent-minijobber-technischer-planer-photovoltaik-kiel-204093</link>
-      <guid isPermaLink="false">an:werkstudent-minijobber-technischer-planer-photovoltaik-kiel-204093</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>ad fontes Solartechnik · Kiel · €16.00/h · Design &amp; UX</description>
     </item>
   </channel>
 </rss>

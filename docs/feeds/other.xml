@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/other.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:11:27 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Autovermietung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-H6HSCR-KYV-S</link>
+      <guid isPermaLink="false">12518-H6HSCR-KYV-S</guid>
+      <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>SIXT SE · Kiel · Other</description>
+    </item>
     <item>
       <title>Werkstudent (all gender) im Housekeeping oder Service</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-K74POJ-FDG-S</link>
@@ -343,62 +351,6 @@
       <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>SIXT SE · München · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent für Nachbarschaftshilfe (w/m/d) in Stuttgart</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004184337-S</link>
-      <guid isPermaLink="false">10001-1004184337-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>PAZ Pflegerische Ambulanzzentren GmbH · Stuttgart · €15.00/h · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Netzplanung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12688-REG-48960-RJA-S</link>
-      <guid isPermaLink="false">12688-REG-48960-RJA-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Realworld Echo GmbH · Siegburg · Other</description>
-    </item>
-    <item>
-      <title>Postbote - Werkstudent (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/14340-503519975-S</link>
-      <guid isPermaLink="false">14340-503519975-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>DHL AG Zentrale · Laasdorf · Other</description>
-    </item>
-    <item>
-      <title>Werkstudenten als Saunamitarbeiter (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15507-20261koo1s9b-000-S</link>
-      <guid isPermaLink="false">15507-20261koo1s9b-000-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Stadtwerke Halle GmbH · Halle · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Portfoliomanagement Large Scale (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879606-S</link>
-      <guid isPermaLink="false">15537-JOB-879606-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SMA Solar Technology AG · Kassel · Other · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent im Bereich Digital Learning - Qualifizierung/ Trainingskonzeption (w/m/div.)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303703P-10c7eab-S</link>
-      <guid isPermaLink="false">15986-REF303703P-10c7eab-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>Robert Bosch GmbH · Stuttgart · Other</description>
-    </item>
-    <item>
-      <title>OT-WS Werkstudent Entwicklung</title>
-      <link>https://www.arbeitnow.com/jobs/companies/optitool-gmbh/ot-ws-werkstudent-entwicklung-regensburg-327922</link>
-      <guid isPermaLink="false">an:ot-ws-werkstudent-entwicklung-regensburg-327922</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>OPTITOOL GmbH · Regensburg · Other</description>
     </item>
   </channel>
 </rss>

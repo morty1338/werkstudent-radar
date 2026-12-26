@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/sales.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:11:27 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Customer Success &amp; Onboarding | KI-Startup für Arztpraxen</title>
+      <link>https://www.arbeitnow.com/jobs/companies/muunai-gmbh/werkstudent-customer-success-onboarding-ki-startup-fur-arztpraxen-munich-27307</link>
+      <guid isPermaLink="false">an:werkstudent-customer-success-onboarding-ki-startup-fur-arztpraxen-munich-27307</guid>
+      <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>muunai GmbH · München · €18.00/h · Sales &amp; Business Development</description>
+    </item>
     <item>
       <title>Werkstudent Sales Operations – AI &amp; Automation (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-de91b65d-7a06-411e--S</link>
@@ -111,38 +119,6 @@
       <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
       <category>Sales &amp; Business Development</category>
       <description>FERCHAU GmbH Niederlassung Hamburg-City · Hamburg · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudententätigkeit / Praktikum im Bereich Innovation  &amp; Business Development</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004182103-S</link>
-      <guid isPermaLink="false">10001-1004182103-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>REHAU Industrial Solutions SE &amp; Co. KG · Rehau · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) | Cold Calling &amp; B2B-Kaltakquise | Pre-Setter | Opener</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004182515-S</link>
-      <guid isPermaLink="false">10001-1004182515-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>About Software GmbH · Karlsruhe · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Distribution Sales CEU (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879604-S</link>
-      <guid isPermaLink="false">15537-JOB-879604-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>SMA Solar Technology AG · Kassel · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Business Development (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/norentec-gmbh/werkstudent-business-development-braunschweig-7960</link>
-      <guid isPermaLink="false">an:werkstudent-business-development-braunschweig-7960</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>Norentec GmbH · Braunschweig · Sales &amp; Business Development</description>
     </item>
   </channel>
 </rss>

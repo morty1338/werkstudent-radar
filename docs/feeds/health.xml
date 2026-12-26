@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/health.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:11:27 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent Customer Care Opaerations (m/w/d)</title>
@@ -47,22 +47,6 @@
       <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
       <category>Health &amp; Care</category>
       <description>Asklepios Kliniken Hamburg GmbH ASK Barmbek · Hamburg · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Rettungsschwimmer (m/w/d) Werkstudententätigkeit</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15507-2026b9dye034-000-S</link>
-      <guid isPermaLink="false">15507-2026b9dye034-000-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>Stadtwerke Halle GmbH · Halle · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent Marktmanagement Gesundheit (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-11143788v1-S</link>
-      <guid isPermaLink="false">20601-11143788v1-S</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>ERGO Group AG · Köln · Health &amp; Care</description>
     </item>
   </channel>
 </rss>
