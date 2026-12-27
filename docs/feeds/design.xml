@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:11:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:20:35 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Graphics/Visual Design Working Student (f/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004205016-S</link>
+      <guid isPermaLink="false">10001-1004205016-S</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>SAP SE · Garching bei München · Design &amp; UX · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Projektentwicklung Photovoltaik</title>
       <link>https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-241189</link>
@@ -111,14 +119,6 @@
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>Zattoo · Berlin · Design &amp; UX · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent Content Creation, Video und Social Media (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/werkstudent-content-creation-video-und-social-media-regensburg-461770</link>
-      <guid isPermaLink="false">an:werkstudent-content-creation-video-und-social-media-regensburg-461770</guid>
-      <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>HANS Brainfood GmbH · Regensburg · €16.00/h · Design &amp; UX</description>
     </item>
   </channel>
 </rss>

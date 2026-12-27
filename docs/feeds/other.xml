@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/other.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:11:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:20:35 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent Autovermietung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-0FKJ4M-GM7-S</link>
+      <guid isPermaLink="false">12518-0FKJ4M-GM7-S</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>SIXT SE · Offenbach · Other</description>
+    </item>
+    <item>
+      <title>Werkstudent Autovermietung (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-AJOY4B-BL0-S</link>
+      <guid isPermaLink="false">12518-AJOY4B-BL0-S</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>SIXT SE · Krefeld · Other</description>
+    </item>
+    <item>
+      <title>Internships &amp; working students at Hypersonica</title>
+      <link>https://www.arbeitnow.com/jobs/companies/hypersonica/internships-working-students-at-hypersonica-munich-154392</link>
+      <guid isPermaLink="false">an:internships-working-students-at-hypersonica-munich-154392</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Other</category>
+      <description>Hypersonica · München · Other · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent Autovermietung (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-H6HSCR-KYV-S</link>
@@ -327,30 +351,6 @@
       <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
       <category>Other</category>
       <description>Anna-Maria Witzgall · Berlin · €18.00/h · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Autovermietung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-553D5V-L6X-S</link>
-      <guid isPermaLink="false">12518-553D5V-L6X-S</guid>
-      <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIXT SE · Düsseldorf · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent Autovermietung (m/w/d) Flughafen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-AMZZ6S-734-S</link>
-      <guid isPermaLink="false">12518-AMZZ6S-734-S</guid>
-      <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIXT SE · Taunusstein · Other</description>
-    </item>
-    <item>
-      <title>Werkstudent EHS (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-FO73G2-JS0-S</link>
-      <guid isPermaLink="false">12518-FO73G2-JS0-S</guid>
-      <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Other</category>
-      <description>SIXT SE · München · Other</description>
     </item>
   </channel>
 </rss>

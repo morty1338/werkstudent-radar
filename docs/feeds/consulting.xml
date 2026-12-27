@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/consulting.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:11:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:20:35 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working Student (f/m/d) - Industry AI Product Strategy</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004204999-S</link>
+      <guid isPermaLink="false">10001-1004204999-S</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Consulting &amp; Strategy</category>
+      <description>SAP SE · Walldorf · Consulting &amp; Strategy</description>
+    </item>
+    <item>
+      <title>Werkstudent: Strategie, Ausschreibungen &amp; Projektorganisation (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/vitaforst-international-management-of-forest-landscape-ek/werkstudent-strategie-ausschreibungen-projektorganisation-zulpich-448939</link>
+      <guid isPermaLink="false">an:werkstudent-strategie-ausschreibungen-projektorganisation-zulpich-448939</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Consulting &amp; Strategy</category>
+      <description>VitaForst International Management of Forest &amp; Landscape e.K. · Zülpich · €18.00/h · Consulting &amp; Strategy</description>
+    </item>
     <item>
       <title>Werkstudent in der Energieberatung (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007666373-S</link>

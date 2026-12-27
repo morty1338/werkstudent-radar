@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/finance.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:11:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:20:35 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent (w/m/d) Engineering für Steuerung von Triebzügen</title>
@@ -116,14 +116,6 @@
       <title>Werkstudent Finance &amp; Tax in der Energiewirtschaft mit Schwerpunkt Technologie (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-472030_50628-1-S</link>
       <guid isPermaLink="false">15794-472030_50628-1-S</guid>
-      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Deloitte GmbH · Berlin · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent Tax &amp; Legal mit Schwerpunkt organisationsbezogene Transformation (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-472031_50629-1-S</link>
-      <guid isPermaLink="false">15794-472031_50629-1-S</guid>
       <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
       <category>Finance &amp; Controlling</category>
       <description>Deloitte GmbH · Berlin · Finance &amp; Controlling</description>
@@ -255,14 +247,6 @@
       <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
       <category>Finance &amp; Controlling</category>
       <description>Weflow · Berlin · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent Steuern (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-MEEHEJ-HMN-S</link>
-      <guid isPermaLink="false">12518-MEEHEJ-HMN-S</guid>
-      <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>SIXT SE · München · Finance &amp; Controlling</description>
     </item>
   </channel>
 </rss>
