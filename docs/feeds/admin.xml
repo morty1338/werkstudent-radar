@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:20:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:32:20 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudenten (m/w/d) am Empfang</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004206411-S</link>
+      <guid isPermaLink="false">10001-1004206411-S</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Office &amp; Admin</category>
+      <description>Dr. Fontheim GmbH &amp; Co. KG · Liebenburg · Office &amp; Admin</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) - Prozessoptimierung &amp; Materialorganisation, Arnstadt</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2402800-S</link>
@@ -39,38 +47,6 @@
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Creditreform München Ganzmüller &amp; Groher KG · München · €15.00/h · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) TGA Planer, DE - Wiesbaden (Büro/Branch Office) - DE</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2400065-S</link>
-      <guid isPermaLink="false">12811-2400065-S</guid>
-      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Dorsch Engineers GmbH · Wiesbaden · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Empfang (w/m/d), Frankfurt</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2400156-S</link>
-      <guid isPermaLink="false">12811-2400156-S</guid>
-      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Gleiss Lutz Support · Frankfurt am Main · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Kundenempfang in Köln, Köln</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2401203-S</link>
-      <guid isPermaLink="false">12811-2401203-S</guid>
-      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Gerhard D. Wempe GmbH &amp; Co. KG · Köln · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent Office &amp; Team Management - Köln (F/M/*)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/amber/werkstudent-office-team-management-koln-f-m-70330</link>
-      <guid isPermaLink="false">an:werkstudent-office-team-management-koln-f-m-70330</guid>
-      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Amber · Köln · €16.00/h · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>

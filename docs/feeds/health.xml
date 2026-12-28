@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/health.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:20:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:32:20 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m / w / d) im Bereich Environment, Health and Safety</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004205735-S</link>
+      <guid isPermaLink="false">10001-1004205735-S</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>Texplast GmbH · Bitterfeld-Wolfen · Health &amp; Care</description>
+    </item>
+    <item>
+      <title>HSE Werkstudent (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100921889-S</link>
+      <guid isPermaLink="false">16818-100921889-S</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>Knorr-Bremse Systeme für Schienenfahrzeuge GmbH · Aldersbach · Health &amp; Care</description>
+    </item>
     <item>
       <title>Werkstudent Customer Care Opaerations (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-ebd8d6cb-a83b-46f0--S</link>
@@ -39,14 +55,6 @@
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <category>Health &amp; Care</category>
       <description>ZAR Berlin Gartenstraße GmbH · Berlin · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Augenklinik</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2399916-S</link>
-      <guid isPermaLink="false">20456-2399916-S</guid>
-      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>Asklepios Kliniken Hamburg GmbH ASK Barmbek · Hamburg · Health &amp; Care</description>
     </item>
   </channel>
 </rss>

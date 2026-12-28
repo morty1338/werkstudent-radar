@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:20:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:32:20 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Projektmanagement Aviation</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-312758_JB5330794-S</link>
+      <guid isPermaLink="false">12265-312758_JB5330794-S</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>FERCHAU GmbH GB Aviation München · Garching bei München · Product &amp; Project Mgmt</description>
+    </item>
     <item>
       <title>Werkstudent (w/m/d) PMO und Projektleitungsunterstützung</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1667205-1-S</link>
@@ -95,14 +103,6 @@
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>CCE · Köln · €16.00/h · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Produktmanagement MEMS-Sensoren (w/m/div.)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303765P-7e50183-S</link>
-      <guid isPermaLink="false">15986-REF303765P-7e50183-S</guid>
-      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Robert Bosch GmbH · Reutlingen · Product &amp; Project Mgmt</description>
     </item>
   </channel>
 </rss>

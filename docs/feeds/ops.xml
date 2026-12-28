@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/ops.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:20:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:32:20 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Logistikmanagement</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004205785-S</link>
+      <guid isPermaLink="false">10001-1004205785-S</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Texplast GmbH · Bitterfeld-Wolfen · Operations &amp; Logistics</description>
+    </item>
+    <item>
+      <title>Working Student - Operations (m/f/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/socialsweethearts/working-student-operations-cologne-244761</link>
+      <guid isPermaLink="false">an:working-student-operations-cologne-244761</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Operations &amp; Logistics</category>
+      <description>Socialsweethearts · Köln · Operations &amp; Logistics · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) im Einkauf</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-08YEZV-IFE-S</link>
@@ -151,14 +167,6 @@
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <category>Operations &amp; Logistics</category>
       <description>Franklin Institute · München · Operations &amp; Logistics</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Einkauf - Teilzeit (20 Std./Woche)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16971-504003436-S</link>
-      <guid isPermaLink="false">16971-504003436-S</guid>
-      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Operations &amp; Logistics</category>
-      <description>Ikea Deutschland GmbH &amp; Co KG · Hofheim am Taunus · Operations &amp; Logistics</description>
     </item>
   </channel>
 </rss>
