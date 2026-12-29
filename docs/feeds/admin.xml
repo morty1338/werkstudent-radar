@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/admin.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:32:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:42:27 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudenten (m/w/d) am Empfang</title>
@@ -31,22 +31,6 @@
       <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
       <category>Office &amp; Admin</category>
       <description>Luther Rechtsanwaltsgesellschaft mbH · München · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Werkstudent im Office Management (m/w/d) - Oberhausen, COMCAVE.COLLEGE® OBERHAUSEN</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2402412-S</link>
-      <guid isPermaLink="false">12811-2402412-S</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>COMCAVE.GROUP® · Oberhausen · Office &amp; Admin</description>
-    </item>
-    <item>
-      <title>Mitarbeiter für unser Archiv Minijob oder Werkstudententätigkeit (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/20384-e1587db1e58aa8b624e-S</link>
-      <guid isPermaLink="false">20384-e1587db1e58aa8b624e-S</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Office &amp; Admin</category>
-      <description>Creditreform München Ganzmüller &amp; Groher KG · München · €15.00/h · Office &amp; Admin</description>
     </item>
   </channel>
 </rss>

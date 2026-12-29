@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:32:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:42:27 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Working Student (f/m/d) Consulting Data &amp; AI</title>
@@ -95,54 +95,6 @@
       <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Bühler AG · Alzenau in Unterfranken · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Technische Aushilfe / Werkstudent (m/w/d) für Datenpflege und Instandhaltung</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-56153-YF-S</link>
-      <guid isPermaLink="false">12117-YF-56153-YF-S</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>ROWA GROUP Holding GmbH · Pinneberg · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Data Science und KI in der Fahrzeugentwicklung (w/m/x)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1666699-1-S</link>
-      <guid isPermaLink="false">12462-1666699-1-S</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>BMW AG · München · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Praktikant oder Werkstudent Telematik &amp; Datenanalyse / Webdevelopment (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12952-2026_1838673-S</link>
-      <guid isPermaLink="false">12952-2026_1838673-S</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>SCHEUERLE Fahrzeugfabrik GmbH · Pfedelbach · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent*in Stammdaten- und Energiedatenmanagement</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/17811-00071304d83001-S</link>
-      <guid isPermaLink="false">17811-00071304d83001-S</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>SachsenNetze GmbH · Dresden · €16.00/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent/-in BWL, VWL, Data Science im Datenmanagement (w/m/d) im Referat Konjunkturindizes, S...</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19853-01525342-S</link>
-      <guid isPermaLink="false">19853-01525342-S</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Statistisches Bundesamt · Wiesbaden · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent:in Data Engineering / Medizininformatik (m/w/d) – 100 % remote</title>
-      <link>https://www.arbeitnow.com/jobs/companies/firemetrics-gmbh/werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729</link>
-      <guid isPermaLink="false">an:werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Firemetrics GmbH · Berlin · Data &amp; Analytics</description>
     </item>
   </channel>
 </rss>
