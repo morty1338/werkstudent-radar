@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/product.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:55:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:05:18 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working Student (f/m/d) - Infrastructure Services Projects</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004212512-S</link>
+      <guid isPermaLink="false">10001-1004212512-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>SAP SE · Walldorf · Product &amp; Project Mgmt</description>
+    </item>
+    <item>
+      <title>Working Student Product Management  (m/f/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-product-management-gilching-340469</link>
+      <guid isPermaLink="false">an:working-student-product-management-gilching-340469</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Product &amp; Project Mgmt</category>
+      <description>Quantum-Systems GmbH · Gilching · Product &amp; Project Mgmt · no German needed</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) Projektmanagement Aviation</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-312758_JB5330794-S</link>
@@ -39,14 +55,6 @@
       <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
       <category>Product &amp; Project Mgmt</category>
       <description>DEG-Deutsche Investitions- und Entwicklungsgesellschaft mbH · Köln · Product &amp; Project Mgmt</description>
-    </item>
-    <item>
-      <title>Werkstudent Product Management (x|w|m)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004199805-S</link>
-      <guid isPermaLink="false">10001-1004199805-S</guid>
-      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Product &amp; Project Mgmt</category>
-      <description>Sartorius Corporate Administration GmbH · Göttingen · Product &amp; Project Mgmt</description>
     </item>
   </channel>
 </rss>

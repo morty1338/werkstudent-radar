@@ -6,8 +6,40 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:55:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:05:18 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudentin Stammdaten- &amp; Abrechnungssysteme (a*)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5035734414-S</link>
+      <guid isPermaLink="false">12288-5035734414-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Hamburger Energienetze GmbH · Hamburg · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudentin Energiedatenmanagement (a*)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5035757614-S</link>
+      <guid isPermaLink="false">12288-5035757614-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Hamburger Energienetze GmbH · Hamburg · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudentin Energiedatenmanagement (a*)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13755-44655482-1229-S</link>
+      <guid isPermaLink="false">13755-44655482-1229-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Hamburger Energienetze GmbH · Hamburg · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudentin Stammdaten- &amp; Abrechnungssysteme (a*)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13755-44655559-1229-S</link>
+      <guid isPermaLink="false">13755-44655559-1229-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Hamburger Energienetze GmbH · Hamburg · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Werkstudent Marketing- / CRM - Analyst (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004209488-S</link>
@@ -65,14 +97,6 @@
       <description>Voith SE &amp; Co. KG · Heidenheim an der Brenz · Data &amp; Analytics</description>
     </item>
     <item>
-      <title>Werkstudent*in CRM Analytics (m/w/d/-) - congstar GmbH</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12444-563465375292470-DT-S</link>
-      <guid isPermaLink="false">12444-563465375292470-DT-S</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Deutsche Telekom AG · Köln · Data &amp; Analytics</description>
-    </item>
-    <item>
       <title>Werkstudent (m/w/d) Stammdatenpflege im Gesundheitswesen ab EUR 16,75/Std.</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13999-k53401.35112-S</link>
       <guid isPermaLink="false">13999-k53401.35112-S</guid>
@@ -95,14 +119,6 @@
       <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>TYTAN Technologies GmbH · München · Data &amp; Analytics · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Marktanalyse &amp; Business Support</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12790-j122S3161-8009-S</link>
-      <guid isPermaLink="false">12790-j122S3161-8009-S</guid>
-      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Bühler AG · Alzenau in Unterfranken · Data &amp; Analytics</description>
     </item>
   </channel>
 </rss>

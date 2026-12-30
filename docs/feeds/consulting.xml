@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/consulting.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:55:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:05:18 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent - HORBACH Wirtschaftsberatung Chemnitz, Horbach Wirtschaftsberatung Chemnitz</title>
@@ -47,14 +47,6 @@
       <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
       <category>Consulting &amp; Strategy</category>
       <description>bunch · Berlin · Consulting &amp; Strategy · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent (d/m/w) im Bereich Strategy Transversal &amp; DDMS Germany</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-991764570-S</link>
-      <guid isPermaLink="false">16947-991764570-S</guid>
-      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>Airbus Defence and Space GmbH · Manching · Consulting &amp; Strategy</description>
     </item>
   </channel>
 </rss>

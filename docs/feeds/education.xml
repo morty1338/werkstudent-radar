@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/education.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:55:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:05:18 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudierende*r (m/w/d) Kursleiter*in für die Schwimmschule Aqua-Vital</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209177889-S</link>
+      <guid isPermaLink="false">10000-1209177889-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Stadtverwaltung Leverkusen Städt. Sportanlagen · Leverkusen · Education &amp; Social</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) offene Jugendarbeit in einem Jugendtreff</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004211637-S</link>
+      <guid isPermaLink="false">10001-1004211637-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>Stadtverwaltung Worms · Worms · Education &amp; Social</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5035732959-S</link>
+      <guid isPermaLink="false">12288-5035732959-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Education &amp; Social</category>
+      <description>PERMACON GmbH Frankfurt · Frankfurt am Main · Education &amp; Social</description>
+    </item>
     <item>
       <title>Werkstudierende (w/m/d) für die Abteilung „Inklusion, Altenhilfe, Eingliederungshilfe, SB"</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209156171-S</link>
@@ -39,22 +63,6 @@
       <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
       <category>Education &amp; Social</category>
       <description>Ottobock SE &amp; Co. KGaA · Duderstadt · €15.00/h · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Pädagogische:r Mitarbeiter:in auf Werkstudentenbasis  (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004197058-S</link>
-      <guid isPermaLink="false">10001-1004197058-S</guid>
-      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Drudel 11 e.V. · Jena · Education &amp; Social</description>
-    </item>
-    <item>
-      <title>Pädagoge/ Pädagogin auf Werkstudentenbasis (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16481-1979188-S</link>
-      <guid isPermaLink="false">16481-1979188-S</guid>
-      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Education &amp; Social</category>
-      <description>Drudel 11 e.V. · Jena · Education &amp; Social</description>
     </item>
   </channel>
 </rss>

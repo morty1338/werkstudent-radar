@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:55:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:05:18 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working Student (f/m/d) – Video &amp; Media Production</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004212221-S</link>
+      <guid isPermaLink="false">10001-1004212221-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>SAP SE · Walldorf · Design &amp; UX</description>
+    </item>
     <item>
       <title>Webneo GmbH - Wir sind Marketing: Werkstudent Designer – Mediengestalter Digital und Print (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3051071798498801-S</link>
@@ -23,14 +31,6 @@
       <pubDate>Sun, 27 Dec 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>SAP SE · Garching bei München · Design &amp; UX · no German needed</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Projektentwicklung Photovoltaik</title>
-      <link>https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-241189</link>
-      <guid isPermaLink="false">an:werkstudent-projektentwicklung-photovoltaik-berlijn-241189</guid>
-      <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Novar Nederland BV · Berlijn · Design &amp; UX</description>
     </item>
     <item>
       <title>Working Student Overall Aircraft Design (all genders)</title>
@@ -63,38 +63,6 @@
       <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>Redcare Pharmacy N.V. · Köln · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent/in Design &amp; Branding (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12514-202612bumewds01-S</link>
-      <guid isPermaLink="false">12514-202612bumewds01-S</guid>
-      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Bundesliga Media GmbH · Köln · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent Marketing (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/skeltech-gmbh/werkstudent-digital-marketing-web-design-inklusive-masterforderung-frechen-96841</link>
-      <guid isPermaLink="false">an:werkstudent-digital-marketing-web-design-inklusive-masterforderung-frechen-96841</guid>
-      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>SkelTech  GmbH · Frechen · €22.00/h · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Working Student - Media Design (f/m/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/zeal-network/working-student-media-design-hamburg-218637</link>
-      <guid isPermaLink="false">an:working-student-media-design-hamburg-218637</guid>
-      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Zeal Network · Hamburg · Design &amp; UX · no German needed</description>
-    </item>
-    <item>
-      <title>Working Student Motion &amp; Graphic Design</title>
-      <link>https://www.arbeitnow.com/jobs/companies/zattoo/working-student-motion-graphic-design-berlin-berlin-7909</link>
-      <guid isPermaLink="false">an:working-student-motion-graphic-design-berlin-berlin-7909</guid>
-      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Zattoo · Berlin · Design &amp; UX · no German needed</description>
     </item>
   </channel>
 </rss>

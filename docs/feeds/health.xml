@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/health.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:55:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:05:18 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) in den Wissenwelten: Seminarkoordination</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004211417-S</link>
+      <guid isPermaLink="false">10001-1004211417-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>Strehlow GmbH · Magdeburg · Health &amp; Care</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Pflegeversicherung  ab 16,75 EUR Std.</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13999-k53401.35488-S</link>
+      <guid isPermaLink="false">13999-k53401.35488-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>jobtimum GmbH · Bremen · €16.50/h · Health &amp; Care</description>
+    </item>
     <item>
       <title>Werkstudentenstelle in Praxis für Allgemeinmedizin (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209164464-S</link>
@@ -33,20 +49,12 @@
       <description>Knorr-Bremse Systeme für Schienenfahrzeuge GmbH · Aldersbach · Health &amp; Care</description>
     </item>
     <item>
-      <title>Werkstudent Customer Care Opaerations (m/w/d)</title>
+      <title>Werkstudent Customer Care Operations (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-ebd8d6cb-a83b-46f0--S</link>
       <guid isPermaLink="false">12951-ebd8d6cb-a83b-46f0--S</guid>
       <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
       <category>Health &amp; Care</category>
       <description>Thermondo · Berlin · €15.00/h · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent Patientenmanagement Radiologie (m/w/d), 360 MRT - Praxis für...</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2402612-S</link>
-      <guid isPermaLink="false">12811-2402612-S</guid>
-      <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>Region Nord · Schwerin · Health &amp; Care</description>
     </item>
   </channel>
 </rss>
