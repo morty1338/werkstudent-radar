@@ -6,20 +6,28 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:05:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:35:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working student (f/m/d) - Data Center Management support</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004213738-S</link>
+      <guid isPermaLink="false">10001-1004213738-S</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>SAP SE · St. Leon-Rot · Data &amp; Analytics · no German needed</description>
+    </item>
+    <item>
+      <title>Working Student Quantitative Risk Analyst (m/f/d) – Model Validation &amp; Data Analysis</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1668343-1-S</link>
+      <guid isPermaLink="false">11070-1668343-1-S</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>HypoVereinsbank - UniCredit Bank GmbH · München · €18.06/h · Data &amp; Analytics · no German needed</description>
+    </item>
     <item>
       <title>Werkstudentin Stammdaten- &amp; Abrechnungssysteme (a*)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5035734414-S</link>
       <guid isPermaLink="false">12288-5035734414-S</guid>
-      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Hamburger Energienetze GmbH · Hamburg · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudentin Energiedatenmanagement (a*)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5035757614-S</link>
-      <guid isPermaLink="false">12288-5035757614-S</guid>
       <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Hamburger Energienetze GmbH · Hamburg · Data &amp; Analytics</description>
@@ -63,62 +71,6 @@
       <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Korsch AG · Berlin · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent für Digitalisierung und Datenanalyse in der Logistik (w/m/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1667418-1-S</link>
-      <guid isPermaLink="false">11070-1667418-1-S</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Salzgitter Flachstahl GmbH · Salzgitter · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Daily Banking &amp; Sales Affairs im Team Account &amp; Master Data (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1667420-1-S</link>
-      <guid isPermaLink="false">11070-1667420-1-S</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>HypoVereinsbank - UniCredit Bank GmbH · München · €18.06/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Business Analytics (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-37860_60491-1-S</link>
-      <guid isPermaLink="false">11937-37860_60491-1-S</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Tchibo GmbH Abteilung HRO/HRO-P · Hamburg · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m|w|d) Engineering Standardization &amp; Data Management</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f816j0459681-S</link>
-      <guid isPermaLink="false">12336-a26f816j0459681-S</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Voith SE &amp; Co. KG · Heidenheim an der Brenz · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Stammdatenpflege im Gesundheitswesen ab EUR 16,75/Std.</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13999-k53401.35112-S</link>
-      <guid isPermaLink="false">13999-k53401.35112-S</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>jobtimum GmbH · Bremen · €16.75/h · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Working Student - Business Analyst (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/teampicnic/working-student-business-analyst-dusseldorf-north-rhine-westphalia-145815</link>
-      <guid isPermaLink="false">an:working-student-business-analyst-dusseldorf-north-rhine-westphalia-145815</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Teampicnic · Düsseldorf · €15.50/h · Data &amp; Analytics · no German needed</description>
-    </item>
-    <item>
-      <title>Working Student – Data Engineering &amp; MLOps (m/f/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/working-student-data-engineering-mlops-munich-363574</link>
-      <guid isPermaLink="false">an:working-student-data-engineering-mlops-munich-363574</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>TYTAN Technologies GmbH · München · Data &amp; Analytics · no German needed</description>
     </item>
   </channel>
 </rss>

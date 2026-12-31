@@ -6,8 +6,40 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/sales.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:05:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:35:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working Student (f/m/d) – Partner-Driven Sales for the Corporate Segment</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004212805-S</link>
+      <guid isPermaLink="false">10001-1004212805-S</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>SAP SE · Walldorf · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Working Student (f/m/d) – Research and Business Development for Wholesale Distribution Industry</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004213740-S</link>
+      <guid isPermaLink="false">10001-1004213740-S</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>SAP SE · Walldorf · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Working Student (f/m/d) - Industry Advisory Team (Middle Eastern Europe region)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004213748-S</link>
+      <guid isPermaLink="false">10001-1004213748-S</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>SAP SE · Walldorf · Sales &amp; Business Development</description>
+    </item>
+    <item>
+      <title>Werkstudent Technical Account Management (m|w|d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/idealo-internet-gmbh/werkstudent-technical-account-management-mwd-berlin-499158</link>
+      <guid isPermaLink="false">an:werkstudent-technical-account-management-mwd-berlin-499158</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Sales &amp; Business Development</category>
+      <description>idealo internet GmbH · Berlin · Sales &amp; Business Development</description>
+    </item>
     <item>
       <title>Werkstudent Vertriebsinnendienst (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5035710809-S</link>
@@ -63,30 +95,6 @@
       <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
       <category>Sales &amp; Business Development</category>
       <description>muunai GmbH · München · €18.00/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Sales Operations – AI &amp; Automation (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-de91b65d-7a06-411e--S</link>
-      <guid isPermaLink="false">12951-de91b65d-7a06-411e--S</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>Thermondo · Berlin · €15.00/h · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Werkstudent Sales Operations (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100925739-S</link>
-      <guid isPermaLink="false">16818-100925739-S</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>Anstalt für Kommunale Datenverarbeitung in Bayern (AKDB) · München · Sales &amp; Business Development</description>
-    </item>
-    <item>
-      <title>Business Development Working Student (German-speaking)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/via/business-development-working-student-german-speaking-berlin-36175</link>
-      <guid isPermaLink="false">an:business-development-working-student-german-speaking-berlin-36175</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Sales &amp; Business Development</category>
-      <description>via · Berlin · €15.00/h · Sales &amp; Business Development · no German needed</description>
     </item>
   </channel>
 </rss>

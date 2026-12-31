@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:05:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:35:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>GlobalFoundries Management Services GmbH &amp; Co. KG: Werkstudent*in im Bereich Digital Design &amp; Microe</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3105871798671601-S</link>
+      <guid isPermaLink="false">11956-3105871798671601-S</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>GlobalFoundries Management Services GmbH &amp; Co. KG · Dresden · Design &amp; UX</description>
+    </item>
+    <item>
+      <title>Werkstudent (m/w/d) Projektentwicklung Photovoltaik</title>
+      <link>https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-184150</link>
+      <guid isPermaLink="false">an:werkstudent-projektentwicklung-photovoltaik-berlijn-184150</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Design &amp; UX</category>
+      <description>Novar Nederland BV · Berlijn · Design &amp; UX</description>
+    </item>
     <item>
       <title>Working Student (f/m/d) – Video &amp; Media Production</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004212221-S</link>
@@ -47,22 +63,6 @@
       <pubDate>Fri, 25 Dec 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>ABRIO GmbH · Frankfurt am Main · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Design/Media &amp; Events</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209141210-S</link>
-      <guid isPermaLink="false">10000-1209141210-S</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Technische Hochschule Ingolstadt Land Bayern · Ingolstadt · Design &amp; UX</description>
-    </item>
-    <item>
-      <title>Werkstudent Digital Design (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-044c64d2-2cb2-46eb--S</link>
-      <guid isPermaLink="false">12951-044c64d2-2cb2-46eb--S</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>Redcare Pharmacy N.V. · Köln · Design &amp; UX</description>
     </item>
   </channel>
 </rss>

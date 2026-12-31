@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/health.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:05:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:35:28 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Aushilfe / Werkstudentin (m/w/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004212689-S</link>
+      <guid isPermaLink="false">10001-1004212689-S</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>Wittmayer, Martin · Eppelheim · Health &amp; Care</description>
+    </item>
+    <item>
+      <title>Werkstudent Pflegefachkraft mit Bereitschafts- und Nachtdiensten (w/m/d)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004214101-S</link>
+      <guid isPermaLink="false">10001-1004214101-S</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>Christoph-Dornier-Klinik GmbH · Münster · Health &amp; Care</description>
+    </item>
+    <item>
+      <title>Werkstudent Health Management (m/w/divers)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1666662-1-S</link>
+      <guid isPermaLink="false">13348-1666662-1-S</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Health &amp; Care</category>
+      <description>Lufthansa Technik AG · Hamburg · Health &amp; Care</description>
+    </item>
     <item>
       <title>Werkstudent (m/w/d) in den Wissenwelten: Seminarkoordination</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004211417-S</link>
@@ -47,14 +71,6 @@
       <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
       <category>Health &amp; Care</category>
       <description>Knorr-Bremse Systeme für Schienenfahrzeuge GmbH · Aldersbach · Health &amp; Care</description>
-    </item>
-    <item>
-      <title>Werkstudent Customer Care Operations (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-ebd8d6cb-a83b-46f0--S</link>
-      <guid isPermaLink="false">12951-ebd8d6cb-a83b-46f0--S</guid>
-      <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Health &amp; Care</category>
-      <description>Thermondo · Berlin · €15.00/h · Health &amp; Care</description>
     </item>
   </channel>
 </rss>
