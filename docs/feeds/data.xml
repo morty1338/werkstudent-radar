@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:35:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:02:20 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working Student (f/m/d) - Distributed Energy Resources - Energy Data Management</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004214483-S</link>
+      <guid isPermaLink="false">10001-1004214483-S</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>SAP SE · Walldorf · Data &amp; Analytics</description>
+    </item>
     <item>
       <title>Working student (f/m/d) - Data Center Management support</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004213738-S</link>
@@ -28,6 +36,14 @@
       <title>Werkstudentin Stammdaten- &amp; Abrechnungssysteme (a*)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5035734414-S</link>
       <guid isPermaLink="false">12288-5035734414-S</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Hamburger Energienetze GmbH · Hamburg · Data &amp; Analytics</description>
+    </item>
+    <item>
+      <title>Werkstudentin Energiedatenmanagement (a*)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5035757614-S</link>
+      <guid isPermaLink="false">12288-5035757614-S</guid>
       <pubDate>Wed, 30 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>Hamburger Energienetze GmbH · Hamburg · Data &amp; Analytics</description>

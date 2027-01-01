@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/finance.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:35:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:02:20 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working Student / Intern (f/m/d): Premium Engagement Controlling</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004214489-S</link>
+      <guid isPermaLink="false">10001-1004214489-S</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>SAP SE · Walldorf · Finance &amp; Controlling</description>
+    </item>
+    <item>
+      <title>Werkstudent Global Tax (d/w/m)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/15356-44657904-1231-S</link>
+      <guid isPermaLink="false">15356-44657904-1231-S</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
+      <category>Finance &amp; Controlling</category>
+      <description>Ottobock SE &amp; Co. KGaA · Duderstadt · €15.00/h · Finance &amp; Controlling</description>
+    </item>
     <item>
       <title>Werkstudentin Abrechnung und Kundenprozesse (a*)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5035761608-S</link>
@@ -39,14 +55,6 @@
       <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
       <category>Finance &amp; Controlling</category>
       <description>Captrain Deutschland GmbH · Gütersloh · €15.00/h · Finance &amp; Controlling</description>
-    </item>
-    <item>
-      <title>Werkstudent (w/m/d) Engineering für Steuerung von Triebzügen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1667621-1-S</link>
-      <guid isPermaLink="false">12465-1667621-1-S</guid>
-      <pubDate>Fri, 25 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Finance &amp; Controlling</category>
-      <description>Siemens AG · Erlangen · €15.00/h · Finance &amp; Controlling</description>
     </item>
   </channel>
 </rss>

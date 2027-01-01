@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/engineering.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:35:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:02:20 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working Student (f/m/d) – Experience Center Walldorf Technical Business Support</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004214524-S</link>
+      <guid isPermaLink="false">10001-1004214524-S</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>SAP SE · Walldorf · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent (w/m/d) - Experience Center Walldorf Technische Unterstützung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004214526-S</link>
+      <guid isPermaLink="false">10001-1004214526-S</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>SAP SE · Walldorf · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Werkstudent Fahrzeugpflege &amp; Aufbereitung – FINN Station München (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/finn/werkstudent-fahrzeugpflege-aufbereitung-finn-station-munchen-munich-181053</link>
+      <guid isPermaLink="false">an:werkstudent-fahrzeugpflege-aufbereitung-finn-station-munchen-munich-181053</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>FINN · München · €16.00/h · Engineering &amp; Production</description>
+    </item>
     <item>
       <title>Werkstudent Bauingenieurwesen (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261118-44136118-S</link>
@@ -143,14 +167,6 @@
       <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>Ingenieurbüro Funk · Riedlingen · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Robotics Operator - Working Student (20hrs / week)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784</link>
-      <guid isPermaLink="false">an:robotics-operator-working-student-20hrs-week-berlin-339784</guid>
-      <pubDate>Fri, 25 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Sensmore · Berlin · Engineering &amp; Production · no German needed</description>
     </item>
   </channel>
 </rss>

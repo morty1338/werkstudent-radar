@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/consulting.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:35:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:02:20 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working Student (f/m/d) – Business AI Strategy &amp; Advisory MEE</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004214497-S</link>
+      <guid isPermaLink="false">10001-1004214497-S</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
+      <category>Consulting &amp; Strategy</category>
+      <description>SAP SE · Ratingen · Consulting &amp; Strategy</description>
+    </item>
     <item>
       <title>Werkstudent - HORBACH Wirtschaftsberatung Chemnitz, Horbach Wirtschaftsberatung Chemnitz</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2404211-S</link>
@@ -31,14 +39,6 @@
       <pubDate>Sun, 27 Dec 2026 06:30:00 +0100</pubDate>
       <category>Consulting &amp; Strategy</category>
       <description>VitaForst International Management of Forest &amp; Landscape e.K. · Zülpich · €18.00/h · Consulting &amp; Strategy</description>
-    </item>
-    <item>
-      <title>Werkstudent in der Energieberatung (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007666373-S</link>
-      <guid isPermaLink="false">12513-0007666373-S</guid>
-      <pubDate>Fri, 25 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Consulting &amp; Strategy</category>
-      <description>WeberHaus GmbH &amp; Co. KG · Rheinau · Consulting &amp; Strategy</description>
     </item>
   </channel>
 </rss>
