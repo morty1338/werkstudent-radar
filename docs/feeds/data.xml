@@ -6,8 +6,16 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/data.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:02:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:41:50 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Working Student - Data Science (f/m/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/adjoe/working-student-data-science-hamburg-267897</link>
+      <guid isPermaLink="false">an:working-student-data-science-hamburg-267897</guid>
+      <pubDate>Sat, 02 Jan 2027 06:30:00 +0100</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>adjoe · Hamburg · Data &amp; Analytics · no German needed</description>
+    </item>
     <item>
       <title>Working Student (f/m/d) - Distributed Energy Resources - Energy Data Management</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004214483-S</link>
@@ -79,14 +87,6 @@
       <pubDate>Sun, 27 Dec 2026 06:30:00 +0100</pubDate>
       <category>Data &amp; Analytics</category>
       <description>SAP SE · Garching bei München · Data &amp; Analytics</description>
-    </item>
-    <item>
-      <title>Werkstudent Signalverarbeitung &amp; Datenanalyse (m/w/d)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007666457-S</link>
-      <guid isPermaLink="false">12513-0007666457-S</guid>
-      <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Data &amp; Analytics</category>
-      <description>Korsch AG · Berlin · Data &amp; Analytics</description>
     </item>
   </channel>
 </rss>

@@ -6,8 +6,24 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/engineering.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:02:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:41:50 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent (m/w/d) Bauingenieurwesen</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-260615-33970954-S</link>
+      <guid isPermaLink="false">19192-260615-33970954-S</guid>
+      <pubDate>Sat, 02 Jan 2027 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>Ingenieurbüro Funk · Riedlingen · Engineering &amp; Production</description>
+    </item>
+    <item>
+      <title>Working Student Battery Testing (all genders)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/vaeridion/working-student-battery-testing-all-genders-munich-69114</link>
+      <guid isPermaLink="false">an:working-student-battery-testing-all-genders-munich-69114</guid>
+      <pubDate>Sat, 02 Jan 2027 06:30:00 +0100</pubDate>
+      <category>Engineering &amp; Production</category>
+      <description>væridion · EDMO Manufacturing &amp; Testing Facility · Engineering &amp; Production · no German needed</description>
+    </item>
     <item>
       <title>Working Student (f/m/d) – Experience Center Walldorf Technical Business Support</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004214524-S</link>
@@ -159,14 +175,6 @@
       <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
       <category>Engineering &amp; Production</category>
       <description>Stadtwerke Augsburg Holding GmbH · Augsburg · €18.00/h · Engineering &amp; Production</description>
-    </item>
-    <item>
-      <title>Werkstudent (m/w/d) Bauingenieurwesen</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-260615-54441151-S</link>
-      <guid isPermaLink="false">19192-260615-54441151-S</guid>
-      <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Engineering &amp; Production</category>
-      <description>Ingenieurbüro Funk · Riedlingen · Engineering &amp; Production</description>
     </item>
   </channel>
 </rss>

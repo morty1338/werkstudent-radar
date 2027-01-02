@@ -6,8 +6,32 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/it.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:02:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:41:50 +0000</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Werkstudent:in IT in der Bereitstellung</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1668490-1-S</link>
+      <guid isPermaLink="false">12456-1668490-1-S</guid>
+      <pubDate>Sat, 02 Jan 2027 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Deutsche Bahn AG · Berlin · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent*in DevOps (all genders)</title>
+      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-10Q6Q00000f02-S</link>
+      <guid isPermaLink="false">18024-10Q6Q00000f02-S</guid>
+      <pubDate>Sat, 02 Jan 2027 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>LexCom Informationssysteme GmbH · München · IT &amp; Software</description>
+    </item>
+    <item>
+      <title>Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement &amp; kaufmännischer Bereich (m/w/d)</title>
+      <link>https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-351994</link>
+      <guid isPermaLink="false">an:werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-351994</guid>
+      <pubDate>Sat, 02 Jan 2027 06:30:00 +0100</pubDate>
+      <category>IT &amp; Software</category>
+      <description>Digitalagentur1 GmbH · Aichach · IT &amp; Software</description>
+    </item>
     <item>
       <title>Werkstudent - Organisation, kaufmännische Prozesse und Digitalisierung (m/w/d)</title>
       <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004214257-S</link>
@@ -71,14 +95,6 @@
       <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>Knorr-Bremse Systeme für Schienenfahrzeuge GmbH · München · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudent*in DevOps (all genders)</title>
-      <link>https://www.arbeitsagentur.de/jobsuche/jobdetail/18024-10Q6Q00000f01-S</link>
-      <guid isPermaLink="false">18024-10Q6Q00000f01-S</guid>
-      <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>LexCom Informationssysteme GmbH · München · IT &amp; Software</description>
     </item>
     <item>
       <title>Werkstudent oder Pflichtpraktikant (m/w/d) im Bereich Softwareentwicklung</title>
@@ -367,14 +383,6 @@
       <pubDate>Sun, 27 Dec 2026 06:30:00 +0100</pubDate>
       <category>IT &amp; Software</category>
       <description>Elettronica GmbH · Meckenheim · IT &amp; Software</description>
-    </item>
-    <item>
-      <title>Werkstudentenstelle / Praxissemester - Digitalisierung und Prozessmanagement (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/schaefer-gmbh/werkstudentenstelle-praxissemester-digitalisierung-und-prozessmanagement-sigmaringen-379034</link>
-      <guid isPermaLink="false">an:werkstudentenstelle-praxissemester-digitalisierung-und-prozessmanagement-sigmaringen-379034</guid>
-      <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
-      <category>IT &amp; Software</category>
-      <description>SCHAEFER GmbH · Sigmaringen · IT &amp; Software</description>
     </item>
   </channel>
 </rss>

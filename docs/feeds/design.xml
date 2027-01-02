@@ -6,7 +6,7 @@
     <atom:link href="https://morty1338.github.io/werkstudent-radar/feeds/design.xml" rel="self" type="application/rss+xml"/>
     <description>New Werkstudent postings in Germany from the Bundesagentur für Arbeit and company career sites, collected daily by Werkstudent Radar. Links lead to the original postings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:02:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:41:50 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>Werkstudent Fotografie (m/w/d)</title>
@@ -63,14 +63,6 @@
       <pubDate>Sun, 27 Dec 2026 06:30:00 +0100</pubDate>
       <category>Design &amp; UX</category>
       <description>SAP SE · Garching bei München · Design &amp; UX · no German needed</description>
-    </item>
-    <item>
-      <title>Working Student Overall Aircraft Design (all genders)</title>
-      <link>https://www.arbeitnow.nl/jobs/companies/vaeridion/working-student-overall-aircraft-design-all-genders-delft-32177</link>
-      <guid isPermaLink="false">an:working-student-overall-aircraft-design-all-genders-delft-32177</guid>
-      <pubDate>Sat, 26 Dec 2026 06:30:00 +0100</pubDate>
-      <category>Design &amp; UX</category>
-      <description>væridion · Delft · Design &amp; UX · no German needed</description>
     </item>
   </channel>
 </rss>
